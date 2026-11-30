@@ -1,5 +1,667 @@
 [
   {
+    "id": "c12315554faafc91",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘The Lord Of The Rings: The Two Towers’ 25th anniversary concert screening announced",
+    "link": "https://www.nme.com/news/film/lord-of-the-rings-two-towers-25th-anniversary-concert-screening-tickets-3977270",
+    "summary": "Heading to The O2 in London in 2027 The post ‘The Lord Of The Rings: The Two Towers’ 25th anniversary concert screening announced appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Film News",
+      "News"
+    ],
+    "published": "2026-11-30T10:19:41+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "e7ed909b018f4958",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Thrills announce intimate 2027 UK reunion gigs",
+    "link": "https://www.nme.com/news/music/the-thrills-announce-intimate-2027-uk-reunion-gigs-tickets-3977260",
+    "summary": "Shows in London and Manchester will mark their first in 20 years The post The Thrills announce intimate 2027 UK reunion gigs appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Indie",
+      "Live Music News"
+    ],
+    "published": "2026-11-30T10:00:55+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "1d037ef6691c3deb",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Leonardo DiCaprio didn’t return for ‘Cliff Booth’ because his character was now “chubby”",
+    "link": "https://www.nme.com/news/film/leonardo-dicaprio-further-mis-adventures-cliff-booth-sequel-return-3977261",
+    "summary": "He was offered three scenes in the sequel The post Leonardo DiCaprio didn’t return for ‘Cliff Booth’ because his character was now “chubby” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Film News",
+      "News"
+    ],
+    "published": "2026-11-30T09:40:38+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "e88536922f2e76f2",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Untitled (Halo) share exclusive ‘Circulations’ playlist to accompany The Cover",
+    "link": "https://www.nme.com/news/music/untitled-halo-the-cover-playlist-3977245",
+    "summary": "The Los Angeles band’s selections include cuts from Mogwai, Interpol, Psychic TV, Klein and more The post Untitled (Halo) share exclusive ‘Circulations’ playlist to accompany The Cover appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News"
+    ],
+    "published": "2026-11-30T09:30:30+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "2df8b873ea0c5aa8",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Untitled (Halo) have all they need in each other",
+    "link": "https://www.nme.com/the-cover/untitled-halo-30-11-2026-3977234",
+    "summary": "The Los Angeles quartet ground their eclectic, expansive indie-rock adventures firmly in friendship: “We want it to remain that simple forever” The post Untitled (Halo) have all they need in each other appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Features",
+      "The Cover",
+      "Indie"
+    ],
+    "published": "2026-11-30T09:00:28+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "31b0b1785ec91c76",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Chemical Brothers to headline London’s All Points East 2027",
+    "link": "https://www.nme.com/news/music/the-chemical-brothers-all-points-east-2027-line-up-tickets-3977224",
+    "summary": "The iconic dance duo will be joined by The Streets, The Avalanches, Kelly Lee Owens and many more The post The Chemical Brothers to headline London’s All Points East 2027 appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Live Music News"
+    ],
+    "published": "2026-11-30T09:00:04+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "8c8bc0d62b267379",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
+    "link": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
+    "summary": "The Heart singer was scheduled to perform two concerts in Australia over the next week",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Ann Wilson",
+      "Heart"
+    ],
+    "published": "2026-11-30T08:15:35+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "e98c0de8efc12246",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Kelly Osbourne Responds to Public Reaction to Her Weight Loss: ‘How F-cking Cruel’",
+    "link": "https://www.rollingstone.com/music/music-news/kelly-osbourneweight-loss-public-reaction-interview-1235665904/",
+    "summary": "\"Throughout all of this, the worst comments on social media were always from women\"",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "BRIT Awards",
+      "Kelly Osbourne",
+      "Ozzy Osbourne",
+      "Sharon Osbourne"
+    ],
+    "published": "2026-11-30T07:46:58+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "124f91d014f6e724",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jimmy Barnes Sets 2027 Australian ‘Behind the Songs’ Tour",
+    "link": "https://www.billboard.com/music/rock/jimmy-barnes-behind-the-songs-tour-2027-australia-1236390726/",
+    "summary": "The Australian rock veteran will play five acoustic theater dates telling the stories behind his Cold Chisel and solo songs.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Rock",
+      "australia",
+      "bbnews",
+      "Cold Chisel",
+      "Tours"
+    ],
+    "published": "2026-11-30T06:37:11+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "5255d65911ccaccd",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "you made me / skin on linen",
+    "link": "https://pitchfork.com/reviews/albums/piss-you-made-me-skin-on-linen/",
+    "summary": "A combination of punk, samples, poetry, and performance art fueled by rage and solidarity, the Vancouver band’s debut is not so much about sexual violence as of it.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-11-30T05:03:00+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "0fa60bb0ffa8eb94",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Bad Blade",
+    "link": "https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/",
+    "summary": "The Virginia rapper’s latest collaborative album is lush and inspired, with an ambling energy that feels born of a creative rush.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-11-30T05:02:00+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "974b92e74f37385e",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Animative",
+    "link": "https://pitchfork.com/reviews/albums/josh-johnson-animative/",
+    "summary": "The Los Angeles saxophonist, a member of SML and Jeff Parker’s ETA IVtet, pushes both his horn and familiar jazz idioms in unexpected directions, prioritizing risk without sacrificing cohesion.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-11-30T05:01:00+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "8f6cfaa2d3c267c5",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Apiformes",
+    "link": "https://pitchfork.com/reviews/albums/polygonia-simon-popp-apiformes/",
+    "summary": "The electronic producer and jazz drummer collaborate on a set of lucid, dexterous compositions that tinker with the porous boundaries of organic and synthetic sound.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-11-30T05:00:00+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "567c12f882c146fb",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Veronicas, Amy Shark and Violent Soho Lead BASSINTHEGRASS 2027 Lineup",
+    "link": "https://www.billboard.com/music/concerts/bassinthegrass-2027-lineup-veronicas-amy-shark-violent-soho-1236390715/",
+    "summary": "Australia’s northernmost major festival returns to Darwin’s Mindil Beach for a 24th year, with U.K. house producer Patrick Topping among the international bookings.",
+    "full_text": false,
+    "categories": [
+      "Concerts",
+      "Music",
+      "australia",
+      "festival",
+      "Music Festivals",
+      "Music News"
+    ],
+    "published": "2026-11-30T01:59:18+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "e2f9d9ae88662925",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jessie Ware Brings James Norton Onstage at Her Biggest-Ever Show to Recreate the ‘Ride’ Video",
+    "link": "https://www.billboard.com/music/pop/jessie-ware-james-norton-o2-arena-ride-superbloom-1236390710/",
+    "summary": "The actor reprised his cowboy role from the single’s video at London’s O2 Arena, the largest headline date of Ware’s career.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Pop",
+      "bbnews",
+      "Billboard UK",
+      "jessie ware",
+      "O2 Arena"
+    ],
+    "published": "2026-11-30T01:34:55+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "ce198208551cee8e",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death",
+    "link": "https://www.billboard.com/music/music-news/donald-trump-mike-love-death-beach-boys-1236390696/",
+    "summary": "The U.S. president paid tribute to the late Beach Boys member in a statement posted on his Truth Social platform.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "News",
+      "nsfs"
+    ],
+    "published": "2026-11-30T00:48:58+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "42aa3a4cafdd74bc",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
+    "link": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart/",
+    "summary": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Video Game"
+    ],
+    "published": "2026-11-30T00:38:09+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "089746197790c81d",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Woman Falls from Balcony at Harry Styles Concert",
+    "link": "https://consequence.net/2026/11/woman-falls-from-balcony-at-harry-styles-concert/",
+    "summary": "Video posted to social media captured the incident, showing a woman who appeared to be posing for a photograph before falling backward over the balcony railing. Woman Falls from Balcony at Harry Styles Concert Alex Young",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "Music",
+      "Music News",
+      "News",
+      "Pop"
+    ],
+    "published": "2026-11-30T00:37:06+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "5d2cbe5d4251b538",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "30/11/26: Untitled (Halo)",
+    "link": "https://www.nme.com/publications/covers/30-11-26-untitled-halo-3977254",
+    "summary": "The post 30/11/26: Untitled (Halo) appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Covers",
+      "Publications"
+    ],
+    "published": "2026-11-30T00:00:09+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "42af56413885734d",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
+    "link": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
+    "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "GTA VI",
+      "Justice",
+      "Travis Scott"
+    ],
+    "published": "2026-11-29T21:43:34+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "f88a1392359a778a",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
+    "link": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
+    "summary": "Victim listed in stable condition following the incident Saturday at Marvel Stadium",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Harry Styles"
+    ],
+    "published": "2026-11-29T20:46:09+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "f6139088c8b80c0d",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "What Happens to the ‘Beach Boys’ Name With Mike Love Gone?",
+    "link": "https://www.rollingstone.com/music/music-features/beach-boys-future-without-mike-love-1235665791/",
+    "summary": "We imagine five scenarios, including Al Jardine taking the reins, John Stamos fronting his favorite band, and the name being retired for good",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Al Jardine",
+      "Beach Boys",
+      "Brian Wilson",
+      "Mike Love"
+    ],
+    "published": "2026-11-29T20:45:20+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "dd30ab0677977d27",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+    "link": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+    "summary": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Billboard 200",
+      "breaking",
+      "genre dance",
+      "genre hiphop",
+      "genre latin",
+      "genre pop",
+      "Music News",
+      "TV / Film",
+      "video games"
+    ],
+    "published": "2026-11-29T20:35:37+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "c7ece33f50a0b975",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mastodon’s Brann Dailor Shares Health Update After Heart Surgery: ‘Get Your Ticker Checked’",
+    "link": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/",
+    "summary": "The 51-year-old drummer said doctors recently found an aneurysm near his heart.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Rock",
+      "genre rock",
+      "Music News"
+    ],
+    "published": "2026-11-29T19:57:10+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "9010f0ea3c0c4f0c",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mike Love Was Crucial to the Beach Boys’ Story, Even When He Brought the Bad Vibrations",
+    "link": "https://www.rollingstone.com/music/music-features/mike-love-beach-boys-tribute-1235665723/",
+    "summary": "Love sang some of the most beloved songs of the past century; he was also a polarizing figure. No one seemed more aware of his contradictions than the man himself",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Beach Boys",
+      "Mike Love",
+      "The Beach Boys"
+    ],
+    "published": "2026-11-29T18:50:02+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "9a093dc3be575d7b",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
+    "link": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+    "summary": "The incident occurred during the pop superstar’s Melbourne show on Nov. 28.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Billboard UK",
+      "genre pop",
+      "nsfs"
+    ],
+    "published": "2026-11-29T18:45:44+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "8db2e19cb65a7228",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
+    "link": "https://www.rollingstone.com/music/music-news/mastodon-drummer-brann-dailor-recovery-open-heart-surgery-1235665762/",
+    "summary": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "mastodon"
+    ],
+    "published": "2026-11-29T17:50:15+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "7748aaff2bff1517",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "College Radio Is Finding New Life Off the Algorithm",
+    "link": "https://www.rollingstone.com/music/music-features/college-radio-algorithm-streaming-1235661542/",
+    "summary": "Student DJs are taking to campus airwaves with deep cuts, local bands and adventurous shows — building communities around the human experience of choosing what to play",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Depeche Mode",
+      "Husker Du",
+      "long reads",
+      "Pavement",
+      "Radio"
+    ],
+    "published": "2026-11-29T16:34:50+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "5916cb34cbe83bfb",
+    "source": "Slant (music)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Mike Love, Co-Founder and Lead Singer of the Beach Boys, Dies at 85",
+    "link": "https://www.slantmagazine.com/music/mike-love-the-beach-boys-dies-85/",
+    "summary": "Love formed the band in 1961 with his cousins Brian, Carl, and Dennis Wilson and Al Jardine. The post Mike Love, Co-Founder and Lead Singer of the Beach Boys, Dies at 85 appeared first on Slant Magazine .",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "News",
+      "Mike Love",
+      "the Beach Boys"
+    ],
+    "published": "2026-11-29T16:30:06+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "7ce7abbf303f2dd3",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
+    "link": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/",
+    "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Beach Boys",
+      "Mike Love",
+      "Rock and Roll Hall of Fame",
+      "Video"
+    ],
+    "published": "2026-11-29T16:17:15+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "7662ffa627bb72af",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Katseye Postpone Mexico City Show Due to Illness",
+    "link": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/",
+    "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Katseye"
+    ],
+    "published": "2026-11-29T15:41:53+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "0531d61dd503236c",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery",
+    "link": "https://consequence.net/2026/11/brann-dailor-mastodon-heart-surgery/",
+    "summary": "Dailor's cardiologist discovered a potentially deadly aortic aneurysm during a recent routine checkup. Mastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery Alex Young",
+    "full_text": false,
+    "categories": [
+      "Heavy Consequence",
+      "Heavy Music News",
+      "Music",
+      "Music News",
+      "News",
+      "Hard Rock",
+      "Heavy Metal"
+    ],
+    "published": "2026-11-29T15:41:33+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "a9ea6b429c14dec0",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
+    "link": "https://pitchfork.com/story/watch-the-university-of-illinois-marching-band-cover-sufjan-stevens-chicago/",
+    "summary": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Video"
+    ],
+    "published": "2026-11-29T15:41:01+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "f739f602a440d9e1",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "KATSEYE Cancel Another Show At The Last Minute",
+    "link": "https://stereogum.com/2522559/katseye-cancel-another-show-at-the-last-minute-2/news/",
+    "summary": "The post KATSEYE Cancel Another Show At The Last Minute appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Katseye"
+    ],
+    "published": "2026-11-29T15:03:53+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "8ed11074daee201e",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Ginuwine stars in a bizarre AI video game",
+    "link": "https://theneedledrop.com/news/ginuwine-stars-in-new-ai-video-game/",
+    "summary": "Just play Grand Theft Auto VI instead.",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Ginuwine"
+    ],
+    "published": "2026-11-29T13:27:52+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "832b2ac9434f1882",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jamie Miller’s ‘Babydoll’ is Longest-Running U.K. No. 1 by a Welsh Act in 56 Years",
+    "link": "https://www.billboard.com/music/chart-beat/jamie-miller-babydoll-sixth-week-1236390625/",
+    "summary": "The last Welsh act to achieve a six-week run came in 1971.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Billboard UK Charts"
+    ],
+    "published": "2026-11-29T10:36:34+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
+    "id": "dacc0b243d5627d4",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
+    "link": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
+    "summary": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Billboard UK",
+      "Billboard UK Charts",
+      "genre pop"
+    ],
+    "published": "2026-11-29T10:36:11+00:00",
+    "collected": "2026-11-30T10:53:20.138798+00:00"
+  },
+  {
     "id": "b2776699b62461b5",
     "source": "NME",
     "source_type": "news",
@@ -41643,1497 +42305,6 @@
       "Pop"
     ],
     "published": "2026-10-31T11:42:15+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "0e56fc1317e47e7c",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "“Blue dot fever”: Lily Allen dresses up as Ticketmaster unsold seat map for Halloween",
-    "link": "https://www.nme.com/news/music/blue-dot-fever-lily-allen-ticketmaster-unsold-seat-map-halloween-3974727?utm_source=rss&utm_medium=rss&utm_campaign=blue-dot-fever-lily-allen-ticketmaster-unsold-seat-map-halloween",
-    "summary": "The singer was poking fun at the ticket sales controversy surrounding her recent North American tour The post “Blue dot fever”: Lily Allen dresses up as Ticketmaster unsold seat map for Halloween appeared first on NME .",
-    "categories": [
-      "Music News",
-      "News",
-      "Halloween",
-      "Pop"
-    ],
-    "published": "2026-10-31T10:41:59+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "652b79097e650a99",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Greta Thunberg, Paloma Faith and Nemahsis join Macklemore at London ‘Free Palestine’ tour finale",
-    "link": "https://www.nme.com/news/music/greta-thunberg-paloma-faith-and-nemahsis-join-macklemore-at-london-free-palestine-tour-finale-3974723?utm_source=rss&utm_medium=rss&utm_campaign=greta-thunberg-paloma-faith-and-nemahsis-join-macklemore-at-london-free-palestine-tour-finale",
-    "summary": "The sold-out Wembley concert also featured speeches from Holocaust survivor Stephen Kapos and Palestinian activist Arab Barghouthi The post Greta Thunberg, Paloma Faith and Nemahsis join Macklemore at London ‘Free Palestine’ tour finale appeared first on NME .",
-    "categories": [
-      "Music News",
-      "News",
-      "Politics"
-    ],
-    "published": "2026-10-31T09:33:07+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "fa5df87392b4755d",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "My Chemical Romance’s Gerard Way reveals plans to make new album in 2027 and return to touring in 2028",
-    "link": "https://www.nme.com/news/music/my-chemical-romance-gerard-way-plans-new-album-2027-touring-2028-3974719?utm_source=rss&utm_medium=rss&utm_campaign=my-chemical-romance-gerard-way-plans-new-album-2027-touring-2028",
-    "summary": "The band also reunited with The Used's Bert McCracken onstage for the first time since 2005 and debuted a rare ‘Danger Days’ track The post My Chemical Romance’s Gerard Way reveals plans to make new album in 2027 and return to touring in 2028 appeared first on NME .",
-    "categories": [
-      "Music News",
-      "News",
-      "Emo"
-    ],
-    "published": "2026-10-31T08:42:13+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "3a04682226d78929",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.5,
-    "title": "Drukqs (25th Anniversary Edition)",
-    "link": "https://pitchfork.com/reviews/albums/aphex-twin-drukqs-25th-anniversary-edition/",
-    "summary": "Richard D. James’ once divisive 2001 album today looks, with 25 years of hindsight, like the keystone of his career, joining rave mischief and academic rigor in a sprawling, 100-minute package.",
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-10-31T04:00:00+00:00",
-    "collected": "2026-11-01T02:37:20.954629+00:00"
-  },
-  {
-    "id": "166a0375beaef64f",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Live Nation Defends My Chemical Romance’s Dallas Cowboys Cheerleaders Lookalikes: It Was ‘Parody’",
-    "link": "https://www.rollingstone.com/music/music-news/live-nation-my-chemical-romance-dallas-cowboys-cheerleaders-1235650825/",
-    "summary": "The cheer squad sued the band and the concert promoter last week, asking for damages and a trial",
-    "categories": [
-      "Music",
-      "Music News",
-      "controversy",
-      "courts and crime",
-      "Live Nation",
-      "My Chemical Romance"
-    ],
-    "published": "2026-10-31T02:55:00+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "0b17888f22818f50",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Harryween Is Back From Dead: Harry Styles Dons ‘X Factor’ Outfit for Stevie Wonder Cover",
-    "link": "https://www.rollingstone.com/music/music-news/harry-styles-harryween-stevie-wonder-x-factor-isnt-lovely-1235650398/",
-    "summary": "Singer performs \"Isn't She Lovely,\" his X Factor audition song at age 16, for penultimate MSG concert of 30-night residency",
-    "categories": [
-      "Music",
-      "Music News",
-      "Harry Styles"
-    ],
-    "published": "2026-10-31T02:38:47+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "e5a3fa820dfb7fc3",
-    "source": "The Needle Drop (YouTube)",
-    "source_type": "video",
-    "weight": 1.5,
-    "title": "J. COLE IS NOT RETIRING NOW 😒",
-    "link": "https://www.youtube.com/shorts/SNqixcQEJYo",
-    "summary": "#music #jcole #rap #hiphop",
-    "categories": [],
-    "published": "2026-10-31T00:54:16+00:00",
-    "collected": "2026-11-01T09:31:24.640214+00:00"
-  },
-  {
-    "id": "c04eb0429a867c43",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Atlas Sound returns with \"Octoberland,\" first new song in 15 years",
-    "link": "https://theneedledrop.com/news/atlas-sound-returns-with-octoberland-first-new-song-in-15-years/",
-    "summary": "Bradford Cox shares a self-directed music video alongside the long-awaited single.",
-    "categories": [
-      "News",
-      "atlas sound",
-      "deerhunter"
-    ],
-    "published": "2026-10-31T00:19:58+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "49ae5b05934ca9d4",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "GloRilla, Boyfriend Dress Up Like Ciara, Bow Wow for Halloween",
-    "link": "https://www.xxlmag.com/glorilla-brandon-ingram-ciara-bow-wow-like-you-halloween-costume/",
-    "summary": "glorillapimp/Instagram/Bow Wow/YouTube",
-    "categories": [
-      "News",
-      "Bow Wow",
-      "Ciara",
-      "GloRilla"
-    ],
-    "published": "2026-10-31T00:17:05+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "9ec482d5c3943baa",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bleech 9:3 Release Cover of The Cure’s ‘Lullaby’",
-    "link": "https://www.udiscovermusic.com/news/bleech-9-3-the-cure-lullaby/",
-    "summary": "The band says the song helped it explore new sonic directions while beginning work on its debut album.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Alternative",
-      "Bleech 9:3",
-      "Bleed",
-      "Homepage Featured",
-      "Live Music",
-      "Lullaby",
-      "Tourniquet"
-    ],
-    "published": "2026-10-30T23:16:34+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "a16dedfe5e498cea",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Raye to Voice Character and Pen Music for Benny Safdie Film Based on 1976 Novel ‘Lizard Music’",
-    "link": "https://www.rollingstone.com/music/music-news/raye-benny-safdie-film-lizard-music-novel-1235650792/",
-    "summary": "Dwayne Johnson, Alicia Silverstone, Regina Hall, Colman Domingo, Jeff Goldblum, Rachel McAdams, and more will also feature in the film",
-    "categories": [
-      "Music",
-      "Music News",
-      "Benny Safdie",
-      "Raye"
-    ],
-    "published": "2026-10-30T23:04:53+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "f83a74f39034add3",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Nettspend’s ‘Virginia Creeper’ Features Six New Tracks",
-    "link": "https://www.udiscovermusic.com/news/nettspend-virginia-creeper-ep/",
-    "summary": "The six-track release includes 'LL50,' a tribute to Nettspend’s late friend BloodHound Q50.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "early life crisis",
-      "Hip-Hop",
-      "Homepage Featured",
-      "LL50",
-      "Nettspend",
-      "Virginia Creeper"
-    ],
-    "published": "2026-10-30T22:48:44+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "0fd86f67e7a2cf9f",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Listen to Cold War Kids’ Newly Completed ‘Robbers & Cowards’ Songs",
-    "link": "https://www.udiscovermusic.com/news/cold-war-kids-robbers-cowards-20th-anniversary-out-now/",
-    "summary": "The expanded set adds four songs from the album era and six recordings from the band’s 2007 tour.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "20th anniversary",
-      "Alternative",
-      "Cold War Kids",
-      "Complete Cowards",
-      "Hang Me Up to Dry",
-      "Homepage Featured",
-      "Live Music",
-      "Phantogram",
-      "Reissues",
-      "Robbers & Cowards",
-      "Rock",
-      "UMe",
-      "Vinyl"
-    ],
-    "published": "2026-10-30T22:16:52+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "b3234eea32268f97",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "48 Hip-Hop-Inspired Jeopardy! Clues Featuring Rappers",
-    "link": "https://www.xxlmag.com/hip-hop-jeopardy-clues/",
-    "summary": "Theo Wargo/Getty Images for The Rock and Roll Hall of Fame/Daniel Boczarski/Getty Images for iHeartRadio/Mark Blinch/Getty Images/Amanda Edwards/Getty Images",
-    "categories": [
-      "News",
-      "50 Cent",
-      "A$AP Rocky",
-      "Beastie Boys",
-      "Biggie",
-      "biggie smalls",
-      "Cam'ron",
-      "Chance The Rapper",
-      "Chuck D",
-      "Coolio",
-      "cypress hill",
-      "Desiigner",
-      "Dr. Dre",
-      "Drake",
-      "Eminem",
-      "Fat Joe",
-      "Feature",
-      "Fetty Wap",
-      "Frank Ocean",
-      "Future",
-      "Galleries",
-      "Gallery",
-      "Grandmaster Flash",
-      "Ice Spice",
-      "Ice-T",
-      "Iggy Azalea",
-      "ILoveMakonnen",
-      "Jay-Z",
-      "Jeopardy",
-      "JID",
-      "Kendrick Lamar",
-      "Lil Wayne",
-      "Lupe Fiasco",
-      "Maxo Kream",
-      "MC Hammer",
-      "Megan Thee Stallion",
-      "Nicki Minaj",
-      "notorious b.i.g",
-      "Organized Noize",
-      "Public Enemy",
-      "Shock G",
-      "Snoop Dogg",
-      "Sonny Digital",
-      "T-Pain",
-      "The Beastie Boys"
-    ],
-    "published": "2026-10-30T22:11:22+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "6e3b6a60c8d3c71a",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mergui Releases ‘GF’ Ahead of ‘Gut Feeling’ EP",
-    "link": "https://www.udiscovermusic.com/news/mergui-gf/",
-    "summary": "The single explores the uncertainty of falling for someone and deciding to take a chance.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "GF",
-      "Gut Feeling",
-      "Homepage Featured",
-      "Jesse Shatkin",
-      "Mergui",
-      "Pop"
-    ],
-    "published": "2026-10-30T22:04:59+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "4ea9a8854f166135",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Kirk Franklin Splits New Album Between Studio And Live Sets",
-    "link": "https://www.udiscovermusic.com/news/kirk-franklin-i-am-what-i-am-out-now/",
-    "summary": "The 14-track double-disc pairs seven choir-rooted live recordings with seven studio tracks and six guest artists.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Davido",
-      "GloRilla",
-      "Homepage Featured",
-      "I Am What I Am",
-      "Karen Clark Sheard",
-      "Kirk Franklin",
-      "R&B"
-    ],
-    "published": "2026-10-30T21:53:21+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "fe4140f389bd8e70",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Proderics x Melodybloom’s ‘true eyes’ Video",
-    "link": "https://www.udiscovermusic.com/news/proderics-melodybloom-true-eyes/",
-    "summary": "The track follows 'wasted time' and draws on betrayal, darker production and Linkin Park.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Alternative",
-      "Homepage Featured",
-      "Music Videos",
-      "proderics x melodybloom",
-      "Republic Records",
-      "strangers",
-      "true eyes"
-    ],
-    "published": "2026-10-30T21:35:35+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "5b524136d496f49e",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Grief Is Universal — And Very Specific’: Diana Silvers on Her Devastatingly Beautiful New Record",
-    "link": "https://www.rollingstone.com/music/music-features/diana-silvers-interview-daughter-of-sorts-album-1235636948/",
-    "summary": "Her new folk album Daughter of Sorts is a reflection on loss and the transition from girlhood to womanhood",
-    "categories": [
-      "Music",
-      "Music Features",
-      "Diana Silvers"
-    ],
-    "published": "2026-10-30T21:28:52+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "846fc8709ce533af",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Joshua Redman Shares Sonny Rollins Tribute Album’s Title Track",
-    "link": "https://www.udiscovermusic.com/news/joshua-redman-if-ever-i-would-leave-you/",
-    "summary": "Redman recorded the Sonny Rollins standard with pianist Kevin Hays, bassist Larry Grenadier, and drummer Marcus Gilmore.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Homepage Featured",
-      "If Ever I Would Leave You",
-      "If Ever You Would Leave Us (we play for Rollins)",
-      "Jazz",
-      "Joshua Redman",
-      "Kevin Hays",
-      "Larry Grenadier",
-      "Marcus Gilmore",
-      "Sonny Rollins"
-    ],
-    "published": "2026-10-30T21:28:26+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "c33bbb2da91e9899",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bradford Cox Releases New Atlas Sound Song “Octoberland”: Steam",
-    "link": "https://consequence.net/2026/10/bradford-cox-atlas-sound-octoberland/",
-    "summary": "Marking the project's first new music in 15 years. Bradford Cox Releases New Atlas Sound Song “Octoberland”: Steam Alex Young",
-    "categories": [
-      "News Bites",
-      "Music",
-      "Music News",
-      "News",
-      "Alternative Rock"
-    ],
-    "published": "2026-10-30T21:17:56+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "260aeebcc1fac230",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Joe Budden Makes a Surprise Appearance as a Rapper on Law & Order",
-    "link": "https://www.xxlmag.com/joe-budden-cameo-appearance-law-order/",
-    "summary": "big_business_/X (2)",
-    "categories": [
-      "News",
-      "Joe Budden"
-    ],
-    "published": "2026-10-30T21:14:18+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "f25432c17b737881",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Triumph Cancel Fall Leg of 50th Anniversary Tour “Due to Sudden and Unexpected Medical Circumstances”",
-    "link": "https://consequence.net/2026/10/triumph-cancel-fall-tour/",
-    "summary": "The veteran Canadian rock band were set to embark on the second leg of their first tour in 30 years. Triumph Cancel Fall Leg of 50th Anniversary Tour “Due to Sudden and Unexpected Medical Circumstances” Spencer Kaufman",
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Heavy Music Concerts",
-      "Music",
-      "Music News",
-      "News",
-      "Classic Rock",
-      "Hard Rock"
-    ],
-    "published": "2026-10-30T21:12:19+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "63ecc7267eeee3ec",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Atlas Sound – “Octoberland”",
-    "link": "https://stereogum.com/2516185/atlas-sound-octoberland/music/",
-    "summary": "The post Atlas Sound – “Octoberland” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Atlas Sound",
-      "Bradford Cox"
-    ],
-    "published": "2026-10-30T21:05:06+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "cf65cbef4c3b5f37",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Listen to the First Atlas Sound Song in 15 Years",
-    "link": "https://pitchfork.com/story/listen-to-the-first-atlas-sound-song-in-15-years/",
-    "summary": "“Octoberland” also arrives with a music video",
-    "categories": [
-      "News",
-      "Audio"
-    ],
-    "published": "2026-10-30T21:03:48+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "02aecbac7a5ef83f",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Haiden Henderson Releases Debut Album ‘bleach’",
-    "link": "https://www.udiscovermusic.com/news/haiden-henderson-bleach-out-now/",
-    "summary": "The 13-track set was produced by Benny Cassette and co-produced by Henderson.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Bleach",
-      "domino",
-      "Haiden Henderson",
-      "Homepage Featured",
-      "Live Music",
-      "Music Videos",
-      "Pop",
-      "The ‘dumblond’ Tour"
-    ],
-    "published": "2026-10-30T20:08:38+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "2652a9cbcdd733c3",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Takeoff's Estate Claims His Rape Accuser Deleted Texts - Report",
-    "link": "https://www.xxlmag.com/takeoff-rape-accuser-deleted-texts/",
-    "summary": "Rich Fury/Getty Images for Global Citizen",
-    "categories": [
-      "News",
-      "Migos",
-      "Takeoff"
-    ],
-    "published": "2026-10-30T20:03:11+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "a576fa7652cad8ce",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mariah Carey Marks ‘Glitter’ Anniversary With Deluxe Edition",
-    "link": "https://www.udiscovermusic.com/news/mariah-carey-glitter-25th-anniversary-editions-out-now-2/",
-    "summary": "The 27-track set adds vault recordings, alternate takes and remixes, alongside two new colored-vinyl editions.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "25th Anniversary",
-      "Def Jam Records",
-      "Glitter",
-      "Homepage Featured",
-      "Loverboy",
-      "Mariah Carey",
-      "Music Videos",
-      "Pop",
-      "R&B",
-      "Reissues",
-      "Soundtracks",
-      "Vinyl"
-    ],
-    "published": "2026-10-30T19:58:56+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "28b0b1ff9d8c5899",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rocket Williams, Pharrell's 17-Year-Old Son, Previews Some Beats",
-    "link": "https://www.xxlmag.com/pharrell-son-rocket-williams-producer/",
-    "summary": "rocketwilliams/Instagram/Claudio Lavenia/Getty Images",
-    "categories": [
-      "News",
-      "Pharrell"
-    ],
-    "published": "2026-10-30T19:47:09+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "b0a0b47ef7ac3bb4",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "You Can Now Share Your Pitchfork Reviews",
-    "link": "https://pitchfork.com/story/you-can-now-share-your-pitchfork-reviews/",
-    "summary": "Go ahead and send those 0.0s to 10.0s to your friends and family",
-    "categories": [
-      "News"
-    ],
-    "published": "2026-10-30T19:45:33+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "a5b798be3e075bf3",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jordan Davis Releases New Song ‘Steady Flame’",
-    "link": "https://www.udiscovermusic.com/news/jordan-davis-steady-flame/",
-    "summary": "The new track brings Davis back together with the four writers behind 'Buy Dirt' and 'Tucson Too Late.'",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Buy Dirt",
-      "CMA Awards",
-      "Country",
-      "Homepage Featured",
-      "Jordan Davis",
-      "Learn The Hard Way",
-      "Steady Flame",
-      "Tucson Too Late"
-    ],
-    "published": "2026-10-30T19:18:28+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "d73ddb77d085f016",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The 5 Best Songs Of The Week",
-    "link": "https://stereogum.com/2516038/the-5-best-songs-of-the-week-650/lists/the-5-best-songs-of-the-week/",
-    "summary": "The post The 5 Best Songs Of The Week appeared first on Stereogum .",
-    "categories": [
-      "Lists",
-      "The 5 Best Songs Of The Week",
-      "Factory Floor",
-      "nowhere else to be",
-      "The Healing Power Of Horses",
-      "Trinket",
-      "Yeule"
-    ],
-    "published": "2026-10-30T19:15:12+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "684d6c1131803ec5",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ministry Release Hate to Go (Take Out or Delivery), Their 17th and Final Album: Stream",
-    "link": "https://consequence.net/2026/10/ministry-hate-to-go-take-out-or-delivery-stream/",
-    "summary": "The legendary industrial band's final studio album is another politically charged effort. Ministry Release Hate to Go (Take Out or Delivery), Their 17th and Final Album: Stream Langdon Hickman",
-    "categories": [
-      "Album Streams",
-      "Heavy Consequence",
-      "Heavy Music News",
-      "Heavy New Music",
-      "Music",
-      "Music News",
-      "New Music Releases",
-      "News",
-      "Industrial",
-      "Industrial Metal"
-    ],
-    "published": "2026-10-30T19:07:45+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "71ffcaebcbbd3b22",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Where Has All The Folk-Rock Gone?",
-    "link": "https://stereogum.com/2516172/where-has-all-the-folk-rock-gone/columns/chained-to-the-rhythm/",
-    "summary": "Following pop music — especially at the stratum just below the A-list — sometimes feels like following a neverending dance of musicians' pivots. Artists, looking for a breakthrough and having less insight than ever into how to get one, don't develop linearly so much as trade sounds with one another. They shift toward or away from bedroom pop, '80s pop, acoustic pop, and so forth, and sometimes those pivots sync up well enough to look like a trend. This year, that trend is supposedly country music, which, if you believe the headlines, is steadily changing the charts. But that wasn't quite true the last couple of times we did this, and it still isn't. Sure, a few real-deal, deep-fried country artists like Ella Langley have blown up recently — or at least, with apologies to Kenny Atkinson, they've analytically blown up. A few pop artists, like Post Malone or (temporarily) Beyoncé, have deliberately set out to make real-deal country music of their own. Shaboozey is happy to carve space out",
-    "categories": [
-      "Chained To The Rhythm: The Month In Pop",
-      "Columns",
-      "Antonio Cipriano",
-      "Chappell Roan",
-      "Emilia",
-      "Faouzia",
-      "Jamie Miller",
-      "Lisa",
-      "Olivia Rodrigo",
-      "Remi Wolf",
-      "Russ",
-      "Say Now",
-      "SMITH",
-      "Sophia Stel",
-      "Tate McRae"
-    ],
-    "published": "2026-10-30T19:00:08+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "41ba197dff237f99",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Heavy Song of the Week: Ministry Go Out with a Bang on “Crickets”",
-    "link": "https://consequence.net/2026/10/heavy-song-of-the-week-ministry-crickets/",
-    "summary": "Ministry revisit their classic sound on \"Crickets\" from their final album, Hate to Go. Heavy Song of the Week: Ministry Go Out with a Bang on “Crickets” Langdon Hickman",
-    "categories": [
-      "Top Song of the Week",
-      "Heavy Consequence",
-      "Music",
-      "Black Metal",
-      "Doom Metal",
-      "Heavy Song of the Week",
-      "Industrial Metal",
-      "Progressive Metal",
-      "Progressive rock"
-    ],
-    "published": "2026-10-30T18:59:49+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "c7bd2575f62d9fec",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bose’s QuietComfort Headphones Are $160 Off for a Limited Time",
-    "link": "https://consequence.net/2026/10/bose-quietcomfort-headphones-are-160-off/",
-    "summary": "That's a 45% off discount from their normal price. Bose’s QuietComfort Headphones Are $160 Off for a Limited Time Scoop Harrison",
-    "categories": [
-      "News Bites",
-      "Music",
-      "Music News",
-      "News",
-      "Tech News",
-      "Amazon",
-      "Bose",
-      "Headphones"
-    ],
-    "published": "2026-10-30T18:44:48+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "1d7cd32c7ab5cc35",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lil Baby Insists He Never Fell Off",
-    "link": "https://www.xxlmag.com/lil-baby-fall-off-atlanta-rappers-issues/",
-    "summary": "Popcast/YouTube",
-    "categories": [
-      "News",
-      "Lil Baby"
-    ],
-    "published": "2026-10-30T18:32:54+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "7dc756596526bdb4",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Zack de la Rocha: Turnstile Are a “Bridge” to Bad Brains, Minor Threat, and The Clash",
-    "link": "https://consequence.net/2026/10/zack-de-la-rocha-turnstile/",
-    "summary": "The Rage Against the Machine vocalists weighs in on the impact of Turnstile. Zack de la Rocha: Turnstile Are a “Bridge” to Bad Brains, Minor Threat, and The Clash Spencer Kaufman",
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music News",
-      "News",
-      "Hardcore",
-      "Punk"
-    ],
-    "published": "2026-10-30T18:29:46+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "56002e9f1fad909f",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "bloodsports – “Ten Thousand Feet”",
-    "link": "https://stereogum.com/2516011/bloodsports-ten-thousand-feet/music/",
-    "summary": "The post bloodsports – “Ten Thousand Feet” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "bloodsports"
-    ],
-    "published": "2026-10-30T18:27:25+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "e9c4ddda0b16849a",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Doechii – “Lock Jaw”",
-    "link": "https://stereogum.com/2516176/doechii-lock-jaw/music/",
-    "summary": "The post Doechii – “Lock Jaw” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Doechii",
-      "Taya Lee"
-    ],
-    "published": "2026-10-30T18:22:48+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "044a75d1b166b61e",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Paul Smith – “Lay Your Head Down”",
-    "link": "https://stereogum.com/2516170/paul-smith-lay-your-head-down/music/",
-    "summary": "The post Paul Smith – “Lay Your Head Down” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "David Brewis",
-      "Field Music",
-      "Maxïmo Park",
-      "Paul Smith"
-    ],
-    "published": "2026-10-30T18:15:01+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "33eaa0bdf9124e6d",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Belly Gang Kushington Is The New Old Atlanta",
-    "link": "https://stereogum.com/2516155/belly-gang-kushington-is-the-new-old-atlanta/columns/say-whats-real-the-month-in-rap/",
-    "summary": "Even speaking to him through a Zoom call, and actually being from the area myself, it’s hard to say I’ve ever met someone more Atlanta than Belly Gang Kushington. Meshed with a husky baritone, his thick Adamsville drawl sounds like he’s got molasses and tobacco slathered through his jaw. If you ask him about his family, he’ll tell you about his ghetto fabulous great-auntie, who loved to read the Bible and cook chicken for their church pastor and others in the neighborhood. Maybe he’ll mention seeing pictures of his cousin, who he calls his mama, going to Freaknik. When I mention growing up in Cobb County and feeling a sense of pride when Jermaine Dupri and Ludacris dropped “Welcome To Atlanta,” he tells me he was actually on the set of the video shoot. Namely, the part where Luda and JD party at 112. His cousin, who he calls his mama, was in the video. The post Belly Gang Kushington Is The New Old Atlanta appeared first on Stereogum .",
-    "categories": [
-      "Columns",
-      "Interviews",
-      "Say What's Real: The Month In Rap",
-      "21 Savage",
-      "Belly Gang Kushington",
-      "Boldy James",
-      "City Girls",
-      "Don Toliver",
-      "Drake",
-      "Gunna",
-      "JT",
-      "Karrahbooo",
-      "Lefty Gunplay",
-      "Megan Thee Stallion",
-      "Offset",
-      "Shordie Shordie",
-      "Young Nudy",
-      "Yung Miami"
-    ],
-    "published": "2026-10-30T18:00:21+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "913621991d4648a2",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Esmerelda Road – “Here Honey”",
-    "link": "https://stereogum.com/2516160/esmerelda-road-here-honey/music/",
-    "summary": "The post Esmerelda Road – “Here Honey” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Esmerelda Road"
-    ],
-    "published": "2026-10-30T17:58:46+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "050cb97c99ea3681",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rick Ross' Felony Battery Charge Dropped in DV Case",
-    "link": "https://www.xxlmag.com/rick-ross-felony-battery-charge-dropped/",
-    "summary": "Ayisha Collins/Getty Images",
-    "categories": [
-      "News",
-      "Rick Ross"
-    ],
-    "published": "2026-10-30T17:58:09+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "dbd95ffafee3c279",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Rumors of Coachella’s 2027 headliners are afloat",
-    "link": "https://theneedledrop.com/news/rumors-of-coachellas-2027-headliners-are-afloat/",
-    "summary": "The full Coachella lineup is expected to be announced \"soon.\"",
-    "categories": [
-      "News",
-      "coachella"
-    ],
-    "published": "2026-10-30T17:53:07+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "3cd3abe4589a795b",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Today's Release Highlights (10/30/26)",
-    "link": "https://theneedledrop.com/todays-release-highlights-10-30-26/",
-    "summary": "#newmusic",
-    "categories": [
-      "Editorial",
-      "Today's Release Highlights"
-    ],
-    "published": "2026-10-30T17:47:55+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "ba10237035aa6e0b",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Queens of the Stone Age Release New Album Perfecth: Stream",
-    "link": "https://consequence.net/2026/10/queens-of-the-stone-age-perfecth-album-stream/",
-    "summary": "Josh Homme and company are back with a new nine-song effort. Queens of the Stone Age Release New Album Perfecth: Stream Langdon Hickman",
-    "categories": [
-      "Album Streams",
-      "Heavy Consequence",
-      "Heavy Music News",
-      "Heavy New Music",
-      "Music",
-      "Music News",
-      "New Music Releases",
-      "News",
-      "Alternative Rock",
-      "Hard Rock"
-    ],
-    "published": "2026-10-30T17:44:32+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "0ef594d630f1bf27",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Florence and the Machine Announce Everybody Scream Tour Live Album",
-    "link": "https://pitchfork.com/story/florence-and-the-machine-announce-everybody-scream-tour-live-album/",
-    "summary": "The 22-track effort is out next week",
-    "categories": [
-      "News",
-      "New Releases"
-    ],
-    "published": "2026-10-30T17:38:31+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "4bcdc5fdf5467dff",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "doseone, Fatboi Sharif, & steel tipped dove Release New Album Truth Ugly",
-    "link": "https://stereogum.com/2516152/doseone-fatboi-sharif-steel-tipped-dove-release-new-album-truth-ugly/music/",
-    "summary": "The post doseone, Fatboi Sharif, & steel tipped dove Release New Album <em>Truth Ugly</em> appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Doseone",
-      "Fatboi Sharif",
-      "Steel Tipped Dove"
-    ],
-    "published": "2026-10-30T17:20:19+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "47d15694a26877a7",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rage Against The Machine & BTS Reportedly Turn Down Coachella; Dua Lipa, SZA, & Tame Impala “Nearly Confirmed”",
-    "link": "https://stereogum.com/2516146/rage-against-the-machine-reportedly-turn-down-coachella-dua-lipa-sza-tame-impala-nearly-confirmed/news/",
-    "summary": "The post Rage Against The Machine & BTS Reportedly Turn Down Coachella; Dua Lipa, SZA, & Tame Impala “Nearly Confirmed” appeared first on Stereogum .",
-    "categories": [
-      "News",
-      "BTS",
-      "Coachella",
-      "Dua Lipa",
-      "Rage Agaisnt The Machine",
-      "SZA",
-      "Tame Impala",
-      "Turnstile",
-      "Zack De La Rocha"
-    ],
-    "published": "2026-10-30T17:01:20+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "863860cd27d96886",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "5 Thoughts On Olivia Rodrigo’s Unraveled Tour",
-    "link": "https://stereogum.com/2516108/5-thoughts-on-olivia-rodrigos-unraveled-tour/reviews/concert-review/",
-    "summary": "The post 5 Thoughts On Olivia Rodrigo’s Unraveled Tour appeared first on Stereogum .",
-    "categories": [
-      "Concert Review",
-      "Reviews",
-      "Olivia Rodrigo"
-    ],
-    "published": "2026-10-30T16:48:38+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "ee73f1961f45aec9",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Heavy North Open A New Chapter With Latest Single, ‘Alive’",
-    "link": "https://www.clashmusic.com/news/the-heavy-north-open-a-new-chapter-with-latest-single-alive/",
-    "summary": "The Heavy North are bouncing back with their latest single, ‘Alive.’ A wholehearted embrace of blues-rock nostalgia, the Liverpool outfit put forward a gripping, heart-on-sleeve listen that connects far and wide. From beginning to end, the track centres itself on rich, autumnal acoustics, reflecting on themes of love, infatuation and… The post The Heavy North Open A New Chapter With Latest Single, ‘Alive’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "News",
-      "The Heavy North"
-    ],
-    "published": "2026-10-30T16:39:31+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "b877063f2e0ad7cc",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Molly Gone Mad’s Debut Album ‘Modern World’ Is A Huge Step Up",
-    "link": "https://www.clashmusic.com/news/molly-gone-mads-debut-album-modern-world-is-a-huge-step-up/",
-    "summary": "Molly Gone Mad have dropped their debut album ‘Modern World’. Piecing together a bold introduction, the sibling duo offer a contemporary spin on funk, soul and R&B that looks outward. Over fourteen tracks, the outfit pursues a groove-led instrumentation, discovering depth in their acoustics and true-to-self songwriting, which speaks to… The post Molly Gone Mad’s Debut Album ‘Modern World’ Is A Huge Step Up appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "News",
-      "Molly Gone Mad"
-    ],
-    "published": "2026-10-30T16:25:16+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "da2152415c39e9d5",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "SILVERWINGKILLER’s New EP ‘DESPERATE STRUGGLE’ Is Remarkable",
-    "link": "https://www.clashmusic.com/news/silverwingkillers-new-ep-desperate-struggle-is-remarkable/",
-    "summary": "SILVERWINGKILLER have shared their new EP ‘DESPERATE STRUGGLE’ in full. The Manchester based band have a fantastic sound, a bracing listen that is invigorating and inspired. A run of singles – such as ‘GUNMAN CORNER’ – epitomise their maverick aesthetic, blending live breakbeats, barbed analogue electronics, and vocals splitting between… The post SILVERWINGKILLER’s New EP ‘DESPERATE STRUGGLE’ Is Remarkable appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "News",
-      "SILVERWINGKILLER"
-    ],
-    "published": "2026-10-30T16:08:18+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "ddbef08f426bdf07",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lily Allen Dressed as an Empty Ticketmaster Map for Halloween",
-    "link": "https://pitchfork.com/story/lily-allen-dressed-as-an-empty-ticketmaster-map-for-halloween/",
-    "summary": "After scaling down her summer tour, Allen dressed up as every pop star’s nightmare: a pox of unsold tickets",
-    "categories": [
-      "News"
-    ],
-    "published": "2026-10-30T16:02:12+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "7805b82db62a5435",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Drake to Receive Biggest Record Deal of All Time, Says Akademiks",
-    "link": "https://www.xxlmag.com/drake-biggest-record-deal-all-time/",
-    "summary": "XNY/Star Max/GC Images/One Night With Steiny/YouTube",
-    "categories": [
-      "News",
-      "DJ Akademiks",
-      "Drake"
-    ],
-    "published": "2026-10-30T15:36:38+00:00",
-    "collected": "2026-11-01T10:59:35.314292+00:00"
-  },
-  {
-    "id": "7d34f8642f66ee72",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Fire-Toolz – “Clustered Around My Opening!”",
-    "link": "https://stereogum.com/2516134/fire-toolz-cluster-around-my-opening/music/",
-    "summary": "The post Fire-Toolz – “Clustered Around My Opening!” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Fire-Toolz"
-    ],
-    "published": "2026-10-30T15:34:26+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "b022ec87fa8b540e",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "fanclubwallet – “Creep-O”",
-    "link": "https://stereogum.com/2516129/fanclubwallet-creep-o/music/",
-    "summary": "The post fanclubwallet – “Creep-O” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "fanclubwallet"
-    ],
-    "published": "2026-10-30T15:19:48+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "598aa0b5091452b5",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Benny The Butcher – “Elevate”",
-    "link": "https://stereogum.com/2516124/benny-the-butcher-elevate/music/",
-    "summary": "The post Benny The Butcher – “Elevate” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Benny The Butcher"
-    ],
-    "published": "2026-10-30T14:54:26+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "09676b887261e680",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Easy Street: Queens Of The Stone Age Interviewed",
-    "link": "https://www.clashmusic.com/features/easy-street-queens-of-the-stone-age-interviewed/",
-    "summary": "Monday morning on the 13th of July 2026, and Queens Of The Stone Age are resting up in the Rosewood Hotel in Holborn ahead of this evening’s sold-out show at the Tottenham Hotspur Stadium. They’ll soon be warming up a crowd of more than 60,000, before their peers System Of A Down shake the… The post Easy Street: Queens Of The Stone Age Interviewed appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "Features",
-      "Queens Of The Stone Age"
-    ],
-    "published": "2026-10-30T14:40:34+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "3ce91900c8e200b9",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Or Best Offer Announce New Album It Will Appear : Hear “Fast Strong Horse”",
-    "link": "https://stereogum.com/2516091/or-best-offer-announce-new-album-it-will-appear-hear-fast-strong-horse/music/",
-    "summary": "The post Or Best Offer Announce New Album <em>It Will Appear </em>: Hear “Fast Strong Horse” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Or Best Offer"
-    ],
-    "published": "2026-10-30T14:38:22+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "e84a15d28d4fa321",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Former Deerlady Guitarist Magdalena Abrego Releases Solo Debut Xolo",
-    "link": "https://stereogum.com/2516113/former-deerlady-guitarist-magdalena-abrego-releases-solo-debut-xolo/music/",
-    "summary": "The post Former Deerlady Guitarist Magdalena Abrego Releases Solo Debut <em>Xolo</em> appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Deerlady",
-      "Magdalena Abrego"
-    ],
-    "published": "2026-10-30T14:20:54+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "2debbc27205008ed",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Miguel Atwood-Ferguson – ANANTA: Spirit of Coltrane",
-    "link": "https://www.clashmusic.com/reviews/miguel-atwood-ferguson-ananta-spirit-of-coltrane/",
-    "summary": "Hearing about an album of covers doesn’t normally send a chill through me. Hearing that there will be an album of John Coltrane covers/interpretations sets off internal alarm bells. Many have tried, and failed, to recreate what was groundbreaking, and special, about Coltrane’s work. Not only are the songs complex,… The post Miguel Atwood-Ferguson – ANANTA: Spirit of Coltrane appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "Reviews",
-      "Miguel Atwood-Ferguson"
-    ],
-    "published": "2026-10-30T14:02:49+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "c25b57dbbbb74e69",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "My Chemical Romance Release Prelude To The End Short Film Voiced By Phoebe Bridgers, Billie Eilish, & More",
-    "link": "https://stereogum.com/2516069/my-chemical-romance-release-prelude-to-the-end-short-film-voiced-by-phoebe-bridgers-billie-eilish-more/news/",
-    "summary": "The post My Chemical Romance Release <em>Prelude To The End</em> Short Film Voiced By Phoebe Bridgers, Billie Eilish, & More appeared first on Stereogum .",
-    "categories": [
-      "News",
-      "Billie Eilish",
-      "Hideo Kojima",
-      "John C. McGinley",
-      "Lauren Tsai",
-      "My Chemical Romance",
-      "Phoebe Bridgers"
-    ],
-    "published": "2026-10-30T13:55:13+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "b5d2af164d83e538",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "8 New Albums You Should Listen to Now: Diiv, Queens of the Stone Age, and More",
-    "link": "https://pitchfork.com/story/8-new-albums-you-should-listen-to-now-diiv-queens-of-the-stone-age/",
-    "summary": "Stream new releases from Diiv, Queens of the Stone Age, Kali Malone, and more",
-    "categories": [
-      "News",
-      "Out This Week"
-    ],
-    "published": "2026-10-30T13:52:20+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "efb8915785cac3c3",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jazmine Mary Announces New Album Country Milk: Hear “Shower Beer”",
-    "link": "https://stereogum.com/2516105/jazmine-mary-announces-new-album-country-milk-hear-shower-beer/music/",
-    "summary": "The post Jazmine Mary Announces New Album <em>Country Milk</em>: Hear “Shower Beer” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Cass Basil",
-      "Jazmine Mary",
-      "Vera Ellen",
-      "Yvette Parsons"
-    ],
-    "published": "2026-10-30T13:49:03+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "1d898075a7445f1c",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Juice Webster – Kind Of Fantasy",
-    "link": "https://www.clashmusic.com/reviews/juice-webster-kind-of-fantasy/",
-    "summary": "Sometimes there’s music that makes you feel like you’ve been listening to it your whole life. It immediately gets under your skin and stays in your head forever. Even when an artist is new, their songs might sound as iconic to you as, say, J Mascis or Jason Pierce’s stuff.… The post Juice Webster – Kind Of Fantasy appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "Reviews",
-      "Juice Webster"
-    ],
-    "published": "2026-10-30T13:48:29+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "b7c22fd7c27eb8fc",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lamb Rebrands As Lambb Following Complaint From Trip-Hop Duo, Shares New Single “OBSESSION”",
-    "link": "https://stereogum.com/2516019/lamb-lambb-rebrand-obsession-single/music/",
-    "summary": "The post Lamb Rebrands As Lambb Following Complaint From Trip-Hop Duo, Shares New Single “OBSESSION” appeared first on Stereogum .",
-    "categories": [
-      "New Music",
-      "Lamb",
-      "Lambb"
-    ],
-    "published": "2026-10-30T13:32:03+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "f005d859c94ebc7f",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Orca share new track \"Missing the subway\"",
-    "link": "https://theneedledrop.com/news/orca-share-new-track-missing-the-subway/",
-    "summary": "This is the alternative indie-pop duo's last single before their EP 'Shed' comes out on November 13th.",
-    "categories": [
-      "News",
-      "orca"
-    ],
-    "published": "2026-10-30T13:30:24+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "fef18d56dfad8490",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Tame Impala Cover “Kiss From A Rose”",
-    "link": "https://stereogum.com/2516062/tame-impala-cover-kiss-from-a-rose/news/",
-    "summary": "The post Tame Impala Cover “Kiss From A Rose” appeared first on Stereogum .",
-    "categories": [
-      "News",
-      "Seal",
-      "Tame Impala"
-    ],
-    "published": "2026-10-30T13:26:02+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "41aea165211b41d1",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jandek Retires From Live Shows",
-    "link": "https://stereogum.com/2516056/jandek-retires-from-live-shows/news/",
-    "summary": "The post Jandek Retires From Live Shows appeared first on Stereogum .",
-    "categories": [
-      "News",
-      "Jandek",
-      "Sheila Smith"
-    ],
-    "published": "2026-10-30T13:22:39+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "d9471cc5b3d92c7c",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Aerosmith Reunite Alongside Dave Grohl & Johnny Depp, Get Covered By Guns N’ Roses",
-    "link": "https://stereogum.com/2516046/aerosmith-reunite-alongside-dave-grohl-johnny-depp-get-covered-by-guns-n-roses/news/",
-    "summary": "The post Aerosmith Reunite Alongside Dave Grohl & Johnny Depp, Get Covered By Guns N’ Roses appeared first on Stereogum .",
-    "categories": [
-      "News",
-      "Aerosmith",
-      "Bill Burr",
-      "Billy Idol",
-      "Dave Grohl",
-      "Eric Church",
-      "Guns N' Roses",
-      "Heart",
-      "Johnny Depp",
-      "Sammy Hagar",
-      "Steve Stevens",
-      "Sully Erna",
-      "The Black Crowes",
-      "Warren Haynes"
-    ],
-    "published": "2026-10-30T13:22:11+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "25bdf7bbf972e0e4",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Shred Is Back For The Attack",
-    "link": "https://stereogum.com/2515758/shred-is-back-for-the-attack/columns/breaking-the-oath/",
-    "summary": "When the 22-year-old producer Mike Varney founded Shrapnel Records in 1980, it became the first dedicated metal label in the United States, beating Jonny Z’s Megaforce and Brian Slagel’s Metal Blade to market by two years. That’s perhaps a surprising distinction for a label with such a narrow stylistic focus. As the burgeoning thrash and death metal scenes pushed American metal to the bleeding edge of heavy music worldwide, Varney stuck to his guns. Shrapnel was founded to serve “a niche within a niche,” as Varney explained to Guitar World in a 2023 interview: “I wasn’t finding enough heavy rock records, and as a consumer, I was looking for the next guitar hero. As I tried to narrow the scope of my record label, it dawned on me that I could be the guy to discover the best new guitar players of the decade. I didn’t have any competition I knew of, so it seemed like a great niche where I could dig in and do something I loved.” The post Shred Is Back For The Attack appeared first on Stereo",
-    "categories": [
-      "Breaking The Oath: The Month In Metal",
-      "Columns",
-      "Andrew Lee",
-      "Dan Swanö",
-      "Deafheaven",
-      "Dis Fig",
-      "Djunah",
-      "Dungeon Serpent",
-      "Edoardo Taddei",
-      "Enslaved",
-      "Fili Bibiano's Fortress",
-      "Gabriel LeJeune",
-      "Gudsforladt",
-      "Mother Of Graves",
-      "Otras",
-      "Phil Tougas",
-      "Tony Iommi",
-      "Void"
-    ],
-    "published": "2026-10-30T13:21:03+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "9c21277c8caac368",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Sampa The Great – Nu Zamrock",
-    "link": "https://www.clashmusic.com/reviews/sampa-the-great-nu-zamrock/",
-    "summary": "Instilled with an unwavering confidence nourished by a rich lineage, Sampa The Great signals an anointed rebirth on her third album, ‘Nu Zamrock’. Sampa’s intense and fearless flow punches through a meld of hip-hop, rock, soul, funk, and Kalindula rhythms. Sampa lambasts suffocating industry standards on the nimble ‘Simon Says’,… The post Sampa The Great – Nu Zamrock appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "Reviews",
-      "Sampa The Great"
-    ],
-    "published": "2026-10-30T12:55:36+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "33fc77866e68ff69",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Phantogram Marks ‘Three’ Anniversary With New Releases",
-    "link": "https://www.udiscovermusic.com/news/phantogram-three-10th-anniversary-out-now/",
-    "summary": "The anniversary edition pairs a Smoky Sky Blue vinyl pressing with new artwork and a metallic foil cover.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "10th Anniversary",
-      "Aaron Hibell",
-      "Alternative",
-      "Funeral Pyre",
-      "Homepage Featured",
-      "Phantogram",
-      "Remix",
-      "Three",
-      "Vinyl",
-      "You Don’t Get Me High Anymore"
-    ],
-    "published": "2026-10-30T12:53:38+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "6b40b321a5b58eb6",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Kate Moss And Vogue Inspire FILLY’s ‘Kate S.O.S.’",
-    "link": "https://www.udiscovermusic.com/news/filly-kate-sos/",
-    "summary": "The Vienna-based artist drew on Kate Moss, Vogue, and early-2000s nightlife for the new collaboration.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Electronic",
-      "FILLY",
-      "Homepage Featured",
-      "Kate S.O.S.",
-      "The Stylist"
-    ],
-    "published": "2026-10-30T12:46:05+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "395c5e902b4f752b",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Gigi Perez Releases ‘Favor’ for Hunger Games Soundtrack",
-    "link": "https://www.udiscovermusic.com/news/gigi-perez-favor-hunger-games/",
-    "summary": "Perez wrote and produced the song with Aidan Hobbs ahead of the album’s November 13 release.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Dave Cobb",
-      "Favor",
-      "Gigi Perez",
-      "Homepage Featured",
-      "Soundtracks",
-      "The Hunger Games Sunrise On The Reaping",
-      "The Hunger Games: Sunrise on the Reaping (The Album)"
-    ],
-    "published": "2026-10-30T12:42:20+00:00",
-    "collected": "2026-11-01T11:57:00.184515+00:00"
-  },
-  {
-    "id": "9db903a761d0399e",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Wunderhorse Guitarist Harry Fowler Releases Surprise Solo Album ‘Blankets’",
-    "link": "https://www.clashmusic.com/news/wunderhorse-guitarist-harry-fowler-releases-surprise-solo-album-blankets/",
-    "summary": "Wunderhorse guitarist Harry Fowler has surprised fans with new solo album ‘Blankets’. Out now, the album landed without warning on streaming services a few moments ago, but it actually represents the culmination of more than a decade of work. Known for his key role in indie rock breakouts Wunderhorse, Harry… The post Wunderhorse Guitarist Harry Fowler Releases Surprise Solo Album ‘Blankets’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "News",
-      "Wunderhorse"
-    ],
-    "published": "2026-10-30T12:17:45+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "876abb047e2c0c77",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "bloodsports share new single, \"Ten Thousand Feet\"",
-    "link": "https://theneedledrop.com/news/bloodsports-share-new-single-ten-thousand-feet/",
-    "summary": "It's their first release since their 2025 debut, 'Anything Can Be A Hammer.'",
-    "categories": [
-      "News",
-      "bloodsports"
-    ],
-    "published": "2026-10-30T12:15:50+00:00",
-    "collected": "2026-10-31T02:35:28.792164+00:00"
-  },
-  {
-    "id": "6789299b7c9533bd",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Leigh-Anne Shares ‘My Ego Told Me To…Do A Fan Edition’",
-    "link": "https://www.clashmusic.com/news/leigh-anne-shares-my-ego-told-me-todo-a-fan-edition/",
-    "summary": "Leigh-Anne has a deluxe edition of her debut album. The pop queen’s solo debut landed earlier this year, with ‘My Ego Told Me To’ finding Leigh-Anne fully unpacking her identity a a woman of colour in British pop music. Leaning in to her heritage, it was a daring, ambitious album,… The post Leigh-Anne Shares ‘My Ego Told Me To…Do A Fan Edition’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "News",
-      "Leigh-Anne"
-    ],
-    "published": "2026-10-30T11:52:20+00:00",
-    "collected": "2026-11-01T10:09:51.242642+00:00"
-  },
-  {
-    "id": "f9aeb65ca1261b7c",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Meryl Streek Presents: Lessons They Don’t Teach You At School",
-    "link": "https://www.clashmusic.com/features/meryl-streek-presents-lessons-they-dont-teach-you-at-school/",
-    "summary": "Irish artist Meryl Streek is a force to be reckoned with. A one-man punk band from Dublin, his righteous lyrics act as a rallying cry for those pushed to society’s fringes. A searing live performer, Meryl Streek’s new album ‘Stories The Don’t Teach You At School’ is out now, and… The post Meryl Streek Presents: Lessons They Don’t Teach You At School appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "categories": [
-      "Features",
-      "Meryl Streek"
-    ],
-    "published": "2026-10-30T11:24:07+00:00",
     "collected": "2026-11-01T10:09:51.242642+00:00"
   }
 ]
