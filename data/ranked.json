@@ -1,14 +1,49 @@
 {
-  "week_start": "2026-11-21",
-  "week_end": "2026-11-27",
-  "generated": "2026-11-28T04:54:03.413375+00:00",
+  "week_start": "2026-11-28",
+  "week_end": "2026-12-04",
+  "generated": "2026-12-05T12:59:04.336935+00:00",
   "top": [
     {
-      "artist": "Chip",
-      "title": "CANNON",
-      "type": "ep",
-      "genre": "Hip-hop / R&B",
-      "release_date": "2026-11-27",
+      "artist": "Mike McCready",
+      "title": "Farewell to Seasons",
+      "type": "album",
+      "genre": "Rock / Alternative / Indie",
+      "release_date": "2026-12-01",
+      "date_source": "feeds",
+      "scores": [],
+      "sources": [
+        "Consequence"
+      ],
+      "mentions": [
+        {
+          "source": "Consequence",
+          "source_type": "news",
+          "weight": 1.0,
+          "mention": "announcement",
+          "score": null,
+          "headline": "Pearl Jam’s Mike McCready Unveils Title Track to Rock Opera Farewell to Seasons: Stream",
+          "link": "https://consequence.net/2026/11/pearl-jam-mike-mccready-farewell-to-seasons-song/",
+          "published": "2026-11-13T18:47:35+00:00"
+        }
+      ],
+      "fans": 8252,
+      "star_power": 0.56,
+      "personal": 0.0,
+      "personal_reason": "",
+      "coverage": 1.0,
+      "publications": [
+        "Consequence"
+      ],
+      "popularity": 0.868,
+      "rank_score": 0.174,
+      "avg_score": null
+    },
+    {
+      "artist": "Mark Lee",
+      "title": "Windmill",
+      "type": "album",
+      "genre": "Pop",
+      "release_date": "2026-12-04",
       "date_source": "feeds",
       "scores": [],
       "sources": [
@@ -21,105 +56,33 @@
           "weight": 1.0,
           "mention": "announcement",
           "score": null,
-          "headline": "Chip Links With Mavado, Govana For New Single ‘Deyah’",
-          "link": "https://www.clashmusic.com/news/chip-links-with-mavado-govana-for-new-single-deyah/",
-          "published": "2026-11-12T15:39:53+00:00"
+          "headline": "Mark Lee Announces New Album ‘Windmill’ and Drops New Video For ‘Happiest’",
+          "link": "https://www.clashmusic.com/news/mark-lee-announces-new-album-windmill-and-drops-new-video-for-happiest/",
+          "published": "2026-11-06T10:38:40+00:00"
         }
       ],
-      "fans": 116737,
-      "star_power": 0.724,
-      "personal": 0.22,
-      "personal_reason": "Similar to JME, Skepta",
+      "fans": 7646,
+      "star_power": 0.555,
+      "personal": 0.0,
+      "personal_reason": "",
       "coverage": 1.0,
       "publications": [
         "Clash"
       ],
-      "popularity": 0.392,
-      "rank_score": 0.204,
-      "avg_score": null
-    },
-    {
-      "artist": "Star's Revenge",
-      "title": "Star's Revenge II",
-      "type": "album",
-      "genre": "Rock / Alternative / Indie",
-      "release_date": "2026-11-27",
-      "date_source": "feeds",
-      "scores": [],
-      "sources": [
-        "NME",
-        "Pitchfork (news)",
-        "Stereogum",
-        "The Needle Drop (website)"
-      ],
-      "mentions": [
-        {
-          "source": "NME",
-          "source_type": "news",
-          "weight": 1.0,
-          "mention": "announcement",
-          "score": null,
-          "headline": "Geese’s Emily Green and Sunflower Bean’s Olive Faber return as Star’s Revenge with new album and breezy single ‘Don’t Worry Dynamite’",
-          "link": "https://www.nme.com/news/music/geeses-emily-green-and-sunflower-beans-olive-faber-return-as-stars-revenge-new-single-announce-album-listen-3975261?utm_source=rss&utm_medium=rss&utm_campaign=geeses-emily-green-and-sunflower-beans-olive-faber-return-as-stars-revenge-new-single-announce-album-listen",
-          "published": "2026-11-06T13:04:21+00:00"
-        },
-        {
-          "source": "Stereogum",
-          "source_type": "news",
-          "weight": 1.0,
-          "mention": "announcement",
-          "score": null,
-          "headline": "Star’s Revenge Announce New Album Star’s Revenge II: Hear “Don’t Worry Dynamite”",
-          "link": "https://stereogum.com/2516599/stars-revenge-announce-new-album-stars-revenge-ii-hear-dont-worry-dynamite/music/",
-          "published": "2026-11-05T16:15:45+00:00"
-        },
-        {
-          "source": "Pitchfork (news)",
-          "source_type": "news",
-          "weight": 1.0,
-          "mention": "announcement",
-          "score": null,
-          "headline": "Geese and Sunflower Bean Members Unite on New Album",
-          "link": "https://pitchfork.com/story/geese-and-sunflower-bean-members-unite-on-new-album/",
-          "published": "2026-11-05T15:18:41+00:00"
-        },
-        {
-          "source": "The Needle Drop (website)",
-          "source_type": "reviews",
-          "weight": 1.0,
-          "mention": "announcement",
-          "score": null,
-          "headline": "Geese's Emily Green and Sunflower Bean's Olive Faber announce new Star's Revenge album",
-          "link": "https://theneedledrop.com/news/geeses-emily-green-and-sunflower-beans-olive-faber-announce-new-stars-revenge-album/",
-          "published": "2026-11-05T13:20:31+00:00"
-        }
-      ],
-      "fans": 38,
-      "star_power": 0.227,
-      "personal": 0.0,
-      "personal_reason": "",
-      "coverage": 4.0,
-      "publications": [
-        "NME",
-        "Pitchfork",
-        "Stereogum",
-        "The Needle Drop"
-      ],
-      "popularity": 0.768,
-      "rank_score": 0.154,
+      "popularity": 0.866,
+      "rank_score": 0.173,
       "avg_score": null
     }
   ],
   "discover": [],
   "by_genre": {
-    "Pop": [],
-    "Hip-hop / R&B": [
+    "Pop": [
       {
-        "artist": "Chip",
-        "title": "CANNON",
-        "type": "ep",
-        "genre": "Hip-hop / R&B",
-        "release_date": "2026-11-27",
+        "artist": "Mark Lee",
+        "title": "Windmill",
+        "type": "album",
+        "genre": "Pop",
+        "release_date": "2026-12-04",
         "date_source": "feeds",
         "scores": [],
         "sources": [
@@ -132,94 +95,59 @@
             "weight": 1.0,
             "mention": "announcement",
             "score": null,
-            "headline": "Chip Links With Mavado, Govana For New Single ‘Deyah’",
-            "link": "https://www.clashmusic.com/news/chip-links-with-mavado-govana-for-new-single-deyah/",
-            "published": "2026-11-12T15:39:53+00:00"
+            "headline": "Mark Lee Announces New Album ‘Windmill’ and Drops New Video For ‘Happiest’",
+            "link": "https://www.clashmusic.com/news/mark-lee-announces-new-album-windmill-and-drops-new-video-for-happiest/",
+            "published": "2026-11-06T10:38:40+00:00"
           }
         ],
-        "fans": 116737,
-        "star_power": 0.724,
-        "personal": 0.22,
-        "personal_reason": "Similar to JME, Skepta",
+        "fans": 7646,
+        "star_power": 0.555,
+        "personal": 0.0,
+        "personal_reason": "",
         "coverage": 1.0,
         "publications": [
           "Clash"
         ],
-        "popularity": 0.392,
-        "rank_score": 0.204,
+        "popularity": 0.866,
+        "rank_score": 0.173,
         "avg_score": null
       }
     ],
+    "Hip-hop / R&B": [],
     "Rock / Alternative / Indie": [
       {
-        "artist": "Star's Revenge",
-        "title": "Star's Revenge II",
+        "artist": "Mike McCready",
+        "title": "Farewell to Seasons",
         "type": "album",
         "genre": "Rock / Alternative / Indie",
-        "release_date": "2026-11-27",
+        "release_date": "2026-12-01",
         "date_source": "feeds",
         "scores": [],
         "sources": [
-          "NME",
-          "Pitchfork (news)",
-          "Stereogum",
-          "The Needle Drop (website)"
+          "Consequence"
         ],
         "mentions": [
           {
-            "source": "NME",
+            "source": "Consequence",
             "source_type": "news",
             "weight": 1.0,
             "mention": "announcement",
             "score": null,
-            "headline": "Geese’s Emily Green and Sunflower Bean’s Olive Faber return as Star’s Revenge with new album and breezy single ‘Don’t Worry Dynamite’",
-            "link": "https://www.nme.com/news/music/geeses-emily-green-and-sunflower-beans-olive-faber-return-as-stars-revenge-new-single-announce-album-listen-3975261?utm_source=rss&utm_medium=rss&utm_campaign=geeses-emily-green-and-sunflower-beans-olive-faber-return-as-stars-revenge-new-single-announce-album-listen",
-            "published": "2026-11-06T13:04:21+00:00"
-          },
-          {
-            "source": "Stereogum",
-            "source_type": "news",
-            "weight": 1.0,
-            "mention": "announcement",
-            "score": null,
-            "headline": "Star’s Revenge Announce New Album Star’s Revenge II: Hear “Don’t Worry Dynamite”",
-            "link": "https://stereogum.com/2516599/stars-revenge-announce-new-album-stars-revenge-ii-hear-dont-worry-dynamite/music/",
-            "published": "2026-11-05T16:15:45+00:00"
-          },
-          {
-            "source": "Pitchfork (news)",
-            "source_type": "news",
-            "weight": 1.0,
-            "mention": "announcement",
-            "score": null,
-            "headline": "Geese and Sunflower Bean Members Unite on New Album",
-            "link": "https://pitchfork.com/story/geese-and-sunflower-bean-members-unite-on-new-album/",
-            "published": "2026-11-05T15:18:41+00:00"
-          },
-          {
-            "source": "The Needle Drop (website)",
-            "source_type": "reviews",
-            "weight": 1.0,
-            "mention": "announcement",
-            "score": null,
-            "headline": "Geese's Emily Green and Sunflower Bean's Olive Faber announce new Star's Revenge album",
-            "link": "https://theneedledrop.com/news/geeses-emily-green-and-sunflower-beans-olive-faber-announce-new-stars-revenge-album/",
-            "published": "2026-11-05T13:20:31+00:00"
+            "headline": "Pearl Jam’s Mike McCready Unveils Title Track to Rock Opera Farewell to Seasons: Stream",
+            "link": "https://consequence.net/2026/11/pearl-jam-mike-mccready-farewell-to-seasons-song/",
+            "published": "2026-11-13T18:47:35+00:00"
           }
         ],
-        "fans": 38,
-        "star_power": 0.227,
+        "fans": 8252,
+        "star_power": 0.56,
         "personal": 0.0,
         "personal_reason": "",
-        "coverage": 4.0,
+        "coverage": 1.0,
         "publications": [
-          "NME",
-          "Pitchfork",
-          "Stereogum",
-          "The Needle Drop"
+          "Consequence"
         ],
-        "popularity": 0.768,
-        "rank_score": 0.154,
+        "popularity": 0.868,
+        "rank_score": 0.174,
         "avg_score": null
       }
     ],

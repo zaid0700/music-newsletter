@@ -1561,5 +1561,19 @@
   ],
   "tags_checked": "2026-11-28T04:54:04.527193+00:00",
   "checked": "2026-11-28T04:54:04.527193+00:00"
+ },
+ "mikemccready|farewelltoseasons|album": {
+  "spotify": "https://open.spotify.com/album/7eyX9n8vh5SyR4I8cH8ltt",
+  "artist_id": "7njqqUBXHc5fpyXmUlfOUL",
+  "cover": "https://i.scdn.co/image/ab67616d0000b273c7c5a2393d8ddcbf6321be6e",
+  "source": "Spotify",
+  "checked": "2026-12-05T12:59:05.538637+00:00"
+ },
+ "marklee|windmill|album": {
+  "spotify": "https://open.spotify.com/album/0PsvB5n8Tk6Jfsx4tsd7pk",
+  "artist_id": "70DFixYAFPv4Pf9kgSfR9O",
+  "cover": "https://i.scdn.co/image/ab67616d0000b27393874d8cd6934be37e4b37f6",
+  "source": "Spotify",
+  "checked": "2026-12-05T12:59:05.538637+00:00"
  }
 }

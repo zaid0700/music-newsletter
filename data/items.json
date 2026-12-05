@@ -1,5 +1,41 @@
 [
   {
+    "id": "61e9c35aa8d1265f",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows",
+    "link": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+    "summary": "\"We'll wait until [Keith Richards is] feeling better\" The post Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Rock"
+    ],
+    "published": "2026-12-05T11:46:22+00:00",
+    "collected": "2026-12-05T12:58:40.673506+00:00"
+  },
+  {
+    "id": "f33bbc2359867e8b",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
+    "link": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
+    "summary": "The former bandmates made an appearance in Athens, Georgia last night (Friday December 4) The post Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Alternative",
+      "Indie",
+      "Rock"
+    ],
+    "published": "2026-12-05T10:17:57+00:00",
+    "collected": "2026-12-05T12:58:40.673506+00:00"
+  },
+  {
     "id": "d327ed501a1bcb59",
     "source": "NME",
     "source_type": "news",
@@ -43521,102 +43557,6 @@
       "shout out louds"
     ],
     "published": "2026-11-05T13:02:06+00:00",
-    "collected": "2026-11-06T02:43:43.077729+00:00"
-  },
-  {
-    "id": "4041f45c4b9fe8f9",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Liquid Mike propose afterlife as a box fan on new track \"Inanimate Object\"",
-    "link": "https://theneedledrop.com/news/liquid-mike-propose-afterlife-as-a-box-fan-on-new-track-inanimate-object/",
-    "summary": "Guided by punchy guitars and overdriven, upbeat melodies, the song highlights themes of grief and mortality.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "liquid mike"
-    ],
-    "published": "2026-11-05T12:42:25+00:00",
-    "collected": "2026-11-06T02:43:43.077729+00:00"
-  },
-  {
-    "id": "0ce2f2d75749b8e2",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bash Croft On Playing Himself, Celebrity Traitors And Making Pop Music",
-    "link": "https://www.clashmusic.com/features/bash-croft-on-playing-himself-celebrity-traitors-and-making-pop-music/",
-    "summary": "At just 24, actor-musician Sebastian ‘Bash’ Croft has seemingly done it all. After a childhood spent appearing on the boards of West End productions like Les Misérables and Oliver!, Croft’s acting career led him to the set of the nation’s beloved TV shows, where he played a young Eddard ‘Ned’ Stark in Game of Thrones and… The post Bash Croft On Playing Himself, Celebrity Traitors And Making Pop Music appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Bash Croft"
-    ],
-    "published": "2026-11-05T12:15:53+00:00",
-    "collected": "2026-11-06T02:43:43.077729+00:00"
-  },
-  {
-    "id": "b38de3c757bd524d",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Golden Dregs Announce New Album ‘UK Gothic’",
-    "link": "https://www.clashmusic.com/news/the-golden-dregs-announce-new-album-uk-gothic/",
-    "summary": "The Golden Dregs will release new album ‘UK Gothic’ in January. The band are led by songwriter Benjamin Woods, and are rooted in South London. Working with Joy Of Life International, new album ‘UK Gothic’ is both highly personal, and with a broad cultural sweep. “UK Gothic reflects on my… The post The Golden Dregs Announce New Album ‘UK Gothic’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "The Golden Dregs"
-    ],
-    "published": "2026-11-05T11:57:13+00:00",
-    "collected": "2026-11-06T02:43:43.077729+00:00"
-  },
-  {
-    "id": "6fae597ecaa48271",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bob Dylan Meets Pope Leo XIV",
-    "link": "https://www.clashmusic.com/news/bob-dylan-meets-pope-leo-xiv/",
-    "summary": "Bob Dylan was granted an audience with Pope Leo XIV during his stay in Rome. The songwriter is touring across Europe, and when the itinerary reached Rome he was seemingly invited to meet Pope Leo XIV. The Chicago born Pope is apparently an admirer of Dylan’s work, and quoted lyrics… The post Bob Dylan Meets Pope Leo XIV appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Bob Dylan"
-    ],
-    "published": "2026-11-05T11:40:26+00:00",
-    "collected": "2026-11-06T02:43:43.077729+00:00"
-  },
-  {
-    "id": "cdac9f2b04866565",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Allysha Joy Confirms New Album ‘Actions Of Love’",
-    "link": "https://www.clashmusic.com/news/allysha-joy-confirms-new-album-actions-of-love/",
-    "summary": "Allysha Joy will release her new album ‘Actions Of Love’ next year. The songwriter was raised in Melbourne / Naarm, and her open-ended style reflects the jazz and club sounds that permeate that city. Developing a close association with First Word Records, new album ‘Actions Of Love’ lands in Spring.… The post Allysha Joy Confirms New Album ‘Actions Of Love’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Allysha Joy"
-    ],
-    "published": "2026-11-05T11:26:45+00:00",
-    "collected": "2026-11-06T02:43:43.077729+00:00"
-  },
-  {
-    "id": "fad45d896fecbf13",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Silver Gore Return With ‘Just Like That’",
-    "link": "https://www.clashmusic.com/news/silver-gore-return-with-just-like-that/",
-    "summary": "Silver Gore have shared their new song ‘Just Like That’. The duo – Ava Gore and Ethan P. Flynn – emerged with last year’s impeccable ‘Dogs In Heaven’ EP, following this with a flurry of stand alone singles. Out now, ‘Just Like That’ is an impeccable pop song, with some… The post Silver Gore Return With ‘Just Like That’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Silver Gore"
-    ],
-    "published": "2026-11-05T11:07:23+00:00",
     "collected": "2026-11-06T02:43:43.077729+00:00"
   }
 ]

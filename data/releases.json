@@ -247,54 +247,6 @@
     ]
   },
   {
-    "artist": "M(h)aol",
-    "title": "Slander",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2027-02-26",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "M(h)aol Announce New Album Slander: Hear “Male Loneliness Epidemic”",
-        "link": "https://stereogum.com/2518569/mhaol-announce-new-album-slander-hear-male-loneliness-epidemic/music/",
-        "published": "2026-11-18T19:36:09+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Still Ruins",
-    "title": "Through The Glass",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2027-02-26",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Still Ruins Announce Debut Album Through The Glass: Hear “Armor Of Mourning”",
-        "link": "https://stereogum.com/2518427/still-ruins-announce-debut-album-through-the-glass-hear-armor-of-mourning/music/",
-        "published": "2026-11-17T17:11:00+00:00"
-      }
-    ]
-  },
-  {
     "artist": "beabadoobee",
     "title": "Bananas 4 Cats",
     "type": "album",
@@ -374,41 +326,6 @@
     ]
   },
   {
-    "artist": "Dutch Uncles",
-    "title": "Polygon Hotel",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2027-02-19",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Dutch Uncles Announce New Album Polygon Hotel: Hear “No Note”",
-        "link": "https://stereogum.com/2516440/dutch-uncles-announce-new-album-polygon-hotel-hear-no-note/music/",
-        "published": "2026-11-03T17:56:42+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Dutch Uncles Confirm New Album ‘Polygon Hotel’",
-        "link": "https://www.clashmusic.com/news/dutch-uncles-confirm-new-album-polygon-hotel/",
-        "published": "2026-11-03T17:52:51+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Horse Vision",
     "title": "Mouse",
     "type": "album",
@@ -440,30 +357,6 @@
         "headline": "Horse Vision Announce New Album Mouse: Hear “Proud Of Me”",
         "link": "https://stereogum.com/2518634/horse-vision-announce-new-album-mouse-hear-proud-of-me/music/",
         "published": "2026-11-19T15:06:13+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Miki Berenyi Trio",
-    "title": "Spoil The Busy Flames",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2027-02-19",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Miki Berenyi Trio Announce New Album Spoil The Busy Flames: Hear “Expect To Believe”",
-        "link": "https://stereogum.com/2518395/miki-berenyi-trio-announce-new-album-spoil-the-busy-flames-hear-expect-to-believe/music/",
-        "published": "2026-11-17T17:37:52+00:00"
       }
     ]
   },
@@ -578,52 +471,6 @@
         "headline": "Sex Week Announce Debut Album ‘Ears As An Organ Of Touch’",
         "link": "https://www.clashmusic.com/news/sex-week-announce-debut-album-ears-as-an-organ-of-touch/",
         "published": "2026-11-10T15:21:24+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Charlotte Adigéry & Bolis Pupul",
-    "title": "Mainland Madinina",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": "2027-02-05",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "Pitchfork (news)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Charlotte Adigéry & Bolis Pupul Announce New Album Mainland Madinina: Hear “From Healer To Dealer”",
-        "link": "https://stereogum.com/2516425/charlotte-adigery-bolis-pupul-announce-new-album-mainland-madinina-hear-from-healer-to-dealer/music/",
-        "published": "2026-11-03T16:38:53+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Charlotte Adigéry & Bolis Pupul Announce New Album ‘Mainland Madinina’",
-        "link": "https://www.clashmusic.com/news/charlotte-adigery-bolis-pupul-announce-mainland-madinina/",
-        "published": "2026-11-03T14:49:56+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Charlotte Adigéry and Bolis Pupul Line Up New Album and Tour",
-        "link": "https://pitchfork.com/story/charlotte-adigery-and-bolis-pupul-line-up-new-album-and-tour/",
-        "published": "2026-11-03T14:08:24+00:00"
       }
     ]
   },
@@ -779,54 +626,6 @@
     ]
   },
   {
-    "artist": "A Hawk And A Hacksaw",
-    "title": "Volume 8",
-    "type": "album",
-    "genre": "Other",
-    "release_date": "2027-02-05",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "A Hawk And A Hacksaw Announce New Album ‘Volume 8’",
-        "link": "https://www.clashmusic.com/news/a-hawk-and-a-hacksaw-announce-new-album-volume-8/",
-        "published": "2026-11-03T14:01:49+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Avery Cochrane",
-    "title": "Vengeance Through My Omnipresence",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": "2027-01-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Avery Cochrane shares new single “You’re the Only One (I Never Performed For)”",
-        "link": "https://theneedledrop.com/news/avery-cochrane-shares-new-single-youre-the-only-one-i-never-performed-for/",
-        "published": "2026-10-29T13:02:01+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Philip Frobos",
     "title": "Taste for the Unsavory",
     "type": "album",
@@ -847,78 +646,6 @@
         "headline": "Omni's Philip Frobos releases \"Fulton County Stadium at 8:05AM\" ft. Mastodon's Bill Kelliher",
         "link": "https://theneedledrop.com/news/omnis-philip-frobos-releases-fulton-county-stadium-at-8-05am-ft-mastodons-bill-kelliher/",
         "published": "2026-11-19T12:55:38+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "CHVRCHES",
-    "title": "All the King's Men",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": "2027-01-22",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Consequence"
-    ],
-    "mentions": [
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "CHVRCHES Add New US Tour Dates, Share New Song “Evil”: Stream",
-        "link": "https://consequence.net/2026/11/chvrches-new-us-tour-dates-new-song-evil-stream/",
-        "published": "2026-11-18T17:50:38+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Meiv",
-    "title": "Meiv",
-    "type": "album",
-    "genre": "Other",
-    "release_date": "2027-01-22",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Meiv Announce Self-Titled Debut Album Feat. Armand Hammer, Kassie Krut, RiTchie, & More: Hear “Acropolis Hill”",
-        "link": "https://stereogum.com/2518410/meiv-announce-self-titled-debut-album-feat-armand-hammer-kassie-krut-ritchie-more-hear-acropolis-hill/music/",
-        "published": "2026-11-17T16:16:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Mei Semones",
-    "title": "Howl",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": "2027-01-15",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Mei Semones shares new single “2 Hands” from upcoming album ‘Howl’",
-        "link": "https://theneedledrop.com/news/mei-semones-shares-new-single-2-hands-from-upcoming-album-howl/",
-        "published": "2026-10-29T22:39:43+00:00"
       }
     ]
   },
@@ -1015,52 +742,6 @@
         "headline": "LYZZA Readies New EP ‘DIS + ORDER’",
         "link": "https://www.clashmusic.com/news/lyzza-readies-new-ep-dis-order/",
         "published": "2026-11-16T11:45:57+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Don Toliver",
-    "title": "Nitrous",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-12-04",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)",
-      "Rolling Stone (music)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Don Toliver Announces New Album Nitrous, Leads Rap Grammy Nominations, Books SNL, Faces Sample Lawsuit",
-        "link": "https://stereogum.com/2518530/don-toliver-announces-new-album-nitrous-leads-rap-grammy-nominations-books-snl-faces-sample-lawsuit/music/",
-        "published": "2026-11-18T17:00:25+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Don Toliver Releasing New Album Nitrous Next Month",
-        "link": "https://pitchfork.com/story/don-toliver-releasing-new-album-nitrous-next-month/",
-        "published": "2026-11-18T13:09:18+00:00"
-      },
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Don Toliver Announces Sixth Album ‘Nitrous’ With Slick Trailer",
-        "link": "https://www.rollingstone.com/music/music-news/don-toliver-announces-sixth-album-nitrous-1235660062/",
-        "published": "2026-11-18T01:56:47+00:00"
       }
     ]
   },
@@ -1773,30 +1454,6 @@
     ]
   },
   {
-    "artist": "MPH",
-    "title": "Here, Forever",
-    "type": "album",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-11-20",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Skrillex Joins MPH on ‘Here, Forever’",
-        "link": "https://www.udiscovermusic.com/news/mph-here-forever-out-now/",
-        "published": "2026-11-20T13:54:39+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Dermot Henry",
     "title": "Bad Throw, Good Catch",
     "type": "album",
@@ -1817,78 +1474,6 @@
         "headline": "Dermot Henry Releases Debut Album ‘Bad Throw, Good Catch’",
         "link": "https://www.udiscovermusic.com/news/dermot-henry-bad-throw-good-catch-out-now/",
         "published": "2026-11-20T13:53:55+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Al Doyle",
-    "title": "Hollywood Saviour",
-    "type": "album",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-11-20",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Al Doyle – Hollywood Saviour",
-        "link": "https://www.musicomh.com/reviews/albums/al-doyle-hollywood-saviour",
-        "published": "2026-11-19T16:26:34+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Lael Neale",
-    "title": "As Killers Do",
-    "type": "album",
-    "genre": "Other",
-    "release_date": "2026-11-20",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Lael Neale – As Killers Do",
-        "link": "https://www.musicomh.com/reviews/albums/lael-neale-as-killers-do",
-        "published": "2026-11-19T07:31:05+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Desperate Journalist",
-    "title": "Gilding The Lily",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-20",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Desperate Journalist – Gilding The Lily",
-        "link": "https://www.musicomh.com/reviews/albums/desperate-journalist-gilding-the-lily",
-        "published": "2026-11-18T10:16:59+00:00"
       }
     ]
   },
@@ -3128,30 +2713,6 @@
     ]
   },
   {
-    "artist": "Vivians",
-    "title": "Take Your Desires For Reality",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-17",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Mil-Spec Dance-Rock Side Project Vivians Release Debut Album Take Your Desires For Reality",
-        "link": "https://stereogum.com/2518438/mil-spec-dance-rock-side-project-vivians-release-debut-album-take-your-desires-for-reality/music/",
-        "published": "2026-11-17T17:34:02+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Jonny Greenwood & Dudu Tassa",
     "title": "Ya Hala Bid-Dayf",
     "type": "single",
@@ -3709,41 +3270,6 @@
     ]
   },
   {
-    "artist": "Belly Gang Kushington",
-    "title": "GOOD DOPE SELL ITSELF",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-11-13",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Belly Gang Kushington Announces New Album Good Dope Sell Itself: Hear “OK”",
-        "link": "https://stereogum.com/2516773/belly-gang-kushington-announces-new-album-good-dope-sell-itself-hear-ok/music/",
-        "published": "2026-11-06T15:55:31+00:00"
-      },
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Belly Gang Kushington announces new album ‘GOOD DOPE SELL ITSELF’",
-        "link": "https://theneedledrop.com/news/belly-gang-kushington-announces-new-album-good-dope-sell-itself/",
-        "published": "2026-11-03T19:51:57+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Ralphie Choo",
     "title": "El Hueso",
     "type": "single",
@@ -3814,41 +3340,6 @@
     ]
   },
   {
-    "artist": "Jake Bugg",
-    "title": "Alamo",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-13",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)",
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Jake Bugg – Alamo",
-        "link": "https://www.musicomh.com/reviews/albums/jake-bugg-alamo",
-        "published": "2026-11-19T16:56:43+00:00"
-      },
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Jake Bugg Remembers Who He Is on ‘Alamo’",
-        "link": "https://www.rollingstone.com/music/music-features/jake-bugg-interview-alamo-album-1235657118/",
-        "published": "2026-11-13T16:47:13+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Ethel Cain & Robin Carolan",
     "title": "Wynter Waxeth",
     "type": "single",
@@ -3915,67 +3406,6 @@
         "headline": "Hear U2’s Posthumous Dolly Parton Duet",
         "link": "https://pitchfork.com/story/hear-u2s-posthumous-dolly-parton-duet/",
         "published": "2026-11-13T05:01:36+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Westside Gunn",
-    "title": "HEELMATIC",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-11-13",
-    "date_source": "musicbrainz",
-    "scores": [
-      7
-    ],
-    "sources": [
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 7,
-        "headline": "Westside Gunn - HEELMATIC",
-        "link": "https://theneedledrop.com/album-reviews/westside-gunn-heelmatic-album-review-kc6yycppiyy/",
-        "published": "2026-11-20T15:03:15+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Westside Gunn - Heelmatic ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=kC6YyCppiyY",
-        "published": "2026-11-18T21:08:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Orca",
-    "title": "Shed",
-    "type": "ep",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-13",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Orca share new track \"Missing the subway\"",
-        "link": "https://theneedledrop.com/news/orca-share-new-track-missing-the-subway/",
-        "published": "2026-10-30T13:30:24+00:00"
       }
     ]
   },
@@ -5441,41 +4871,6 @@
     ]
   },
   {
-    "artist": "Quiet Light",
-    "title": "Forever",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-11",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Quiet Light – “Forever”",
-        "link": "https://stereogum.com/2517616/quiet-light-forever/music/",
-        "published": "2026-11-11T16:35:52+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Quiet Light Shares New Single ‘Forever’",
-        "link": "https://www.clashmusic.com/news/quiet-light-shares-new-single-forever/",
-        "published": "2026-11-11T14:13:22+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Kings Of Leon",
     "title": "O My Beloved",
     "type": "album",
@@ -5612,6 +5007,41 @@
         "headline": "dexter in the newsagent’s ‘Edge Of The World’ Is Starry-Eyed Pop",
         "link": "https://www.clashmusic.com/news/dexter-in-the-newsagents-edge-of-the-world-is-starry-eyed-pop/",
         "published": "2026-11-11T16:50:37+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Quiet Light",
+    "title": "Forever",
+    "type": "single",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": "2026-11-11",
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Clash",
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "new_song",
+        "score": null,
+        "headline": "Quiet Light – “Forever”",
+        "link": "https://stereogum.com/2517616/quiet-light-forever/music/",
+        "published": "2026-11-11T16:35:52+00:00"
+      },
+      {
+        "source": "Clash",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "new_song",
+        "score": null,
+        "headline": "Quiet Light Shares New Single ‘Forever’",
+        "link": "https://www.clashmusic.com/news/quiet-light-shares-new-single-forever/",
+        "published": "2026-11-11T14:13:22+00:00"
       }
     ]
   },
@@ -6877,6 +6307,30 @@
     ]
   },
   {
+    "artist": "Justice",
+    "title": "Pusher",
+    "type": "single",
+    "genre": "Electronic / Dance",
+    "release_date": "2026-11-08",
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "The Needle Drop (YouTube)"
+    ],
+    "mentions": [
+      {
+        "source": "The Needle Drop (YouTube)",
+        "source_type": "video",
+        "weight": 1.0,
+        "mention": "list",
+        "score": null,
+        "headline": "Olivia Rodrigo, Slayyyter, The Flaming Lips, Justice | Weekly Track Roundup: 11/8/26",
+        "link": "https://www.youtube.com/watch?v=xuI1f9CMNB8",
+        "published": "2026-11-08T23:29:05+00:00"
+      }
+    ]
+  },
+  {
     "artist": "The Flaming Lips",
     "title": "God Will Control The Werewolves",
     "type": "single",
@@ -7022,96 +6476,6 @@
         "headline": "Olivia Rodrigo Unwraps Holiday Single ‘Take Me Home (4 Christmas)’: Stream It Now",
         "link": "https://www.billboard.com/music/music-news/olivia-rodrigo-new-song-take-me-home-4-christmas-video-1236375403/",
         "published": "2026-11-06T01:00:25+00:00"
-      },
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Olivia Rodrigo Announces New Holiday Single “take me home (4 christmas)”",
-        "link": "https://consequence.net/2026/11/olivia-rodrigo-take-me-home-4-christmas-holiday-song/",
-        "published": "2026-11-02T17:36:24+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Olivia Rodrigo Confirms Festive Single ‘Take Me Home (4 Christmas)’",
-        "link": "https://www.clashmusic.com/news/olivia-rodrigo-confirms-festive-single-take-me-home-4-christmas/",
-        "published": "2026-11-02T17:23:44+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Twisted Teens",
-    "title": "The Holy Cross Tigers",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [
-      7
-    ],
-    "sources": [
-      "Pitchfork (album reviews)",
-      "Pitchfork (news)",
-      "Slant (music)",
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 7,
-        "headline": "Twisted Teens - The Holy Cross Tigers",
-        "link": "https://theneedledrop.com/album-reviews/twisted-teens-the-holy-cross-tigers-album-review-heznib1gum8/",
-        "published": "2026-11-16T14:04:37+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Twisted Teens - The Holy Cross Tigers ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=heZNib1guM8",
-        "published": "2026-11-11T15:30:11+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Go Fishing With Twisted Teens in Video for “I Spend My Time Crying”",
-        "link": "https://pitchfork.com/story/go-fishing-with-twisted-teens-in-new-video-for-i-spend-my-time-crying/",
-        "published": "2026-11-06T05:18:01+00:00"
-      },
-      {
-        "source": "Pitchfork (album reviews)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "The Holy Cross Tigers",
-        "link": "https://pitchfork.com/reviews/albums/twisted-teens-the-holy-cross-tigers/",
-        "published": "2026-11-05T05:03:00+00:00"
-      },
-      {
-        "source": "Slant (music)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Twisted Teens ‘The Holy Cross Tigers’ Review: Ramshackle Rock That’s More Than Meets the Eye",
-        "link": "https://www.slantmagazine.com/music/twisted-teens-the-holy-cross-tigers-album-review/",
-        "published": "2026-11-04T16:47:57+00:00"
       }
     ]
   },
@@ -7184,58 +6548,50 @@
     ]
   },
   {
-    "artist": "Shygirl",
-    "title": "Swallow!",
+    "artist": "Twisted Teens",
+    "title": "The Holy Cross Tigers",
     "type": "album",
-    "genre": "Electronic / Dance",
+    "genre": "Rock / Alternative / Indie",
     "release_date": "2026-11-06",
     "date_source": "feeds",
-    "scores": [],
+    "scores": [
+      7
+    ],
     "sources": [
-      "Clash",
-      "NME",
-      "Slant (music)"
+      "Pitchfork (news)",
+      "The Needle Drop (YouTube)",
+      "The Needle Drop (website)"
     ],
     "mentions": [
       {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Shygirl – SWALLOW!",
-        "link": "https://www.clashmusic.com/reviews/shygirl-swallow/",
-        "published": "2026-11-09T16:50:30+00:00"
-      },
-      {
-        "source": "NME",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Shygirl – ‘Swallow!’ review: a dreamy, guitar-heavy return from the pop experimentalist",
-        "link": "https://www.nme.com/reviews/album/shygirl-swallow-review-3975181?utm_source=rss&utm_medium=rss&utm_campaign=shygirl-swallow-review",
-        "published": "2026-11-06T09:30:41+00:00"
-      },
-      {
-        "source": "Slant (music)",
+        "source": "The Needle Drop (website)",
         "source_type": "reviews",
         "weight": 1.0,
         "mention": "review",
-        "score": null,
-        "headline": "Review: Shygirl’s ‘Swallow!’ Goes Deep and Gets Real",
-        "link": "https://www.slantmagazine.com/music/shygirl-swallow-album-review/",
-        "published": "2026-11-05T16:14:55+00:00"
+        "score": 7,
+        "headline": "Twisted Teens - The Holy Cross Tigers",
+        "link": "https://theneedledrop.com/album-reviews/twisted-teens-the-holy-cross-tigers-album-review-heznib1gum8/",
+        "published": "2026-11-16T14:04:37+00:00"
       },
       {
-        "source": "Clash",
+        "source": "The Needle Drop (YouTube)",
+        "source_type": "video",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Twisted Teens - The Holy Cross Tigers ALBUM REVIEW",
+        "link": "https://www.youtube.com/watch?v=heZNib1guM8",
+        "published": "2026-11-11T15:30:11+00:00"
+      },
+      {
+        "source": "Pitchfork (news)",
         "source_type": "news",
         "weight": 1.0,
-        "mention": "announcement",
+        "mention": "release_news",
         "score": null,
-        "headline": "Shygirl Drops New Single ‘Eternal’",
-        "link": "https://www.clashmusic.com/news/shygirl-drops-new-single-eternal/",
-        "published": "2026-11-04T11:32:30+00:00"
+        "headline": "Go Fishing With Twisted Teens in Video for “I Spend My Time Crying”",
+        "link": "https://pitchfork.com/story/go-fishing-with-twisted-teens-in-new-video-for-i-spend-my-time-crying/",
+        "published": "2026-11-06T05:18:01+00:00"
       }
     ]
   },
@@ -7373,111 +6729,6 @@
         "headline": "Fiona Apple & The Bolt Cutters Cover Mother Earth’s “Revolution” For Doctors Without Borders Benefit Comp",
         "link": "https://stereogum.com/2516832/fiona-apple-the-bolt-cutters-cover-mother-earths-revolution-for-doctors-without-borders-benefit-comp/music/",
         "published": "2026-11-06T19:18:30+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "DIIV",
-    "title": "ZIRP!",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "Pitchfork (album reviews)"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "DIIV Go Pop, And Mean It",
-        "link": "https://www.clashmusic.com/features/diiv-go-pop-and-mean-it/",
-        "published": "2026-11-04T13:22:00+00:00"
-      },
-      {
-        "source": "Pitchfork (album reviews)",
-        "source_type": "reviews",
-        "weight": 1.5,
-        "mention": "review",
-        "score": null,
-        "headline": "ZIRP!",
-        "link": "https://pitchfork.com/reviews/albums/diiv-zirp/",
-        "published": "2026-10-30T04:03:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Alanis Morissette",
-    "title": "Good Weather for Immaculate Conception",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Consequence",
-      "Slant (music)"
-    ],
-    "mentions": [
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Alanis Morissette Releases First Holiday Album Good Weather for Immaculate Conception: Stream",
-        "link": "https://consequence.net/2026/11/alanis-morissette-releases-christmas-album/",
-        "published": "2026-11-06T19:37:16+00:00"
-      },
-      {
-        "source": "Slant (music)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Alanis Morissette ‘Good Weather for Immaculate Conception’ Review: Seasonal Oddity Disorder",
-        "link": "https://www.slantmagazine.com/music/alanis-morissette-good-weather-for-immaculate-conception-album-review/",
-        "published": "2026-11-04T16:26:12+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Willi Carlisle",
-    "title": "The Universal Bubba",
-    "type": "album",
-    "genre": "Other",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Willi Carlisle Says Life Is Dead Serious, Life Is a Joke on the Brilliant ‘Universal Bubba’",
-        "link": "https://www.rollingstone.com/music/music-album-reviews/willi-carlisle-the-universal-bubba-1235653832/",
-        "published": "2026-11-06T17:18:26+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Album Of The Week: Willi Carlisle The Universal Bubba",
-        "link": "https://stereogum.com/2516368/album-of-the-week-willi-carlisle-the-universal-bubba/reviews/album-of-the-week/",
-        "published": "2026-11-03T17:46:10+00:00"
       }
     ]
   },
@@ -7653,78 +6904,6 @@
         "headline": "Tegan And Sara – “I Love Christmas” & “A December To Remember”",
         "link": "https://stereogum.com/2516784/tegan-and-sara-i-love-christmas-a-december-to-remember-holiday-songs/music/",
         "published": "2026-11-06T18:20:42+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Cult of Luna",
-    "title": "In the Shadow of Your Shadow",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Consequence"
-    ],
-    "mentions": [
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Cult of Luna Unleash “Sadness Will Reign” Featuring Gojira’s Joe Duplantier",
-        "link": "https://consequence.net/2026/11/cult-of-luna-sadness-will-reign-joe-duplantier/",
-        "published": "2026-11-04T15:40:31+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Crowhurst",
-    "title": "T H O R N S",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Crowhurst premieres 34th full-length album 'T H O R N S'",
-        "link": "https://theneedledrop.com/news/crowhurst-premieres-34th-full-length-album-t-h-o-r-n-s/",
-        "published": "2026-11-03T13:10:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Jack Harlow",
-    "title": "Sweet Action II",
-    "type": "ep",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-11-06",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Jack Harlow Announces ‘Sweet Action II’ EP",
-        "link": "https://www.clashmusic.com/news/jack-harlow-announces-sweet-action-ii-ep/",
-        "published": "2026-11-02T20:10:48+00:00"
       }
     ]
   },
@@ -8133,6 +7312,30 @@
         "headline": "Waylon Jennings Inspired Noeline Hofmann’s New Song ‘Lovers’",
         "link": "https://www.udiscovermusic.com/news/noeline-hofmann-lovers/",
         "published": "2026-11-06T19:37:40+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Alanis Morissette",
+    "title": "Good Weather for Immaculate Conception",
+    "type": "album",
+    "genre": "Pop",
+    "release_date": "2026-11-06",
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Consequence"
+    ],
+    "mentions": [
+      {
+        "source": "Consequence",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "release_news",
+        "score": null,
+        "headline": "Alanis Morissette Releases First Holiday Album Good Weather for Immaculate Conception: Stream",
+        "link": "https://consequence.net/2026/11/alanis-morissette-releases-christmas-album/",
+        "published": "2026-11-06T19:37:16+00:00"
       }
     ]
   },
@@ -8589,41 +7792,6 @@
     ]
   },
   {
-    "artist": "Liquid Mike",
-    "title": "Inanimate Object",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-05",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Liquid Mike – “Inanimate Object”",
-        "link": "https://stereogum.com/2516609/liquid-mike-inanimate-object/music/",
-        "published": "2026-11-05T16:31:43+00:00"
-      },
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Liquid Mike propose afterlife as a box fan on new track \"Inanimate Object\"",
-        "link": "https://theneedledrop.com/news/liquid-mike-propose-afterlife-as-a-box-fan-on-new-track-inanimate-object/",
-        "published": "2026-11-05T12:42:25+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Soup Activists",
     "title": "The Castle",
     "type": "single",
@@ -8840,6 +8008,30 @@
     ]
   },
   {
+    "artist": "Liquid Mike",
+    "title": "Inanimate Object",
+    "type": "single",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": "2026-11-05",
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "new_song",
+        "score": null,
+        "headline": "Liquid Mike – “Inanimate Object”",
+        "link": "https://stereogum.com/2516609/liquid-mike-inanimate-object/music/",
+        "published": "2026-11-05T16:31:43+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Shout Out Louds",
     "title": "Closer",
     "type": "single",
@@ -8860,2514 +8052,6 @@
         "headline": "Shout Out Louds return with \"Closer,\" first new song in five years",
         "link": "https://theneedledrop.com/news/shout-out-louds-return-with-closer-first-new-song-in-five-years/",
         "published": "2026-11-05T13:02:06+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Silver Gore",
-    "title": "Just Like That",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-05",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Silver Gore Return With ‘Just Like That’",
-        "link": "https://www.clashmusic.com/news/silver-gore-return-with-just-like-that/",
-        "published": "2026-11-05T11:07:23+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Christine and the Queens",
-    "title": "Rendez-vous Avec Toi",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "NME",
-      "Pitchfork (news)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Christine And The Queens – “Rendez-vous Avec Toi”",
-        "link": "https://stereogum.com/2516516/christine-and-the-queens-rendez-vous-avec-toi/music/",
-        "published": "2026-11-04T18:31:40+00:00"
-      },
-      {
-        "source": "NME",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Christine And The The Queens makes funky return with new single ‘Rendez-vous Avec Toi’: “The electricity remains eternally mysterious”",
-        "link": "https://www.nme.com/news/music/christine-the-queens-releases-new-single-rendez-vous-avec-toi-listen-3975012?utm_source=rss&utm_medium=rss&utm_campaign=christine-the-queens-releases-new-single-rendez-vous-avec-toi-listen",
-        "published": "2026-11-04T16:42:52+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Christine & The Queens Returns With New Single ‘Rendez-vous avec toi’",
-        "link": "https://www.clashmusic.com/artists/christine-the-queens-returns-with-new-single-rendez-vous-avec-toi/",
-        "published": "2026-11-04T15:14:54+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Christine and the Queens Returns with Two New Songs",
-        "link": "https://pitchfork.com/story/christine-and-the-queens-returns-with-two-new-songs/",
-        "published": "2026-11-04T15:07:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Big Moon",
-    "title": "Forever",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Bricknasty’s ‘forever’ EP Is A Quicksilver Document",
-        "link": "https://www.clashmusic.com/news/bricknastys-forever-ep-is-a-quicksilver-document/",
-        "published": "2026-11-04T14:36:07+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "The Big Moon Are Creating Their Own Future",
-        "link": "https://www.clashmusic.com/features/the-big-moon-are-creating-their-own-future/",
-        "published": "2026-11-04T14:35:29+00:00"
-      },
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "The Big Moon – Forever",
-        "link": "https://www.musicomh.com/reviews/albums/the-big-moon-forever",
-        "published": "2026-10-29T08:01:43+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Shygirl",
-    "title": "Eternal",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Shygirl – “Eternal”",
-        "link": "https://stereogum.com/2516468/shygirl-eternal/music/",
-        "published": "2026-11-04T14:24:35+00:00"
-      },
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Shygirl Drops New Single ‘Eternal’",
-        "link": "https://www.clashmusic.com/news/shygirl-drops-new-single-eternal/",
-        "published": "2026-11-04T11:32:30+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Sam And Louise Sullivan",
-    "title": "Trying Your Luck (4-track)",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Sam And Louise Sullivan – “Trying Your Luck (4-track)” (The Strokes Cover)",
-        "link": "https://stereogum.com/2516537/sam-and-louise-sullivan-trying-your-luck-the-strokes-cover/music/",
-        "published": "2026-11-04T20:38:04+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "GIFT",
-    "title": "Every Step",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "GIFT – “Every Step”",
-        "link": "https://stereogum.com/2516370/gift-every-step-frenzy-for-the-thrill-song-video/music/",
-        "published": "2026-11-04T19:36:50+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Love Remain",
-    "title": "Shadow Swim",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Love Remain – “Shadow Swim”",
-        "link": "https://stereogum.com/2516506/love-remain-shadow-swim/music/",
-        "published": "2026-11-04T16:48:56+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Kiwi Jr.",
-    "title": "Something Wicked",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Kiwi Jr. – “Something Wicked”",
-        "link": "https://stereogum.com/2516446/kiwi-jr-something-wicked-blowin-up/music/",
-        "published": "2026-11-04T16:43:19+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Quivers",
-    "title": "Bottle The Nervous",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Quivers – “Bottle The Nervous”",
-        "link": "https://stereogum.com/2516500/quivers-bottle-the-nervous/music/",
-        "published": "2026-11-04T16:38:22+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Crate",
-    "title": "Crushed To Nothing",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Crate – “Crushed To Nothing”",
-        "link": "https://stereogum.com/2516498/crate-crushed-to-nothing/music/",
-        "published": "2026-11-04T16:03:43+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Hannah Jadagu",
-    "title": "Curse",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Hannah Jadagu – “Curse”",
-        "link": "https://stereogum.com/2516488/hannah-jadagu-curse/music/",
-        "published": "2026-11-04T15:51:02+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Blue Bendy",
-    "title": "Vocal Fry Academia",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Blue Bendy – “Vocal Fry Academia”",
-        "link": "https://stereogum.com/2516494/blue-bendy-vocal-fry-academia/music/",
-        "published": "2026-11-04T15:46:15+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Cult of Luna",
-    "title": "Sadness Will Reign",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Consequence"
-    ],
-    "mentions": [
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Cult of Luna Unleash “Sadness Will Reign” Featuring Gojira’s Joe Duplantier",
-        "link": "https://consequence.net/2026/11/cult-of-luna-sadness-will-reign-joe-duplantier/",
-        "published": "2026-11-04T15:40:31+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Font",
-    "title": "Cling",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Font – “Cling”",
-        "link": "https://stereogum.com/2516485/font-cling/music/",
-        "published": "2026-11-04T15:22:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Mamalarky",
-    "title": "Sad Songs",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Mamalarky Announce New Album Hover: Hear “Sad Songs”",
-        "link": "https://stereogum.com/2516471/mamalarky-announce-new-album-hover-hear-sad-songs/music/",
-        "published": "2026-11-04T15:15:18+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Christine and the Queens",
-    "title": "Rendez-vous in your arms",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Christine and the Queens Returns with Two New Songs",
-        "link": "https://pitchfork.com/story/christine-and-the-queens-returns-with-two-new-songs/",
-        "published": "2026-11-04T15:07:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Volcano",
-    "title": "Lay Low",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Volcano – “Lay Low” & “Salt”",
-        "link": "https://stereogum.com/2516475/volcano-lay-low-salt/music/",
-        "published": "2026-11-04T14:51:30+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Volcano",
-    "title": "Salt",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Volcano – “Lay Low” & “Salt”",
-        "link": "https://stereogum.com/2516475/volcano-lay-low-salt/music/",
-        "published": "2026-11-04T14:51:30+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "lots of hands",
-    "title": "anything for now",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "lots of hands – “anything for now”",
-        "link": "https://stereogum.com/2516380/lots-of-hands-anything-for-now/music/",
-        "published": "2026-11-04T14:45:18+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Liars",
-    "title": "Beat Creep Some Eyes",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Liars – “Beat Creep Some Eyes”",
-        "link": "https://stereogum.com/2516465/liars-beat-creep-some-eyes/music/",
-        "published": "2026-11-04T13:55:58+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Gnomes",
-    "title": "With A Gnome",
-    "type": "ep",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "The Gnomes Unleash A Savage Psych-Garage EP",
-        "link": "https://www.clashmusic.com/news/the-gnomes-unleash-a-savage-psych-garage-ep/",
-        "published": "2026-11-04T13:46:49+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Internet Cafe",
-    "title": "Trapdoor",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-04",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Internet Cafe Share New Single ‘Trapdoor’",
-        "link": "https://www.clashmusic.com/news/internet-cafe-share-new-single-trapdoor/",
-        "published": "2026-11-04T12:12:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Charlotte Adigéry & Bolis Pupul",
-    "title": "From Healer to Dealer",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)",
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Charlotte Adigéry & Bolis Pupul Announce New Album Mainland Madinina: Hear “From Healer To Dealer”",
-        "link": "https://stereogum.com/2516425/charlotte-adigery-bolis-pupul-announce-new-album-mainland-madinina-hear-from-healer-to-dealer/music/",
-        "published": "2026-11-03T16:38:53+00:00"
-      },
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Charlotte Adigéry & Bolis Pupul return with new album 'Mainland Mandinina'",
-        "link": "https://theneedledrop.com/news/charlotte-adigery-bolis-pupul-return-with-new-album-mainland-mandinina/",
-        "published": "2026-11-03T16:03:29+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Charlotte Adigéry and Bolis Pupul Line Up New Album and Tour",
-        "link": "https://pitchfork.com/story/charlotte-adigery-and-bolis-pupul-line-up-new-album-and-tour/",
-        "published": "2026-11-03T14:08:24+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "C. Tangana",
-    "title": "Milko Freestyle",
-    "type": "single",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Consequence",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "C. Tangana raps about grief and fatherhood on new track “Milko Freestyle”",
-        "link": "https://theneedledrop.com/c-tangana-returns-rap-milko-freestyle/",
-        "published": "2026-11-03T23:43:27+00:00"
-      },
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "C. Tangana Reflects on Loss and Fatherhood as He Returns to Rap With “Milko Freestyle”: Watch",
-        "link": "https://consequence.net/2026/11/c-tangana-returns-to-rap-milko-freestyle/",
-        "published": "2026-11-03T23:01:09+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Saya Gray",
-    "title": "QWERTY III",
-    "type": "ep",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Saya Gray Drops Qwerty III EP",
-        "link": "https://pitchfork.com/story/saya-gray-drops-qwerty-iii-ep/",
-        "published": "2026-11-03T15:59:57+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Saya Gray Releases New EP QWERTY III",
-        "link": "https://stereogum.com/2516416/saya-gray-releases-new-ep-qwerty-iii/music/",
-        "published": "2026-11-03T14:39:53+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Ecco2k",
-    "title": "Sky Burial",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Ecco2k shares new single \"Sky Burial\"",
-        "link": "https://theneedledrop.com/news/ecco2k-shares-new-single-sky-burial/",
-        "published": "2026-11-03T20:09:46+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Dutch Uncles",
-    "title": "No Note",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Dutch Uncles Announce New Album Polygon Hotel: Hear “No Note”",
-        "link": "https://stereogum.com/2516440/dutch-uncles-announce-new-album-polygon-hotel-hear-no-note/music/",
-        "published": "2026-11-03T17:56:42+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Anna McClellan & Gloorp",
-    "title": "Anywhere",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Anna McClellan – “Anywhere” (Feat. Gloorp)",
-        "link": "https://stereogum.com/2516337/anna-mcclellan-anywhere-feat-gloorp/music/",
-        "published": "2026-11-03T17:45:13+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Kora Puckett",
-    "title": "In My Veins",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Kora Puckett – “In My Veins”",
-        "link": "https://stereogum.com/2516431/kora-puckett-in-my-veins-narrow-head/music/",
-        "published": "2026-11-03T17:36:54+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "1000 Rabbits",
-    "title": "Stupid Boy",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "1000 Rabbits – “Stupid Boy”",
-        "link": "https://stereogum.com/2516428/1000-rabbits-stupid-boy/music/",
-        "published": "2026-11-03T17:02:44+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Dog Eyes",
-    "title": "sink",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Dog Eyes Share Raw Alt-Folk Piece ‘sink’",
-        "link": "https://www.clashmusic.com/news/dog-eyes-share-raw-alt-folk-piece-sink/",
-        "published": "2026-11-03T16:58:41+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Purple Pilgrims",
-    "title": "Look To The Moon",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Purple Pilgrims – “Look To The Moon”",
-        "link": "https://stereogum.com/2516338/purple-pilgrims-look-to-the-moon/music/",
-        "published": "2026-11-03T15:50:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Her New Knife",
-    "title": "lyre",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-03",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Her New Knife – “lyre”",
-        "link": "https://stereogum.com/2516407/her-new-knife-lyre/music/",
-        "published": "2026-11-03T13:09:40+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Sufjan Stevens",
-    "title": "On This Christmas (It Only Gets Better)",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)",
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Sufjan Stevens releases new single “On This Christmas (It Only Gets Better)”",
-        "link": "https://theneedledrop.com/news/sufjan-stevens-releases-new-single-on-this-christmas-it-only-gets-better/",
-        "published": "2026-11-02T17:29:49+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Sufjan Stevens – “On This Christmas (It Only Gets Better)”",
-        "link": "https://stereogum.com/2516288/sufjan-stevens-on-this-christmas-it-only-gets-better/music/",
-        "published": "2026-11-02T15:12:36+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Listen to Sufjan Stevens’ New Song “On This Christmas (It Only Gets Better)”",
-        "link": "https://pitchfork.com/story/listen-to-sufjan-stevens-new-song-on-this-christmas-it-only-gets-better/",
-        "published": "2026-11-02T15:07:32+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Yaeji",
-    "title": "DDR",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Yaeji Plots a Dance Dance Revolution in New Single “DDR”",
-        "link": "https://pitchfork.com/story/yaeji-plots-a-dance-dance-revolution-in-new-ddr-video/",
-        "published": "2026-11-02T16:27:19+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Yaeji – “ddr”",
-        "link": "https://stereogum.com/2516296/yaeji-ddr/music/",
-        "published": "2026-11-02T15:23:15+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Chastity Belt",
-    "title": "Friends For This",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Chastity Belt – “Friends For This”",
-        "link": "https://stereogum.com/2516394/chastity-belt-friends-for-this/music/",
-        "published": "2026-11-02T21:26:54+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "nate sib & The Kid LAROI",
-    "title": "Face Card (Remix)",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "nate sib and The Kid LAROI Remix ‘Face Card’",
-        "link": "https://www.udiscovermusic.com/news/nate-sib-face-card/",
-        "published": "2026-11-02T19:10:14+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Carter Faith",
-    "title": "Still The Sparrow Sings",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Carter Faith Releases ‘Still The Sparrow Sings’ From ‘Heartland’",
-        "link": "https://www.udiscovermusic.com/news/carter-faith-still-the-sparrow-sings/",
-        "published": "2026-11-02T18:48:11+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Maiya Blaney",
-    "title": "Mary Bed",
-    "type": "ep",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Listen To Maiya Blaney’s Understated Mary Bed EP",
-        "link": "https://stereogum.com/2516313/listen-to-maiya-blaneys-understated-mary-bed-ep/music/",
-        "published": "2026-11-02T18:00:12+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Joshua Idehen",
-    "title": "Say Less",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Joshua Idehen – “Say Less”",
-        "link": "https://stereogum.com/2516336/joshua-idehen-say-less/music/",
-        "published": "2026-11-02T17:48:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Computerwife",
-    "title": "Hammered",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Computerwife – “Hammered”",
-        "link": "https://stereogum.com/2516335/computerwife-hammered-born-from-a-wish/music/",
-        "published": "2026-11-02T17:19:06+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Zach Bryan",
-    "title": "Kentucky Hurricane",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)"
-    ],
-    "mentions": [
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Zach Bryan’s New Song Is a Cover By an Obscure Kentucky Songwriter",
-        "link": "https://www.rollingstone.com/music/music-country/zach-bryan-covers-kentucky-hurricane-ian-noe-1235651328/",
-        "published": "2026-11-02T16:59:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Oso Oso",
-    "title": "the facts",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Oso Oso – “the facts”",
-        "link": "https://stereogum.com/2516332/oso-oso-the-facts/music/",
-        "published": "2026-11-02T16:51:09+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Wiki",
-    "title": "Papiseed Street Vol. 2",
-    "type": "mixtape",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Wiki Drops New Mixtape Papiseed Street Vol. 2",
-        "link": "https://stereogum.com/2516316/wiki-drops-new-mixtape-papiseed-street-vol-2/music/",
-        "published": "2026-11-02T16:02:54+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "smush",
-    "title": "john dearly",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "smush – “john dearly”",
-        "link": "https://stereogum.com/2516309/smush-john-dearly/news/",
-        "published": "2026-11-02T15:45:32+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Sam Smith & Jacob Lusk",
-    "title": "My Guy",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Listen to Sam Smith and Jacob Lusk’s ‘My Guy’",
-        "link": "https://www.udiscovermusic.com/news/sam-smith-jacob-lusk-my-guy/",
-        "published": "2026-11-02T15:43:02+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Will Linley",
-    "title": "Could This Be Forever?",
-    "type": "ep",
-    "genre": "Pop",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Will Linley Releases New EP ‘Could This Be Forever?’",
-        "link": "https://www.udiscovermusic.com/news/will-linley-could-this-be-forever/",
-        "published": "2026-11-02T15:31:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Naya Yeira",
-    "title": "almost there",
-    "type": "ep",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Naya Yeira Finds Soulful Renewal On New EP ‘almost there’",
-        "link": "https://www.clashmusic.com/news/naya-yeira-finds-soulful-renewal-on-new-ep-almost-there/",
-        "published": "2026-11-02T15:17:36+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Itch",
-    "title": "Planned Obsolescence",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-11-02",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "The Itch Share New Song ‘Planned Obsolescence’",
-        "link": "https://www.clashmusic.com/news/the-itch-share-new-song-planned-obsolescence/",
-        "published": "2026-11-02T12:56:41+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Fire-Toolz",
-    "title": "Clustered Around My Opening!",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-10-31",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Fire-Toolz releases new single \"Clustered Around My Opening!\"",
-        "link": "https://theneedledrop.com/news/fire-toolz-releases-new-single-clustered-around-my-opening/",
-        "published": "2026-10-31T14:22:05+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Fire-Toolz – “Clustered Around My Opening!”",
-        "link": "https://stereogum.com/2516134/fire-toolz-cluster-around-my-opening/music/",
-        "published": "2026-10-30T15:34:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Snooper",
-    "title": "Orange Exposure",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-31",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Snooper – “Orange Exposure”",
-        "link": "https://stereogum.com/2516216/snooper-orange-exposure/music/",
-        "published": "2026-10-31T18:12:57+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Atlas Sound",
-    "title": "Octoberland",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash",
-      "Consequence",
-      "Pitchfork (news)",
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Atlas Sound Returns With ‘Octoberland’ – His First New Release In 15 Years",
-        "link": "https://www.clashmusic.com/news/atlas-sound-returns-with-octoberland-his-first-new-release-in-15-years/",
-        "published": "2026-11-02T12:06:44+00:00"
-      },
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Atlas Sound returns with \"Octoberland,\" first new song in 15 years",
-        "link": "https://theneedledrop.com/news/atlas-sound-returns-with-octoberland-first-new-song-in-15-years/",
-        "published": "2026-10-31T00:19:58+00:00"
-      },
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Bradford Cox Releases New Atlas Sound Song “Octoberland”: Steam",
-        "link": "https://consequence.net/2026/10/bradford-cox-atlas-sound-octoberland/",
-        "published": "2026-10-30T21:17:56+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Atlas Sound – “Octoberland”",
-        "link": "https://stereogum.com/2516185/atlas-sound-octoberland/music/",
-        "published": "2026-10-30T21:05:06+00:00"
-      },
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Listen to the First Atlas Sound Song in 15 Years",
-        "link": "https://pitchfork.com/story/listen-to-the-first-atlas-sound-song-in-15-years/",
-        "published": "2026-10-30T21:03:48+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Queens of the Stone Age",
-    "title": "Perfecth",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [
-      3
-    ],
-    "sources": [
-      "Consequence",
-      "NME",
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 3,
-        "headline": "Queens of the Stone Age - Perfecth",
-        "link": "https://theneedledrop.com/album-reviews/queens-of-the-stone-age-perfecth-album-review-kourfioyqws/",
-        "published": "2026-11-04T12:39:07+00:00"
-      },
-      {
-        "source": "NME",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Josh Homme on reworking Iggy Pop collab ‘Sunday’ for Queens Of The Stone Age’s ‘Perfecth’ – and if they’ll work together again",
-        "link": "https://www.nme.com/news/music/josh-homme-reworking-iggy-pop-collab-sunday-queens-of-the-stone-age-perfecth-3974893?utm_source=rss&utm_medium=rss&utm_campaign=josh-homme-reworking-iggy-pop-collab-sunday-queens-of-the-stone-age-perfecth",
-        "published": "2026-11-03T13:36:57+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Queens of the Stone Age - Perfecth ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=KouRFIOyqws",
-        "published": "2026-11-03T05:25:33+00:00"
-      },
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Queens of the Stone Age Release New Album Perfecth: Stream",
-        "link": "https://consequence.net/2026/10/queens-of-the-stone-age-perfecth-album-stream/",
-        "published": "2026-10-30T17:44:32+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "bloodsports",
-    "title": "Ten Thousand Feet",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "bloodsports – “Ten Thousand Feet”",
-        "link": "https://stereogum.com/2516011/bloodsports-ten-thousand-feet/music/",
-        "published": "2026-10-30T18:27:25+00:00"
-      },
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "bloodsports share new single, \"Ten Thousand Feet\"",
-        "link": "https://theneedledrop.com/news/bloodsports-share-new-single-ten-thousand-feet/",
-        "published": "2026-10-30T12:15:50+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Doechii",
-    "title": "Lock Jaw",
-    "type": "single",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Doechii – “Lock Jaw”",
-        "link": "https://stereogum.com/2516176/doechii-lock-jaw/music/",
-        "published": "2026-10-30T18:22:48+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Paul Smith",
-    "title": "Lay Your Head Down",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Paul Smith – “Lay Your Head Down”",
-        "link": "https://stereogum.com/2516170/paul-smith-lay-your-head-down/music/",
-        "published": "2026-10-30T18:15:01+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Esmerelda Road",
-    "title": "Here Honey",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Esmerelda Road – “Here Honey”",
-        "link": "https://stereogum.com/2516160/esmerelda-road-here-honey/music/",
-        "published": "2026-10-30T17:58:46+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "doseone & Fatboi Sharif & steel tipped dove",
-    "title": "Truth Ugly",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "doseone, Fatboi Sharif, & steel tipped dove Release New Album Truth Ugly",
-        "link": "https://stereogum.com/2516152/doseone-fatboi-sharif-steel-tipped-dove-release-new-album-truth-ugly/music/",
-        "published": "2026-10-30T17:20:19+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "fanclubwallet",
-    "title": "Creep-O",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "fanclubwallet – “Creep-O”",
-        "link": "https://stereogum.com/2516129/fanclubwallet-creep-o/music/",
-        "published": "2026-10-30T15:19:48+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Benny The Butcher",
-    "title": "Elevate",
-    "type": "single",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Benny The Butcher – “Elevate”",
-        "link": "https://stereogum.com/2516124/benny-the-butcher-elevate/music/",
-        "published": "2026-10-30T14:54:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Or Best Offer",
-    "title": "Fast Strong Horse",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Or Best Offer Announce New Album It Will Appear : Hear “Fast Strong Horse”",
-        "link": "https://stereogum.com/2516091/or-best-offer-announce-new-album-it-will-appear-hear-fast-strong-horse/music/",
-        "published": "2026-10-30T14:38:22+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Magdalena Abrego",
-    "title": "Xolo",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Former Deerlady Guitarist Magdalena Abrego Releases Solo Debut Xolo",
-        "link": "https://stereogum.com/2516113/former-deerlady-guitarist-magdalena-abrego-releases-solo-debut-xolo/music/",
-        "published": "2026-10-30T14:20:54+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Jazmine Mary",
-    "title": "Shower Beer",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Jazmine Mary Announces New Album Country Milk: Hear “Shower Beer”",
-        "link": "https://stereogum.com/2516105/jazmine-mary-announces-new-album-country-milk-hear-shower-beer/music/",
-        "published": "2026-10-30T13:49:03+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Lambb",
-    "title": "OBSESSION",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Lamb Rebrands As Lambb Following Complaint From Trip-Hop Duo, Shares New Single “OBSESSION”",
-        "link": "https://stereogum.com/2516019/lamb-lambb-rebrand-obsession-single/music/",
-        "published": "2026-10-30T13:32:03+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Orca",
-    "title": "Missing the subway",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Orca share new track \"Missing the subway\"",
-        "link": "https://theneedledrop.com/news/orca-share-new-track-missing-the-subway/",
-        "published": "2026-10-30T13:30:24+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Ministry",
-    "title": "Hate to Go (Take Out or Delivery)",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Consequence"
-    ],
-    "mentions": [
-      {
-        "source": "Consequence",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Ministry Release Hate to Go (Take Out or Delivery), Their 17th and Final Album: Stream",
-        "link": "https://consequence.net/2026/10/ministry-hate-to-go-take-out-or-delivery-stream/",
-        "published": "2026-10-30T19:07:45+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Heavy North",
-    "title": "Alive",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "The Heavy North Open A New Chapter With Latest Single, ‘Alive’",
-        "link": "https://www.clashmusic.com/news/the-heavy-north-open-a-new-chapter-with-latest-single-alive/",
-        "published": "2026-10-30T16:39:31+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Molly Gone Mad",
-    "title": "Modern World",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Molly Gone Mad’s Debut Album ‘Modern World’ Is A Huge Step Up",
-        "link": "https://www.clashmusic.com/news/molly-gone-mads-debut-album-modern-world-is-a-huge-step-up/",
-        "published": "2026-10-30T16:25:16+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "SILVERWINGKILLER",
-    "title": "DESPERATE STRUGGLE",
-    "type": "ep",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "SILVERWINGKILLER’s New EP ‘DESPERATE STRUGGLE’ Is Remarkable",
-        "link": "https://www.clashmusic.com/news/silverwingkillers-new-ep-desperate-struggle-is-remarkable/",
-        "published": "2026-10-30T16:08:18+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Harry Fowler",
-    "title": "Blankets",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Wunderhorse Guitarist Harry Fowler Releases Surprise Solo Album ‘Blankets’",
-        "link": "https://www.clashmusic.com/news/wunderhorse-guitarist-harry-fowler-releases-surprise-solo-album-blankets/",
-        "published": "2026-10-30T12:17:45+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Bleech 9:3",
-    "title": "Lullaby",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Bleech 9:3 Release Cover of The Cure’s ‘Lullaby’",
-        "link": "https://www.udiscovermusic.com/news/bleech-9-3-the-cure-lullaby/",
-        "published": "2026-10-30T23:16:34+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Mergui",
-    "title": "GF",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Mergui Releases ‘GF’ Ahead of ‘Gut Feeling’ EP",
-        "link": "https://www.udiscovermusic.com/news/mergui-gf/",
-        "published": "2026-10-30T22:04:59+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Joshua Redman",
-    "title": "If Ever I Would Leave You",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Joshua Redman Shares Sonny Rollins Tribute Album’s Title Track",
-        "link": "https://www.udiscovermusic.com/news/joshua-redman-if-ever-i-would-leave-you/",
-        "published": "2026-10-30T21:28:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Haiden Henderson",
-    "title": "bleach",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Haiden Henderson Releases Debut Album ‘bleach’",
-        "link": "https://www.udiscovermusic.com/news/haiden-henderson-bleach-out-now/",
-        "published": "2026-10-30T20:08:38+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Jordan Davis",
-    "title": "Steady Flame",
-    "type": "single",
-    "genre": "Other",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Jordan Davis Releases New Song ‘Steady Flame’",
-        "link": "https://www.udiscovermusic.com/news/jordan-davis-steady-flame/",
-        "published": "2026-10-30T19:18:28+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Nettspend",
-    "title": "Virginia Creeper",
-    "type": "ep",
-    "genre": "Hip-hop / R&B",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Nettspend’s ‘Virginia Creeper’ Features Six New Tracks",
-        "link": "https://www.udiscovermusic.com/news/nettspend-virginia-creeper-ep/",
-        "published": "2026-10-30T22:48:44+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Proderics & Melodybloom",
-    "title": "true eyes",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Watch Proderics x Melodybloom’s ‘true eyes’ Video",
-        "link": "https://www.udiscovermusic.com/news/proderics-melodybloom-true-eyes/",
-        "published": "2026-10-30T21:35:35+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Tame Impala",
-    "title": "Kiss From A Rose",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Tame Impala Cover “Kiss From A Rose”",
-        "link": "https://stereogum.com/2516062/tame-impala-cover-kiss-from-a-rose/news/",
-        "published": "2026-10-30T13:26:02+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "FILLY",
-    "title": "Kate S.O.S.",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Kate Moss And Vogue Inspire FILLY’s ‘Kate S.O.S.’",
-        "link": "https://www.udiscovermusic.com/news/filly-kate-sos/",
-        "published": "2026-10-30T12:46:05+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Gigi Perez",
-    "title": "Favor",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Gigi Perez Releases ‘Favor’ for Hunger Games Soundtrack",
-        "link": "https://www.udiscovermusic.com/news/gigi-perez-favor-hunger-games/",
-        "published": "2026-10-30T12:42:20+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Meryl Streek",
-    "title": "Stories The Don't Teach You At School",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-30",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Meryl Streek Presents: Lessons They Don’t Teach You At School",
-        "link": "https://www.clashmusic.com/features/meryl-streek-presents-lessons-they-dont-teach-you-at-school/",
-        "published": "2026-10-30T11:24:07+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Ziyad Al-Samman",
-    "title": "ELASTIC",
-    "type": "album",
-    "genre": "Other",
-    "release_date": "2026-10-30",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Foundations: Ziyad Al-Samman",
-        "link": "https://www.clashmusic.com/features/foundations-ziyad-al-samman/",
-        "published": "2026-11-16T12:02:34+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Mei Semones",
-    "title": "2 Hands",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Mei Semones shares new single “2 Hands” from upcoming album ‘Howl’",
-        "link": "https://theneedledrop.com/news/mei-semones-shares-new-single-2-hands-from-upcoming-album-howl/",
-        "published": "2026-10-29T22:39:43+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Mei Semones – “2 Hands”",
-        "link": "https://stereogum.com/2515990/mei-semones-2-hands-howl-song-video/music/",
-        "published": "2026-10-29T17:53:34+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Justice",
-    "title": "Pusher",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum",
-      "The Needle Drop (YouTube)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.0,
-        "mention": "list",
-        "score": null,
-        "headline": "Olivia Rodrigo, Slayyyter, The Flaming Lips, Justice | Weekly Track Roundup: 11/8/26",
-        "link": "https://www.youtube.com/watch?v=xuI1f9CMNB8",
-        "published": "2026-11-08T23:29:05+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Justice – “Pusher” (Feat. Gesaffelstein)",
-        "link": "https://stereogum.com/2515856/justice-gesaffelstein-pusher-grand-theft-auto-vi-soundtrack-score/music/",
-        "published": "2026-10-29T14:09:59+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Junior Boys",
-    "title": "Underneath The Moon",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)",
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Junior Boys Return With New Album The Gore",
-        "link": "https://pitchfork.com/story/junior-boys-return-with-new-album-the-gore/",
-        "published": "2026-10-29T15:16:52+00:00"
-      },
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Junior Boys Announce New Album The Gore: Hear “Underneath The Moon”",
-        "link": "https://stereogum.com/2515864/junior-boys-the-gore-underneath-the-moon-album-announce/music/",
-        "published": "2026-10-29T13:54:04+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Phoebe Bridgers",
-    "title": "Live at Madison Square Garden",
-    "type": "ep",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Phoebe Bridgers drops 'Live at Madison Square Garden' EP",
-        "link": "https://theneedledrop.com/news/phoebe-bridgers-drops-live-at-madison-square-garden-ep/",
-        "published": "2026-10-29T22:03:08+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Boys Noize",
-    "title": "Nächsteliebe",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Boys Noize – “Nächsteliebe” (Feat. Brutalismus 3000)",
-        "link": "https://stereogum.com/2516002/boys-noize-nachsteliebe-feat-brutalismus-3000/music/",
-        "published": "2026-10-29T17:45:19+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Graham Hill",
-    "title": "Monster In My Head",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Beach House Drummer Graham Hill Announces Debut Solo Album Taking In Stars: Hear “Monster In My Head”",
-        "link": "https://stereogum.com/2515989/beach-house-drummer-graham-hill-announces-debut-solo-album-taking-in-stars-hear-monster-in-my-head/music/",
-        "published": "2026-10-29T17:33:59+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Waterbaby",
-    "title": "Creek",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Waterbaby – “Creek”",
-        "link": "https://stereogum.com/2515986/waterbaby-creek/music/",
-        "published": "2026-10-29T17:25:31+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Avery Cochrane",
-    "title": "You're the Only One (I Never Performed For)",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "new_song",
-        "score": null,
-        "headline": "Avery Cochrane shares new single “You’re the Only One (I Never Performed For)”",
-        "link": "https://theneedledrop.com/news/avery-cochrane-shares-new-single-youre-the-only-one-i-never-performed-for/",
-        "published": "2026-10-29T13:02:01+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Phoebe Bridgers",
-    "title": "Madison Square Garden",
-    "type": "ep",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Phoebe Bridgers Announces Madison Square Garden EP",
-        "link": "https://pitchfork.com/story/phoebe-bridgers-announces-madison-square-garden-ep/",
-        "published": "2026-10-29T17:25:02+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Reba McEntire",
-    "title": "I'm A Survivor",
-    "type": "ep",
-    "genre": "Other",
-    "release_date": "2026-10-29",
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Reba McEntire Releases ‘I’m A Survivor’ EP for ‘Reba’ Anniversary",
-        "link": "https://www.udiscovermusic.com/news/reba-mcentire-im-a-survivor-ep/",
-        "published": "2026-10-29T12:50:05+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Charlie Jeer",
-    "title": "Take Away My Problems",
-    "type": "ep",
-    "genre": "Pop",
-    "release_date": "2026-09-25",
-    "date_source": "musicbrainz",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Charlie Jeer Announces ‘Take Away My Problems’ Deluxe EP",
-        "link": "https://www.udiscovermusic.com/news/charlie-jeer-take-away-my-problems-deluxe-ep/",
-        "published": "2026-11-19T17:20:16+00:00"
       }
     ]
   },
@@ -11451,50 +8135,48 @@
     ]
   },
   {
-    "artist": "PISS",
-    "title": "you made me / skin on linen",
+    "artist": "Shygirl",
+    "title": "Swallow!",
     "type": "album",
-    "genre": "Rock / Alternative / Indie",
+    "genre": "Electronic / Dance",
     "release_date": null,
     "date_source": "feeds",
-    "scores": [
-      9
-    ],
+    "scores": [],
     "sources": [
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)",
-      "musicOMH"
+      "Clash",
+      "NME",
+      "Slant (music)"
     ],
     "mentions": [
       {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 9,
-        "headline": "PISS - you made me / skin on linen",
-        "link": "https://theneedledrop.com/album-reviews/piss-you-made-me-skin-on-linen-album-review-naxdhd-r3yq/",
-        "published": "2026-11-05T15:13:57+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
+        "source": "Clash",
+        "source_type": "news",
         "weight": 1.0,
         "mention": "review",
         "score": null,
-        "headline": "PISS - you made me / skin on linen ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=nAxDHd-r3YQ",
-        "published": "2026-11-04T04:01:54+00:00"
+        "headline": "Shygirl – SWALLOW!",
+        "link": "https://www.clashmusic.com/reviews/shygirl-swallow/",
+        "published": "2026-11-09T16:50:30+00:00"
       },
       {
-        "source": "musicOMH",
+        "source": "NME",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Shygirl – ‘Swallow!’ review: a dreamy, guitar-heavy return from the pop experimentalist",
+        "link": "https://www.nme.com/reviews/album/shygirl-swallow-review-3975181?utm_source=rss&utm_medium=rss&utm_campaign=shygirl-swallow-review",
+        "published": "2026-11-06T09:30:41+00:00"
+      },
+      {
+        "source": "Slant (music)",
         "source_type": "reviews",
         "weight": 1.0,
         "mention": "review",
         "score": null,
-        "headline": "PISS – You Made Me/Skin On Linen",
-        "link": "https://www.musicomh.com/reviews/albums/piss-you-made-me-skin-on-linen",
-        "published": "2026-10-30T07:31:20+00:00"
+        "headline": "Review: Shygirl’s ‘Swallow!’ Goes Deep and Gets Real",
+        "link": "https://www.slantmagazine.com/music/shygirl-swallow-album-review/",
+        "published": "2026-11-05T16:14:55+00:00"
       }
     ]
   },
@@ -11545,183 +8227,48 @@
     ]
   },
   {
-    "artist": "Junior Boys",
-    "title": "The Gore",
+    "artist": "Don Toliver",
+    "title": "Nitrous",
     "type": "album",
-    "genre": "Electronic / Dance",
+    "genre": "Hip-hop / R&B",
     "release_date": null,
     "date_source": "feeds",
     "scores": [],
     "sources": [
       "Pitchfork (news)",
+      "Rolling Stone (music)",
       "Stereogum"
     ],
     "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Junior Boys Return With New Album The Gore",
-        "link": "https://pitchfork.com/story/junior-boys-return-with-new-album-the-gore/",
-        "published": "2026-10-29T15:16:52+00:00"
-      },
       {
         "source": "Stereogum",
         "source_type": "news",
         "weight": 1.0,
         "mention": "announcement",
         "score": null,
-        "headline": "Junior Boys Announce New Album The Gore: Hear “Underneath The Moon”",
-        "link": "https://stereogum.com/2515864/junior-boys-the-gore-underneath-the-moon-album-announce/music/",
-        "published": "2026-10-29T13:54:04+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Shabazz Palaces",
-    "title": "It's a Style Sport",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [
-      7
-    ],
-    "sources": [
-      "The Needle Drop (website)",
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Shabazz Palaces – It’s A Style Sport",
-        "link": "https://www.musicomh.com/reviews/albums/shabazz-palaces-its-a-style-sport",
-        "published": "2026-10-30T07:01:16+00:00"
+        "headline": "Don Toliver Announces New Album Nitrous, Leads Rap Grammy Nominations, Books SNL, Faces Sample Lawsuit",
+        "link": "https://stereogum.com/2518530/don-toliver-announces-new-album-nitrous-leads-rap-grammy-nominations-books-snl-faces-sample-lawsuit/music/",
+        "published": "2026-11-18T17:00:25+00:00"
       },
       {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
+        "source": "Pitchfork (news)",
+        "source_type": "news",
         "weight": 1.0,
-        "mention": "review",
-        "score": 7,
-        "headline": "Shabazz Palaces - It's a Style Sport",
-        "link": "https://theneedledrop.com/album-reviews/shabazz-palaces-its-a-style-sport-album-review-hayeg997l3q/",
-        "published": "2026-10-29T11:41:15+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Olivia Tremor Control",
-    "title": "The Same Place",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [
-      8
-    ],
-    "sources": [
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 8,
-        "headline": "The Olivia Tremor Control - The Same Place [GUEST REVIEW]",
-        "link": "https://theneedledrop.com/album-reviews/the-olivia-tremor-control-the-same-place-album-review-dng3ikbkgq0/",
-        "published": "2026-11-02T13:05:11+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.5,
-        "mention": "review",
+        "mention": "announcement",
         "score": null,
-        "headline": "The Olivia Tremor Control - The Same Place ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=DnG3IkbkGQ0",
-        "published": "2026-11-01T04:41:41+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "HMLTD",
-    "title": "FANGS",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [
-      5
-    ],
-    "sources": [
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 5,
-        "headline": "HMLTD - FANGS",
-        "link": "https://theneedledrop.com/album-reviews/hmltd-fangs-album-review-ygfqolufnca/",
-        "published": "2026-11-02T12:58:26+00:00"
+        "headline": "Don Toliver Releasing New Album Nitrous Next Month",
+        "link": "https://pitchfork.com/story/don-toliver-releasing-new-album-nitrous-next-month/",
+        "published": "2026-11-18T13:09:18+00:00"
       },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.5,
-        "mention": "review",
-        "score": null,
-        "headline": "HMLTD - FANGS ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=YGFqOLufncA",
-        "published": "2026-10-29T23:04:17+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Dominic Fike",
-    "title": "How to Quit Smoking",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)",
-      "Slant (music)"
-    ],
-    "mentions": [
       {
         "source": "Rolling Stone (music)",
         "source_type": "news",
         "weight": 1.0,
-        "mention": "review",
+        "mention": "announcement",
         "score": null,
-        "headline": "Dominic Fike Might Be Growing Up, But He’s Angsty as Ever",
-        "link": "https://www.rollingstone.com/music/music-album-reviews/dominic-fike-how-to-quit-smoking-review-1235651962/",
-        "published": "2026-11-03T20:28:14+00:00"
-      },
-      {
-        "source": "Slant (music)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Review: On ‘How to Quit Smoking,’ Dominic Fike Struggles to Kick Bad Habits",
-        "link": "https://www.slantmagazine.com/music/dominic-fike-how-to-quit-smoking-album-review/",
-        "published": "2026-10-30T04:00:00+00:00"
+        "headline": "Don Toliver Announces Sixth Album ‘Nitrous’ With Slick Trailer",
+        "link": "https://www.rollingstone.com/music/music-news/don-toliver-announces-sixth-album-nitrous-1235660062/",
+        "published": "2026-11-18T01:56:47+00:00"
       }
     ]
   },
@@ -11761,80 +8308,6 @@
     ]
   },
   {
-    "artist": "brakence",
-    "title": "marroW",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [
-      2
-    ],
-    "sources": [
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 2,
-        "headline": "brakence - marroW",
-        "link": "https://theneedledrop.com/album-reviews/brakence-marrow-album-review-ihaqnk-d6ny/",
-        "published": "2026-11-06T13:04:04+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "brakence - marroW ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=IHAqnk-D6NY",
-        "published": "2026-11-05T05:02:17+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Rachel Chinouriri",
-    "title": "I think I spoke too soon",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [
-      7
-    ],
-    "sources": [
-      "The Needle Drop (YouTube)",
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": 7,
-        "headline": "Rachel Chinouriri - I think I spoke too soon",
-        "link": "https://theneedledrop.com/album-reviews/rachel-chinouriri-i-think-i-spoke-too-soon-album-review-gnr-xuil6m8/",
-        "published": "2026-11-06T13:01:21+00:00"
-      },
-      {
-        "source": "The Needle Drop (YouTube)",
-        "source_type": "video",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Rachel Chinouriri - I think I spoke too soon ALBUM REVIEW",
-        "link": "https://www.youtube.com/watch?v=GNr-xuIL6m8",
-        "published": "2026-11-02T03:43:57+00:00"
-      }
-    ]
-  },
-  {
     "artist": "Cleo Reed",
     "title": "Is This How Empires Die?",
     "type": "ep",
@@ -11866,6 +8339,41 @@
         "headline": "Cleo Reed Announces New EP Is This How Empires Die?: Hear “American Dream”",
         "link": "https://stereogum.com/2516687/cleo-reed-is-this-how-empires-die-ep-american-dream/music/",
         "published": "2026-11-06T16:21:45+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Jake Bugg",
+    "title": "Alamo",
+    "type": "album",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Rolling Stone (music)",
+      "musicOMH"
+    ],
+    "mentions": [
+      {
+        "source": "musicOMH",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Jake Bugg – Alamo",
+        "link": "https://www.musicomh.com/reviews/albums/jake-bugg-alamo",
+        "published": "2026-11-19T16:56:43+00:00"
+      },
+      {
+        "source": "Rolling Stone (music)",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "release_news",
+        "score": null,
+        "headline": "Jake Bugg Remembers Who He Is on ‘Alamo’",
+        "link": "https://www.rollingstone.com/music/music-features/jake-bugg-interview-alamo-album-1235657118/",
+        "published": "2026-11-13T16:47:13+00:00"
       }
     ]
   },
@@ -11977,6 +8485,43 @@
     ]
   },
   {
+    "artist": "Westside Gunn",
+    "title": "HEELMATIC",
+    "type": "album",
+    "genre": "Hip-hop / R&B",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [
+      7
+    ],
+    "sources": [
+      "The Needle Drop (YouTube)",
+      "The Needle Drop (website)"
+    ],
+    "mentions": [
+      {
+        "source": "The Needle Drop (website)",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": 7,
+        "headline": "Westside Gunn - HEELMATIC",
+        "link": "https://theneedledrop.com/album-reviews/westside-gunn-heelmatic-album-review-kc6yycppiyy/",
+        "published": "2026-11-20T15:03:15+00:00"
+      },
+      {
+        "source": "The Needle Drop (YouTube)",
+        "source_type": "video",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Westside Gunn - Heelmatic ALBUM REVIEW",
+        "link": "https://www.youtube.com/watch?v=kC6YyCppiyY",
+        "published": "2026-11-18T21:08:21+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Combat",
     "title": "10 Million",
     "type": "album",
@@ -12043,438 +8588,6 @@
         "headline": "Ryley Walker Announces New Album Darkening The Glass: Hear “Cloud Of Beaujolais”",
         "link": "https://stereogum.com/2518373/ryley-walker-announces-new-album-darkening-the-glass-hear-cloud-of-beaujolais/music/",
         "published": "2026-11-17T14:42:48+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Heath Michael Thomas",
-    "title": "Awesome",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (album reviews)"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (album reviews)",
-        "source_type": "reviews",
-        "weight": 1.5,
-        "mention": "review",
-        "score": null,
-        "headline": "Awesome",
-        "link": "https://pitchfork.com/reviews/albums/heathers-awesome/",
-        "published": "2026-10-30T04:02:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Dead Deities",
-    "title": "Dead Deities",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (album reviews)"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (album reviews)",
-        "source_type": "reviews",
-        "weight": 1.5,
-        "mention": "review",
-        "score": null,
-        "headline": "Dead Deities",
-        "link": "https://pitchfork.com/reviews/albums/satanic-planet-dead-deities/",
-        "published": "2026-10-30T04:01:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Graham Hill",
-    "title": "Taking In Stars",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Beach House Drummer Graham Hill Announces Debut Solo Album Taking In Stars: Hear “Monster In My Head”",
-        "link": "https://stereogum.com/2515989/beach-house-drummer-graham-hill-announces-debut-solo-album-taking-in-stars-hear-monster-in-my-head/music/",
-        "published": "2026-10-29T17:33:59+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Flower Face",
-    "title": "Kill The Muse",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Flower Face Announces New Album Kill The Muse, Stereogum Presents Show In Brooklyn Next Week",
-        "link": "https://stereogum.com/2515849/flower-face-announces-new-album-kill-the-muse-stereogum-presents-show-in-brooklyn-next-week/music/",
-        "published": "2026-10-29T14:15:24+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Or Best Offer",
-    "title": "It Will Appear",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Or Best Offer Announce New Album It Will Appear : Hear “Fast Strong Horse”",
-        "link": "https://stereogum.com/2516091/or-best-offer-announce-new-album-it-will-appear-hear-fast-strong-horse/music/",
-        "published": "2026-10-30T14:38:22+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Jazmine Mary",
-    "title": "Country Milk",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Jazmine Mary Announces New Album Country Milk: Hear “Shower Beer”",
-        "link": "https://stereogum.com/2516105/jazmine-mary-announces-new-album-country-milk-hear-shower-beer/music/",
-        "published": "2026-10-30T13:49:03+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Diana Silvers",
-    "title": "Daughter of Sorts",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)"
-    ],
-    "mentions": [
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "‘Grief Is Universal — And Very Specific’: Diana Silvers on Her Devastatingly Beautiful New Record",
-        "link": "https://www.rollingstone.com/music/music-features/diana-silvers-interview-daughter-of-sorts-album-1235636948/",
-        "published": "2026-10-30T21:28:52+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Florence and the Machine",
-    "title": "Everybody Scream Tour Live Album",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (news)"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (news)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Florence and the Machine Announce Everybody Scream Tour Live Album",
-        "link": "https://pitchfork.com/story/florence-and-the-machine-announce-everybody-scream-tour-live-album/",
-        "published": "2026-10-30T17:38:31+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Yello",
-    "title": "Time Lab",
-    "type": "album",
-    "genre": "Electronic / Dance",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Yello – Time Lab",
-        "link": "https://www.musicomh.com/reviews/albums/yello-time-lab",
-        "published": "2026-10-30T08:31:24+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Clinic",
-    "title": "Wild In The Streets",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Clinic – Wild In The Streets",
-        "link": "https://www.musicomh.com/reviews/albums/clinic-wild-in-the-streets",
-        "published": "2026-10-29T13:01:22+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Mergui",
-    "title": "Gut Feeling",
-    "type": "ep",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Mergui Releases ‘GF’ Ahead of ‘Gut Feeling’ EP",
-        "link": "https://www.udiscovermusic.com/news/mergui-gf/",
-        "published": "2026-10-30T22:04:59+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Kirk Franklin",
-    "title": "I Am What I Am",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Kirk Franklin Splits New Album Between Studio And Live Sets",
-        "link": "https://www.udiscovermusic.com/news/kirk-franklin-i-am-what-i-am-out-now/",
-        "published": "2026-10-30T21:53:21+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Joshua Redman",
-    "title": "If Ever You Would Leave Us (we play for Rollins)",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Joshua Redman Shares Sonny Rollins Tribute Album’s Title Track",
-        "link": "https://www.udiscovermusic.com/news/joshua-redman-if-ever-i-would-leave-you/",
-        "published": "2026-10-30T21:28:26+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Factory Floor",
-    "title": "nowhere else to be",
-    "type": "single",
-    "genre": "Electronic / Dance",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "list",
-        "score": null,
-        "headline": "The 5 Best Songs Of The Week",
-        "link": "https://stereogum.com/2516038/the-5-best-songs-of-the-week-650/lists/the-5-best-songs-of-the-week/",
-        "published": "2026-10-30T19:15:12+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Healing Power Of Horses",
-    "title": "Trinket",
-    "type": "single",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "list",
-        "score": null,
-        "headline": "The 5 Best Songs Of The Week",
-        "link": "https://stereogum.com/2516038/the-5-best-songs-of-the-week-650/lists/the-5-best-songs-of-the-week/",
-        "published": "2026-10-30T19:15:12+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Miguel Atwood-Ferguson",
-    "title": "ANANTA: Spirit of Coltrane",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Miguel Atwood-Ferguson – ANANTA: Spirit of Coltrane",
-        "link": "https://www.clashmusic.com/reviews/miguel-atwood-ferguson-ananta-spirit-of-coltrane/",
-        "published": "2026-10-30T14:02:49+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Juice Webster",
-    "title": "Kind Of Fantasy",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Juice Webster – Kind Of Fantasy",
-        "link": "https://www.clashmusic.com/reviews/juice-webster-kind-of-fantasy/",
-        "published": "2026-10-30T13:48:29+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Sampa The Great",
-    "title": "Nu Zamrock",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Sampa The Great – Nu Zamrock",
-        "link": "https://www.clashmusic.com/reviews/sampa-the-great-nu-zamrock/",
-        "published": "2026-10-30T12:55:36+00:00"
       }
     ]
   },
@@ -12551,133 +8664,15 @@
     ]
   },
   {
-    "artist": "The Golden Dregs",
-    "title": "UK Gothic",
+    "artist": "PISS",
+    "title": "you made me / skin on linen",
     "type": "album",
     "genre": "Rock / Alternative / Indie",
     "release_date": null,
     "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
+    "scores": [
+      9
     ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "The Golden Dregs Announce New Album ‘UK Gothic’",
-        "link": "https://www.clashmusic.com/news/the-golden-dregs-announce-new-album-uk-gothic/",
-        "published": "2026-11-05T11:57:13+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Allysha Joy",
-    "title": "Actions Of Love",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Allysha Joy Confirms New Album ‘Actions Of Love’",
-        "link": "https://www.clashmusic.com/news/allysha-joy-confirms-new-album-actions-of-love/",
-        "published": "2026-11-05T11:26:45+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Wild Horses",
-    "title": "The In Between",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)"
-    ],
-    "mentions": [
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "‘This Had Better Work’: Why This Folk-Country Band Sold Their House to Go on Tour",
-        "link": "https://www.rollingstone.com/music/music-features/wild-horses-band-sells-house-to-tour-1235652279/",
-        "published": "2026-11-04T19:28:48+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Everything Everything",
-    "title": "Poison Pop",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "NME"
-    ],
-    "mentions": [
-      {
-        "source": "NME",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Everything Everything fight modern life on new album ‘Poison Pop’: “It’s about this drink that kills you, but you still want it”",
-        "link": "https://www.nme.com/news/music/everything-everything-grappling-with-modern-life-poison-pop-interview-ai-3974839?utm_source=rss&utm_medium=rss&utm_campaign=everything-everything-grappling-with-modern-life-poison-pop-interview-ai",
-        "published": "2026-11-04T18:00:36+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Carlos Santana & Natalia Lafourcade",
-    "title": "Hermano",
-    "type": "single",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)"
-    ],
-    "mentions": [
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "How Carlos Santana and Natalia Lafourcade Came Together for ‘Hermano,’ an Ode to Migrants",
-        "link": "https://www.rollingstone.com/music/music-latin/carlos-santana-natalia-lafourcade-hermano-song-1235652652/",
-        "published": "2026-11-04T17:41:56+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "The Chats",
-    "title": "Half Cut",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
     "sources": [
       "The Needle Drop (website)"
     ],
@@ -12686,299 +8681,11 @@
         "source": "The Needle Drop (website)",
         "source_type": "reviews",
         "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "The Chats announce a new tour",
-        "link": "https://theneedledrop.com/news/the-chats-announce-a-new-tour/",
-        "published": "2026-11-04T17:32:47+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Mamalarky",
-    "title": "Hover",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Stereogum"
-    ],
-    "mentions": [
-      {
-        "source": "Stereogum",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Mamalarky Announce New Album Hover: Hear “Sad Songs”",
-        "link": "https://stereogum.com/2516471/mamalarky-announce-new-album-hover-hear-sad-songs/music/",
-        "published": "2026-11-04T15:15:18+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Do Nothing",
-    "title": "Friend World",
-    "type": "album",
-    "genre": "Rock / Alternative / Indie",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
         "mention": "review",
-        "score": null,
-        "headline": "Do Nothing – Friend World",
-        "link": "https://www.musicomh.com/reviews/albums/do-nothing-friend-world",
-        "published": "2026-11-04T13:31:39+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Blu DeTiger",
-    "title": "N.Y. Baby",
-    "type": "album",
-    "genre": "Electronic / Dance",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "Blu DeTiger – N.Y. Baby",
-        "link": "https://www.clashmusic.com/reviews/blu-detiger-n-y-baby/",
-        "published": "2026-11-04T12:50:17+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Felicia Chen",
-    "title": "What to Make of These Mortal Hands",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Pitchfork (album reviews)"
-    ],
-    "mentions": [
-      {
-        "source": "Pitchfork (album reviews)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "What to Make of These Mortal Hands",
-        "link": "https://pitchfork.com/reviews/albums/dis-fig-what-to-make-of-these-mortal-hands/",
-        "published": "2026-11-04T05:00:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "JISOO",
-    "title": "Sun Showers",
-    "type": "single",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Billboard"
-    ],
-    "mentions": [
-      {
-        "source": "Billboard",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "JISOO Announces ‘Sun Showers,’ New Song for ‘The Angry Birds Movie 3’",
-        "link": "https://www.billboard.com/culture/tv-film/jisoo-sun-showers-angry-birds-movie-3-song-1236373617/",
-        "published": "2026-11-04T01:01:24+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Various Artists",
-    "title": "The Hunger Games: Sunrise On The Reaping (The Album)",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "uDiscover Music"
-    ],
-    "mentions": [
-      {
-        "source": "uDiscover Music",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "‘The Hunger Games: Sunrise On The Reaping’ Album Reveals Tracklist",
-        "link": "https://www.udiscovermusic.com/news/hunger-games-sunrise-on-the-reaping-tracklist-reveal/",
-        "published": "2026-11-03T17:05:44+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Charlotte Adigéry & Bolis Pupul",
-    "title": "Mainland Mandinina",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "The Needle Drop (website)"
-    ],
-    "mentions": [
-      {
-        "source": "The Needle Drop (website)",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Charlotte Adigéry & Bolis Pupul return with new album 'Mainland Mandinina'",
-        "link": "https://theneedledrop.com/news/charlotte-adigery-bolis-pupul-return-with-new-album-mainland-mandinina/",
-        "published": "2026-11-03T16:03:29+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "ALLDAY PROJECT",
-    "title": "CRASH",
-    "type": "ep",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "Do It Like This: CLASH Meets ALLDAY PROJECT",
-        "link": "https://www.clashmusic.com/features/do-it-like-this-clash-meets-allday-project/",
-        "published": "2026-11-03T12:09:45+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "TWS",
-    "title": "TO US",
-    "type": "ep",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Billboard"
-    ],
-    "mentions": [
-      {
-        "source": "Billboard",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "release_news",
-        "score": null,
-        "headline": "TWS: The Beauty of Growing Up Unscripted",
-        "link": "https://www.billboard.com/lists/tws-interview-to-us-growing-up-unscripted/",
-        "published": "2026-11-03T01:00:00+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "Bess Atwell",
-    "title": "Cut A Figure",
-    "type": "album",
-    "genre": "Other",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Clash"
-    ],
-    "mentions": [
-      {
-        "source": "Clash",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "announcement",
-        "score": null,
-        "headline": "Bess Atwell Introduces New Album ‘Cut A Figure’",
-        "link": "https://www.clashmusic.com/news/bess-atwell-introduces-new-album-cut-a-figure/",
-        "published": "2026-11-02T14:40:11+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "La Roux",
-    "title": "Old Flames",
-    "type": "album",
-    "genre": "Pop",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "musicOMH"
-    ],
-    "mentions": [
-      {
-        "source": "musicOMH",
-        "source_type": "reviews",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "La Roux – Old Flames",
-        "link": "https://www.musicomh.com/reviews/albums/la-roux-old-flames",
-        "published": "2026-11-02T08:31:35+00:00"
-      }
-    ]
-  },
-  {
-    "artist": "BigXthaPlug",
-    "title": "Better Over Time",
-    "type": "album",
-    "genre": "Hip-hop / R&B",
-    "release_date": null,
-    "date_source": "feeds",
-    "scores": [],
-    "sources": [
-      "Rolling Stone (music)"
-    ],
-    "mentions": [
-      {
-        "source": "Rolling Stone (music)",
-        "source_type": "news",
-        "weight": 1.0,
-        "mention": "review",
-        "score": null,
-        "headline": "BigXthaPlug Wrestles With Success on ‘Better Over Time’",
-        "link": "https://www.rollingstone.com/music/music-album-reviews/bigxthaplug-better-over-time-new-album-review-1235649228/",
-        "published": "2026-11-01T16:00:00+00:00"
+        "score": 9,
+        "headline": "PISS - you made me / skin on linen",
+        "link": "https://theneedledrop.com/album-reviews/piss-you-made-me-skin-on-linen-album-review-naxdhd-r3yq/",
+        "published": "2026-11-05T15:13:57+00:00"
       }
     ]
   },
@@ -13175,6 +8882,30 @@
     ]
   },
   {
+    "artist": "Willi Carlisle",
+    "title": "Universal Bubba",
+    "type": "album",
+    "genre": "Other",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Rolling Stone (music)"
+    ],
+    "mentions": [
+      {
+        "source": "Rolling Stone (music)",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Willi Carlisle Says Life Is Dead Serious, Life Is a Joke on the Brilliant ‘Universal Bubba’",
+        "link": "https://www.rollingstone.com/music/music-album-reviews/willi-carlisle-the-universal-bubba-1235653832/",
+        "published": "2026-11-06T17:18:26+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Porter Robinson",
     "title": "Smile :D Plus+",
     "type": "album",
@@ -13195,6 +8926,30 @@
         "headline": "Remix Albums Are Helping Pop Acts Live in the Moment Longer — And Feel Less Alone",
         "link": "https://www.rollingstone.com/music/music-features/pop-remix-album-revival-porter-robinson-zara-larsson-charli-1235648903/",
         "published": "2026-11-06T17:01:39+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Belly Gang Kushington",
+    "title": "Good Dope Sell Itself",
+    "type": "album",
+    "genre": "Hip-hop / R&B",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "announcement",
+        "score": null,
+        "headline": "Belly Gang Kushington Announces New Album Good Dope Sell Itself: Hear “OK”",
+        "link": "https://stereogum.com/2516773/belly-gang-kushington-announces-new-album-good-dope-sell-itself-hear-ok/music/",
+        "published": "2026-11-06T15:55:31+00:00"
       }
     ]
   },
@@ -13243,6 +8998,58 @@
         "headline": "Melodic Ancestral Prayers: Telemakus Interviewed",
         "link": "https://www.clashmusic.com/features/melodic-ancestral-prayers-telemakus-interviewed/",
         "published": "2026-11-06T14:59:24+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "brakence",
+    "title": "marroW",
+    "type": "album",
+    "genre": "Hip-hop / R&B",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [
+      2
+    ],
+    "sources": [
+      "The Needle Drop (website)"
+    ],
+    "mentions": [
+      {
+        "source": "The Needle Drop (website)",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": 2,
+        "headline": "brakence - marroW",
+        "link": "https://theneedledrop.com/album-reviews/brakence-marrow-album-review-ihaqnk-d6ny/",
+        "published": "2026-11-06T13:04:04+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Rachel Chinouriri",
+    "title": "I think I spoke too soon",
+    "type": "album",
+    "genre": "Pop",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [
+      7
+    ],
+    "sources": [
+      "The Needle Drop (website)"
+    ],
+    "mentions": [
+      {
+        "source": "The Needle Drop (website)",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": 7,
+        "headline": "Rachel Chinouriri - I think I spoke too soon",
+        "link": "https://theneedledrop.com/album-reviews/rachel-chinouriri-i-think-i-spoke-too-soon-album-review-gnr-xuil6m8/",
+        "published": "2026-11-06T13:01:21+00:00"
       }
     ]
   },
@@ -14183,6 +9990,30 @@
     ]
   },
   {
+    "artist": "MPH",
+    "title": "Here, Forever",
+    "type": "album",
+    "genre": "Electronic / Dance",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "uDiscover Music"
+    ],
+    "mentions": [
+      {
+        "source": "uDiscover Music",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "release_news",
+        "score": null,
+        "headline": "Skrillex Joins MPH on ‘Here, Forever’",
+        "link": "https://www.udiscovermusic.com/news/mph-here-forever-out-now/",
+        "published": "2026-11-20T13:54:39+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Nicki Nicole",
     "title": "Jazmines para ti",
     "type": "album",
@@ -14279,6 +10110,54 @@
     ]
   },
   {
+    "artist": "Charlie Jeer",
+    "title": "Take Away My Problems",
+    "type": "ep",
+    "genre": "Pop",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "uDiscover Music"
+    ],
+    "mentions": [
+      {
+        "source": "uDiscover Music",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "announcement",
+        "score": null,
+        "headline": "Charlie Jeer Announces ‘Take Away My Problems’ Deluxe EP",
+        "link": "https://www.udiscovermusic.com/news/charlie-jeer-take-away-my-problems-deluxe-ep/",
+        "published": "2026-11-19T17:20:16+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Al Doyle",
+    "title": "Hollywood Saviour",
+    "type": "album",
+    "genre": "Electronic / Dance",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "musicOMH"
+    ],
+    "mentions": [
+      {
+        "source": "musicOMH",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Al Doyle – Hollywood Saviour",
+        "link": "https://www.musicomh.com/reviews/albums/al-doyle-hollywood-saviour",
+        "published": "2026-11-19T16:26:34+00:00"
+      }
+    ]
+  },
+  {
     "artist": "caPn j'OWLS",
     "title": "Debut Album",
     "type": "album",
@@ -14323,6 +10202,30 @@
         "headline": "Erland Cooper – Dawn Chorus",
         "link": "https://www.musicomh.com/reviews/albums/erland-cooper-dawn-chorus",
         "published": "2026-11-19T13:26:11+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Lael Neale",
+    "title": "As Killers Do",
+    "type": "album",
+    "genre": "Other",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "musicOMH"
+    ],
+    "mentions": [
+      {
+        "source": "musicOMH",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Lael Neale – As Killers Do",
+        "link": "https://www.musicomh.com/reviews/albums/lael-neale-as-killers-do",
+        "published": "2026-11-19T07:31:05+00:00"
       }
     ]
   },
@@ -14375,6 +10278,30 @@
     ]
   },
   {
+    "artist": "M(h)aol",
+    "title": "Slander",
+    "type": "album",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "announcement",
+        "score": null,
+        "headline": "M(h)aol Announce New Album Slander: Hear “Male Loneliness Epidemic”",
+        "link": "https://stereogum.com/2518569/mhaol-announce-new-album-slander-hear-male-loneliness-epidemic/music/",
+        "published": "2026-11-18T19:36:09+00:00"
+      }
+    ]
+  },
+  {
     "artist": "mercury",
     "title": "The Real Thing, The Determiner",
     "type": "album",
@@ -14399,6 +10326,30 @@
     ]
   },
   {
+    "artist": "CHVRCHES",
+    "title": "All the King's Men",
+    "type": "album",
+    "genre": "Pop",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Consequence"
+    ],
+    "mentions": [
+      {
+        "source": "Consequence",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "release_news",
+        "score": null,
+        "headline": "CHVRCHES Add New US Tour Dates, Share New Song “Evil”: Stream",
+        "link": "https://consequence.net/2026/11/chvrches-new-us-tour-dates-new-song-evil-stream/",
+        "published": "2026-11-18T17:50:38+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Deryck Whibley",
     "title": "Diamonds of the Night",
     "type": "album",
@@ -14419,6 +10370,30 @@
         "headline": "Sum 41’s Deryck Whibley Announces Debut Solo Album Diamonds of the Night, Shares Rework of “With Me”: Stream",
         "link": "https://consequence.net/2026/11/deryck-whibley-sum-41-diamonds-of-the-night-with-me-first-dance-version-stream/",
         "published": "2026-11-18T16:39:57+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Desperate Journalist",
+    "title": "Gilding The Lily",
+    "type": "album",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "musicOMH"
+    ],
+    "mentions": [
+      {
+        "source": "musicOMH",
+        "source_type": "reviews",
+        "weight": 1.0,
+        "mention": "review",
+        "score": null,
+        "headline": "Desperate Journalist – Gilding The Lily",
+        "link": "https://www.musicomh.com/reviews/albums/desperate-journalist-gilding-the-lily",
+        "published": "2026-11-18T10:16:59+00:00"
       }
     ]
   },
@@ -14471,6 +10446,54 @@
     ]
   },
   {
+    "artist": "Miki Berenyi Trio",
+    "title": "Spoil The Busy Flames",
+    "type": "album",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "announcement",
+        "score": null,
+        "headline": "Miki Berenyi Trio Announce New Album Spoil The Busy Flames: Hear “Expect To Believe”",
+        "link": "https://stereogum.com/2518395/miki-berenyi-trio-announce-new-album-spoil-the-busy-flames-hear-expect-to-believe/music/",
+        "published": "2026-11-17T17:37:52+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Vivians",
+    "title": "Take Your Desires For Reality",
+    "type": "album",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "release_news",
+        "score": null,
+        "headline": "Mil-Spec Dance-Rock Side Project Vivians Release Debut Album Take Your Desires For Reality",
+        "link": "https://stereogum.com/2518438/mil-spec-dance-rock-side-project-vivians-release-debut-album-take-your-desires-for-reality/music/",
+        "published": "2026-11-17T17:34:02+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Jonny Greenwood & Dudu Tassa",
     "title": "Jalsa",
     "type": "album",
@@ -14491,6 +10514,30 @@
         "headline": "Jonny Greenwood and Dudu Tassa Return With New Album and Lead Single",
         "link": "https://www.rollingstone.com/music/music-news/jonny-greenwood-dudu-tassa-jalsa-album-announcement-1235659564/",
         "published": "2026-11-17T17:27:50+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Still Ruins",
+    "title": "Through The Glass",
+    "type": "album",
+    "genre": "Rock / Alternative / Indie",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "announcement",
+        "score": null,
+        "headline": "Still Ruins Announce Debut Album Through The Glass: Hear “Armor Of Mourning”",
+        "link": "https://stereogum.com/2518427/still-ruins-announce-debut-album-through-the-glass-hear-armor-of-mourning/music/",
+        "published": "2026-11-17T17:11:00+00:00"
       }
     ]
   },
@@ -14567,6 +10614,30 @@
     ]
   },
   {
+    "artist": "Meiv",
+    "title": "Meiv",
+    "type": "album",
+    "genre": "Other",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Stereogum"
+    ],
+    "mentions": [
+      {
+        "source": "Stereogum",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "announcement",
+        "score": null,
+        "headline": "Meiv Announce Self-Titled Debut Album Feat. Armand Hammer, Kassie Krut, RiTchie, & More: Hear “Acropolis Hill”",
+        "link": "https://stereogum.com/2518410/meiv-announce-self-titled-debut-album-feat-armand-hammer-kassie-krut-ritchie-more-hear-acropolis-hill/music/",
+        "published": "2026-11-17T16:16:26+00:00"
+      }
+    ]
+  },
+  {
     "artist": "Stephen Wilson Jr.",
     "title": "Impressiøn of a Human // Children of the Cørnerman",
     "type": "album",
@@ -14611,6 +10682,30 @@
         "headline": "The Dutch Kills Announce New EP Going Dutch: Hear “We Both Can’t Be Wrong”",
         "link": "https://stereogum.com/2518249/the-dutch-kills-announce-new-ep-going-dutch-hear-we-both-cant-be-wrong/music/",
         "published": "2026-11-16T17:29:39+00:00"
+      }
+    ]
+  },
+  {
+    "artist": "Ziyad Al-Samman",
+    "title": "ELASTIC",
+    "type": "album",
+    "genre": "Other",
+    "release_date": null,
+    "date_source": "feeds",
+    "scores": [],
+    "sources": [
+      "Clash"
+    ],
+    "mentions": [
+      {
+        "source": "Clash",
+        "source_type": "news",
+        "weight": 1.0,
+        "mention": "release_news",
+        "score": null,
+        "headline": "Foundations: Ziyad Al-Samman",
+        "link": "https://www.clashmusic.com/features/foundations-ziyad-al-samman/",
+        "published": "2026-11-16T12:02:34+00:00"
       }
     ]
   },
