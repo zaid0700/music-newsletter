@@ -1,5 +1,117 @@
 [
   {
+    "id": "4843715e22f22e3e",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Here’s How to Watch UFC 335: Oliveira vs. Lopes Live Online for Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/ufc-335-oliveira-vs-lopes-dec-2026-watch-live-online-free-1236402090/",
+    "summary": "Live from Las Vegas on Dec. 12, you can watch the entire MMA event online for free.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "CBS",
+      "how to watch",
+      "NOADS",
+      "paramount plus",
+      "UFC"
+    ],
+    "published": "2026-12-12T19:00:00+00:00",
+    "collected": "2026-12-12T19:19:55.278215+00:00"
+  },
+  {
+    "id": "de22090412e6b1c3",
+    "source": "The Needle Drop (YouTube)",
+    "source_type": "video",
+    "weight": 1.0,
+    "title": "Genital Shame - Wellness Plan ALBUM REVIEW",
+    "link": "https://www.youtube.com/watch?v=w4KSjKjA3gM",
+    "summary": "Listen: https://genitalshame.bandcamp.com/album/wellness-plan A very creative and well-engineered black metal project. More metal reviews: https://www.youtube.com/playlist?list=PLP4CSgl7K7orAG2zKtoJKnTt_bAnLwTXo =================================== Subscribe: http://bit.ly/1pBqGCN Patreon: https://www.patreon.com/theneedledrop Official site: http://theneedledrop.com Twitter: http://twitter.com/theneedledrop Instagram: https://www.instagram.com/afantano TikTok: https://www.tiktok.com/@theneedletok TND Twitch: https://www.twitch.tv/theneedledrop Videos edited by Jeremy and Anthony / posted by austen =================================== FAV TRACKS: DOWN TITRATION STRATEGIES, I WANT TO DIE BEFORE YOU, NUCLEUS ACCUMBENS ATROPHY, GÓRECKI PEACE, GRATITUDE MEDITATION LEAST FAV TRACK: PUNISHED BY REWARDS GENITAL SHAME - WELLNESS PLAN / 2026 / THE FLENSER / PROGRESSIVE BLACK METAL 7/10 Y'all know this is just my opinion, right?",
+    "full_text": false,
+    "categories": [],
+    "published": "2026-12-12T18:30:35+00:00",
+    "collected": "2026-12-12T19:19:55.278215+00:00"
+  },
+  {
+    "id": "43a8c7d104a2974b",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback",
+    "link": "https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/",
+    "summary": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers wrote.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Boston Calling",
+      "Concerts",
+      "festivals",
+      "Touring"
+    ],
+    "published": "2026-12-12T18:07:33+00:00",
+    "collected": "2026-12-12T19:19:55.278215+00:00"
+  },
+  {
+    "id": "21c0ed0118ac06b0",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
+    "link": "https://consequence.net/2026/12/christopher-nolan-john-leguizamo-the-odyssey-puppies/",
+    "summary": "\"I told Chris Nolan, 'I'm going to be the most hated character in the history of cinema, throwing these cute little puppies off a cliff to their death.'\" Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey Alex Young",
+    "full_text": false,
+    "categories": [
+      "TV & Movies",
+      "News",
+      "TV & Movie News",
+      "Christopher Nolan",
+      "John Leguizamo",
+      "The Odyssey"
+    ],
+    "published": "2026-12-12T17:41:04+00:00",
+    "collected": "2026-12-12T19:19:55.278215+00:00"
+  },
+  {
+    "id": "82717688d72885bd",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
+    "link": "https://consequence.net/2026/12/al-leong-hollywood-bad-guy-dead/",
+    "summary": "Beloved for his roles in Die Hard, Lethal Weapon, and Bill & Ted's Excellent Adventure. Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74 Alex Young",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "News",
+      "TV & Movie News",
+      "TV & Movies",
+      "Obituary"
+    ],
+    "published": "2026-12-12T16:48:27+00:00",
+    "collected": "2026-12-12T19:19:55.278215+00:00"
+  },
+  {
+    "id": "5b05e88a858ee134",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
+    "link": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
+    "summary": "Plus, Jombriel sends 10 tons of aid to flood victims in Ecuador and Mariangela honors the Virgin of Guadalupe with a heartfelt ranchera.",
+    "full_text": false,
+    "categories": [
+      "Latin",
+      "Music",
+      "genre latin",
+      "Music News",
+      "Uplifting Moments"
+    ],
+    "published": "2026-12-12T16:38:34+00:00",
+    "collected": "2026-12-12T19:19:55.278215+00:00"
+  },
+  {
     "id": "296c2bc40ab80a12",
     "source": "Consequence",
     "source_type": "news",
@@ -39896,508 +40008,6 @@
       "Living Hour"
     ],
     "published": "2026-11-12T19:30:01+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "d1a2c4d9e96c8d83",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Alexisonfire Announce New Album, Unleash Single “Push the River”: Stream",
-    "link": "https://consequence.net/2026/11/alexisonfire-new-album-unleash-push-the-river/",
-    "summary": "Bleed It, their second LP since re-forming in 2015, will be out March 19th. Alexisonfire Announce New Album, Unleash Single “Push the River”: Stream Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Heavy New Music",
-      "Music",
-      "Music News",
-      "Music Videos",
-      "New Music Releases",
-      "News",
-      "Alternative Rock",
-      "Emo",
-      "Post-Hardcore"
-    ],
-    "published": "2026-11-12T19:00:02+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "8de3d4fb7e21d313",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Tiffany Day announces new world tour",
-    "link": "https://theneedledrop.com/news/tiffany-day-announces-new-world-tour/",
-    "summary": "The tour will conclude at Coachella.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "tiffany day"
-    ],
-    "published": "2026-11-12T18:40:17+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "7852dd83fbb74a48",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mass Text Announce New Album Perfect New Knife: Hear “Pink Slips”",
-    "link": "https://stereogum.com/2517757/mass-text-announce-new-album-perfect-new-knife-hear-pink-slips/music/",
-    "summary": "The post Mass Text Announce New Album <em>Perfect New Knife</em>: Hear “Pink Slips” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Chris Sutter",
-      "Jason Balla",
-      "Mass Text",
-      "Meat Wave",
-      "The Partridge Family"
-    ],
-    "published": "2026-11-12T18:33:36+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "54120fb00903a422",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Letterkenny Cast Announces 2027 North American Tour",
-    "link": "https://consequence.net/2026/11/letterkenny-live-2027-tour-dates/",
-    "summary": "The February and March run will feature never-before-seen sketches and material. Letterkenny Cast Announces 2027 North American Tour Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Tour Dates",
-      "Live",
-      "News",
-      "TV & Movie News",
-      "TV & Movies",
-      "2027 Tour Dates"
-    ],
-    "published": "2026-11-12T18:33:16+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "ee32f1b0de546e4a",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "At The Edge Of The Border: Ed Maverick Is Mexico’s Most Vulnerable Romantic",
-    "link": "https://www.clashmusic.com/features/at-the-edge-of-the-border-ed-maverick-is-mexicos-most-vulnerable-romantic/",
-    "summary": "From the violence of Ciudad Juárez to a quiet sonic refuge: Mexico’s folk auteur turned geographical trauma into a global phenomenon… — — I met Ed Maverick walking on sand, surrounded by arid mountains, cacti and the blue of a blurred sky. The border. I met him as a 17-year-old… The post At The Edge Of The Border: Ed Maverick Is Mexico’s Most Vulnerable Romantic appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Ed Maverick"
-    ],
-    "published": "2026-11-12T18:30:17+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "fb3a0ab9d5be53fc",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Phoebe Bridgers announces new dates for ‘The Lost Tour’ in 2027",
-    "link": "https://theneedledrop.com/news/phoebe-bridgers-announces-new-dates-for-the-lost-tour-in-2027/",
-    "summary": "The new dates added to The Lost Tour come to arenas across North America beginning in February.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "phoebe bridgers"
-    ],
-    "published": "2026-11-12T18:23:41+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "68b1bda66624873d",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "New 750-Cap Venue Domino to Open on Brooklyn Waterfront in 2027",
-    "link": "https://consequence.net/2026/11/domino-venue-brooklyn-williamsburg-waterfront/",
-    "summary": "The venue will be built and operated by Mumford & Sons founder Ben Lovett's tvg Hospitality in partnership with Emerson Hospitality. New 750-Cap Venue Domino to Open on Brooklyn Waterfront in 2027 Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Music Venue"
-    ],
-    "published": "2026-11-12T18:22:14+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "910d7194bc4e6a12",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Russell Brand’s Pubic Hair Removed from London Museum",
-    "link": "https://consequence.net/2026/11/russell-brands-pubic-hair-removed-from-london-museum/",
-    "summary": "The proprietor of the curiosities museum explained, \"My museum is full of disgusting things but even I have limits.” Russell Brand’s Pubic Hair Removed from London Museum Wren Graves",
-    "full_text": false,
-    "categories": [
-      "TV & Movie News",
-      "News",
-      "Russell Brand",
-      "WTF"
-    ],
-    "published": "2026-11-12T18:17:43+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "97699731089a013e",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "SHUT THE F**K UP NICKI",
-    "link": "https://theneedledrop.com/opinion/shut-the-fk-up-nicki-uquwz1derxg/",
-    "summary": "#nickiminaj",
-    "full_text": false,
-    "categories": [
-      "Opinion",
-      "Edited by Matt",
-      "nicki minaj"
-    ],
-    "published": "2026-11-12T18:14:33+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "13853d030392d2e2",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Footballhead announces signing to Pure Noise Records, share new single \"Sharpen Your Words\"",
-    "link": "https://theneedledrop.com/news/footballhead-announces-signing-to-pure-noise-records-share-new-single-sharpen-your-words/",
-    "summary": "The announcement comes ahead of the band's upcoming tour with Silverstein.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "footballhead"
-    ],
-    "published": "2026-11-12T18:13:41+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "f6db3bffa4b7dce9",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Michael Rapaport Cosigns “Dope New Group” Yeah Yeah Yeahs, Karen O Shares New Solo Song “Soft Machine”",
-    "link": "https://stereogum.com/2517760/michael-rapaport-cosigns-dope-new-group-yeah-yeah-yeahs-karen-o-shares-new-solo-song-soft-machine/news/",
-    "summary": "The post Michael Rapaport Cosigns “Dope New Group” Yeah Yeah Yeahs, Karen O Shares New Solo Song “Soft Machine” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Barnaby Clay",
-      "Karen O",
-      "Michael Rapaport",
-      "Yeah Yeah Yeahs"
-    ],
-    "published": "2026-11-12T18:09:24+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "d10b6b34274c2514",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jimmy Page Is Done with Touring But Is “Still Playing” Guitar",
-    "link": "https://consequence.net/2026/11/jimmy-page-no-more-tours-still-plays-guitar/",
-    "summary": "The legendary Led Zeppelin guitarist has also released a new collector's signature amp. Jimmy Page Is Done with Touring But Is “Still Playing” Guitar Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music Instruments and Gear",
-      "Music News",
-      "News",
-      "Classic Rock",
-      "Hard Rock"
-    ],
-    "published": "2026-11-12T18:09:09+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "ad085334f59cca23",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Robyn Makes Tiny Desk Concert Debut: Watch",
-    "link": "https://consequence.net/2026/11/robyn-tiny-desk-concert-watch/",
-    "summary": "Robyn dusted off \"Ever Again\" and her breakout hit \"Show Me Love,\" plus new songs \"Light Up\" and \"Sucker for Love.\" Robyn Makes Tiny Desk Concert Debut: Watch Paolo Ragusa",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Pop",
-      "Tiny Desk Concert"
-    ],
-    "published": "2026-11-12T17:59:08+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "d549eed72e91830d",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Sam Fender Announces Spring 2027 North American Tour",
-    "link": "https://consequence.net/2026/11/sam-fender-spring-2027-north-american-tour/",
-    "summary": "The 10-date run will see the Mercury Prize winner hit major stages like Radio City Music Hall and Red Rocks Amphitheatre. Sam Fender Announces Spring 2027 North American Tour Ben Kaye",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "News",
-      "Tour Dates",
-      "2027 Tour Dates",
-      "Indie Rock",
-      "Pop-Rock",
-      "Rock"
-    ],
-    "published": "2026-11-12T17:45:13+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "d8c3d8a809c28698",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Phoebe Bridgers Extends Tour Into 2027",
-    "link": "https://pitchfork.com/story/phoebe-bridgers-extends-tour-into-2027/",
-    "summary": "Lucky residents of Portland and Spokane can see Grouper open for the singer-songwriter",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Tours"
-    ],
-    "published": "2026-11-12T17:40:34+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "9412aa2850c909c9",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Brooklyn’s Domino Sugar Refinery opens a new music venue",
-    "link": "https://theneedledrop.com/news/brooklyns-domino-sugar-refinery-adds-new-music-venue/",
-    "summary": "The 750-capacity venue will open in April 2027 in Williamsburg.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "domino"
-    ],
-    "published": "2026-11-12T17:39:07+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "209e4beea2d1af97",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Gang of Youths announce new album ‘Compañero,’ share new single “Benny’s Video”",
-    "link": "https://theneedledrop.com/news/gang-of-youths-announce-new-album-companero-share-new-single-bennys-video/",
-    "summary": "The new record arrives on March 12, 2027 and follows 2022’s angel in realtime.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "gang of youths"
-    ],
-    "published": "2026-11-12T17:32:49+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "281931499d026cbc",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Flatspot Records Announces 'Intent To Distribute: Twenty Years of Flatspot Records'",
-    "link": "https://theneedledrop.com/news/flatspot-records-announces-intent-to-distribute-twenty-years-of-flatspot-records/",
-    "summary": "The book is scheduled to be released on February 5, 2027.",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-12T17:16:49+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "3729b1f5952bc153",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Next Wave #1218: Hank",
-    "link": "https://www.clashmusic.com/next-wave/next-wave-1218-hank/",
-    "summary": "There’s little Hank enjoy more than doing things their own way. Whether it’s announcing a last-minute headline show and selling it out before the night arrives, or writing and recording a song in the space of a single day, the London four-piece have never seemed particularly interested in following a… The post Next Wave #1218: Hank appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Next Wave",
-      "Hank"
-    ],
-    "published": "2026-11-12T17:06:56+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "1c0924bc2e927199",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Here’s what U2’s ‘The Greatest Show On Earth’ stadium tour stage production will look like",
-    "link": "https://www.nme.com/news/music/heres-what-u2s-the-greatest-show-on-earth-stadium-tour-stage-production-will-look-like-3975805",
-    "summary": "“It’s a little play on shamanism and showbusiness” The post Here’s what U2’s ‘The Greatest Show On Earth’ stadium tour stage production will look like appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Rock"
-    ],
-    "published": "2026-11-12T17:02:20+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "4770da27498e2c80",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ebenezer Review: Johnny Depp Literally Pisses on the Charles Dickens Classic",
-    "link": "https://consequence.net/2026/11/ebenezer-review-johnny-depp-ti-west/",
-    "summary": "Bah humbug to this bullshit Dickens adaptation. Ebenezer Review: Johnny Depp Literally Pisses on the Charles Dickens Classic Liz Shannon Miller",
-    "full_text": false,
-    "categories": [
-      "TV & Movie Reviews",
-      "Movie Reviews",
-      "Reviews",
-      "TV & Movies",
-      "Andrea Riseborough",
-      "Ian McKellen",
-      "Johnny Depp",
-      "Ti West"
-    ],
-    "published": "2026-11-12T17:00:09+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "6e9b29190c0d82a2",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Weeknd Broods, Sings Karaoke in “Hong Kong” Video",
-    "link": "https://pitchfork.com/story/the-weeknd-broods-sings-karaoke-in-hong-kong-video/",
-    "summary": "The power ballad features Cantopop singer Faye Wong",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Video"
-    ],
-    "published": "2026-11-12T16:58:13+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "79ce058a2b47c0a0",
-    "source": "Slant (music)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "The Weeknd Drops “Hong Kong” Music Video, Starring Chinese Supermodel Ming Xi",
-    "link": "https://www.slantmagazine.com/music/the-weeknd-hong-kong-music-video-ming-xi/",
-    "summary": "The video comes on the heels of the artist’s record-breaking world tour. The post The Weeknd Drops “Hong Kong” Music Video, Starring Chinese Supermodel Ming Xi appeared first on Slant Magazine .",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "News",
-      "The Weeknd"
-    ],
-    "published": "2026-11-12T16:57:42+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "c95e93ae251b427a",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rosalía Sets Next Acting Role In Wet Alongside Connor Storrie & Odessa A’zion",
-    "link": "https://stereogum.com/2517751/rosalia-sets-next-acting-role-in-wet-alongside-connor-storrie-odessa-azion/news/",
-    "summary": "The post Rosalía Sets Next Acting Role In <em>Wet</em> Alongside Connor Storrie & Odessa A’zion appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Alma Har'el",
-      "Connor Storrie",
-      "Javier Bardem",
-      "Lukas Haas",
-      "Odessa A'zion",
-      "Rebecca Ferguson",
-      "Rosalía"
-    ],
-    "published": "2026-11-12T16:57:33+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "fe05b810ea0619c1",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Roger Taylor steps down from Duran Duran and retires: “This is one of the hardest decisions I’ve ever had to make”",
-    "link": "https://www.nme.com/news/music/roger-taylor-steps-down-from-duran-duran-and-retires-this-is-one-of-the-hardest-decisions-ive-ever-had-to-make-3975801",
-    "summary": "\"I’ve reached the point where I must now listen to my body and my doctors\" The post Roger Taylor steps down from Duran Duran and retires: “This is one of the hardest decisions I’ve ever had to make” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News"
-    ],
-    "published": "2026-11-12T16:55:09+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "d247e70b96cfff64",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Alexisonfire Announce New Album ‘Bleed It’",
-    "link": "https://www.clashmusic.com/news/alexisonfire-announce-new-album-bleed-it/",
-    "summary": "Alexisonfire will release new album ‘Bleed It’ next year. The seminal group have toured hard during 2026, celebrating 20 years of their seminal debut album. Alexisonfire played two sold-out nights at Toronto’s RBC Amphitheatre, selling over 32,000 tickets, alongside international dates, including London’s OVO Wembley Arena. Out on March 27th,… The post Alexisonfire Announce New Album ‘Bleed It’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Alexisonfire"
-    ],
-    "published": "2026-11-12T16:44:23+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "58e636d35fb2ea02",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Young Jesus – “Boulevard”",
-    "link": "https://stereogum.com/2517748/young-jesus-boulevard/music/",
-    "summary": "The post Young Jesus – “Boulevard” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Young Jesus"
-    ],
-    "published": "2026-11-12T16:31:57+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "fb1807b08fb9088d",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Concert Review: There is no stopping Olivia Rodrigo",
-    "link": "https://theneedledrop.com/concert-review-there-is-no-stopping-olivia-rodrigo/",
-    "summary": "TND's Leah Bess took to the Unraveled Tour.",
-    "full_text": false,
-    "categories": [
-      "Editorial",
-      "concert review",
-      "olivia rodrigo"
-    ],
-    "published": "2026-11-12T16:30:52+00:00",
     "collected": "2026-11-13T02:38:02.313084+00:00"
   }
 ]

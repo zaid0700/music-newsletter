@@ -1575,5 +1575,12 @@
   "cover": "https://i.scdn.co/image/ab67616d0000b27393874d8cd6934be37e4b37f6",
   "source": "Spotify",
   "checked": "2026-12-05T12:59:05.538637+00:00"
+ },
+ "lyzza|disorder|ep": {
+  "spotify": "https://open.spotify.com/album/2HGJkMeFwckvVbURLhsnmS",
+  "artist_id": "57xaBKepmdqQ6BjXkiHa4B",
+  "cover": "https://i.scdn.co/image/ab67616d0000b2735cd7fc954196a5d9617e9f36",
+  "source": "Spotify",
+  "checked": "2026-12-12T19:20:25.342348+00:00"
  }
 }
