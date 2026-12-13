@@ -1,5 +1,439 @@
 [
   {
+    "id": "6c93ac45dd3a9b1b",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
+    "link": "https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/",
+    "summary": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Video"
+    ],
+    "published": "2026-12-13T14:45:01+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "be3d55f9d7bfda38",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
+    "link": "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
+    "summary": "\"Gerry Roslie was one of rock and roll's greatest ever vocalists,\" Primal Scream writes of influential singer beloved by Dave Grohl, the Cramps, and LCD Soundsystem",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "obit",
+      "Obituary",
+      "RSX",
+      "The Sonics"
+    ],
+    "published": "2026-12-13T14:39:00+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "1900aeb9e60f43ce",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mick Jagger Plays Jesus’ Grandmother on SNL",
+    "link": "https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/",
+    "summary": "The Rolling Stones frontman followed up a club show at Irving Plaza by hightailing it to 30 Rock for a surprise cameo on SNL. Mick Jagger Plays Jesus’ Grandmother on SNL Alex Young",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "News",
+      "TV & Movie News",
+      "TV & Movies",
+      "Saturday Night Live"
+    ],
+    "published": "2026-12-13T14:33:20+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "be5c1d39e7e4a541",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Best Music Books of 2026",
+    "link": "https://www.rollingstone.com/music/music-lists/best-music-books-of-2026-1235672154/",
+    "summary": "From epic biographies to revealing memoirs and genre explorations",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Lists",
+      "2026",
+      "Year in Review"
+    ],
+    "published": "2026-12-13T14:00:00+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "40425ace3241b669",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jingle Ball 2026: All the Action Onstage and Backstage",
+    "link": "https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/",
+    "summary": "Madison Square Garden was draped in Christmas joy on Friday night for the fifth stop of iHeartRadio Z100’s Jingle Ball 2026 Presented by Capital One. The night’s lineup included Hilary Duff, Charlie Puth, Alex Warren, Teddy Swims, Sienna Spiro, Sombr, Freya Skye, The Beaches, TOMORROW X TOGETHER, and YEONJUN, among others. The 2026 edition of […]",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Pictures",
+      "Jingle Ball",
+      "Photo gallery"
+    ],
+    "published": "2026-12-13T13:37:34+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "3d231ce110e5b282",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
+    "link": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
+    "summary": "The Rolling Stones frontman played the Virgin Mary's mother opposite host Robert De Niro, hours after joining Bruce Springsteen onstage at Irving Plaza.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "TV/Film",
+      "Bruce Springsteen",
+      "Rolling Stones",
+      "saturday night live",
+      "snl",
+      "tv"
+    ],
+    "published": "2026-12-13T13:24:41+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "b57d68362aef60f1",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
+    "link": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
+    "summary": "How can she ever top a year like this? Maybe by winning an Oscar and a Golden Globe in 2027.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Awards",
+      "Birthday",
+      "Chart Beat",
+      "genre pop"
+    ],
+    "published": "2026-12-13T13:00:00+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "3b03e6fb1f1a1282",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
+    "link": "https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/",
+    "summary": "The rock legends teamed up for an all-star jam session at Irving Plaza, backed by Andrew Watt and Chad Smith. Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show Alex Young",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "Music",
+      "News",
+      "Classic Rock",
+      "Rock"
+    ],
+    "published": "2026-12-13T12:32:40+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "b872ac32202b1cba",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wembley",
+    "link": "https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718",
+    "summary": "Matt Maltese and Connie Constance also made guest appearances across the two nights in London The post Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wembley appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Indie"
+    ],
+    "published": "2026-12-13T11:48:56+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "1392f1520899730a",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Watch Slayyyter play ‘Brand New Chanel$’ and ‘Crank’ on ‘Saturday Night Live’ debut",
+    "link": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713",
+    "summary": "The singer also appeared in a Christmas-themed musical sketch on the Robert De Niro-hosted episode The post Watch Slayyyter play ‘Brand New Chanel$’ and ‘Crank’ on ‘Saturday Night Live’ debut appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Pop"
+    ],
+    "published": "2026-12-13T10:36:27+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "9088df9890eb10ba",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
+    "link": "https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
+    "summary": "The 2026 breakout star and best new artist Grammy nominee made her first appearance as a musical guest on Saturday night (Dec. 12).",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "TV/Film",
+      "Grammys",
+      "saturday night live",
+      "snl",
+      "tv"
+    ],
+    "published": "2026-12-13T10:05:00+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "95cfa2c950a49d24",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Boston Calling festival postponed for second consecutive year, with return planned for 2028",
+    "link": "https://www.nme.com/news/music/boston-calling-festival-postponed-second-consecutive-year-return-planned-2028-3978710",
+    "summary": "“We need a little more time to set the stage for the next Boston Calling” The post Boston Calling festival postponed for second consecutive year, with return planned for 2028 appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Live Music News"
+    ],
+    "published": "2026-12-13T09:38:40+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "ee3e01c238eaf907",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Killers’ Dave Keuning’s wife jumps from window with baby to escape armed burglars",
+    "link": "https://www.nme.com/news/music/the-killers-dave-keuning-wife-jumps-window-with-baby-escape-armed-burglars-3978706",
+    "summary": "“I will be fine. All that matters is that our little girl is safe and unharmed” The post The Killers’ Dave Keuning’s wife jumps from window with baby to escape armed burglars appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Indie"
+    ],
+    "published": "2026-12-13T08:45:16+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "291f7758957ea2bf",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+    "link": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
+    "summary": "The singer-songwriter debuts on SNL with tracks from the two albums she released this year",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Late-Night TV",
+      "Saturday Night Live",
+      "Slayyyter",
+      "SNL"
+    ],
+    "published": "2026-12-13T08:38:20+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "5dbbd1aa195ed526",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
+    "link": "https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/",
+    "summary": "Cherry Bar will become the first Australian home of Motörhead’s Lemmy Forever memorial program, with a ceremony set for Jan. 9.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Rock",
+      "Lemmy",
+      "Lemmy Kilmister",
+      "Melbourne",
+      "Mikkey Dee",
+      "motorhead"
+    ],
+    "published": "2026-12-13T07:16:50+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "aea7f287b8e60437",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Ralf & Florian",
+    "link": "https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/",
+    "summary": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the auspicious 1973 album that presented the German artists in a state of motion, touching on new age, minimalism, and exotica, with previews of the pop innovators they would soon become.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums",
+      "Sunday Review"
+    ],
+    "published": "2026-12-13T05:00:00+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "f2ae9a0735a2d1f0",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Robert De Niro & Slayyyter on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-robert-de-niro-slayyyter-live-online-free-1236402200/",
+    "summary": "Livestream the legendary actor host & pop star perform on Dec. 12 — watch live online for free.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "how to watch",
+      "nbc",
+      "NOADS",
+      "peacock",
+      "saturday night live",
+      "snl"
+    ],
+    "published": "2026-12-13T02:30:00+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "e11a8055158ff364",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61",
+    "link": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
+    "summary": "Early supporter and Kurt Cobain's ex-girlfriend inspired band's pivotal song \"About a Girl\"",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Kurt Cobain",
+      "Nirvana",
+      "obit",
+      "Obituary",
+      "RSX",
+      "Tracy Marander"
+    ],
+    "published": "2026-12-12T23:58:12+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "879e5b1cc7ec48fa",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Rosie O’Donnell Moving Back to the United States",
+    "link": "https://consequence.net/2026/12/rosie-odonnell-moving-back-to-the-united-states/",
+    "summary": "O'Donnell, who relocated to Ireland following Donald Trump's presidential reelection in 2024, says she is returning home to the United States. Rosie O’Donnell Moving Back to the United States Alex Young",
+    "full_text": false,
+    "categories": [
+      "Pop Culture News",
+      "News",
+      "Pop Culture",
+      "TV & Movie News",
+      "TV & Movies",
+      "Rosie O'Donnell"
+    ],
+    "published": "2026-12-12T21:56:02+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "6a475a20ee98905f",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside",
+    "link": "https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/",
+    "summary": "At least two intruders broke into the musician’s Brentwood home.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "genre rock",
+      "Legal"
+    ],
+    "published": "2026-12-12T21:13:45+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "7d931d47df68e38d",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
+    "link": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
+    "summary": "New York politicians called for cancelation of rapper's Sony Hall show on Dec. 14 following Banks' \"dehumanizing comments\" about \"Jacky\" Liang",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Azealia Banks"
+    ],
+    "published": "2026-12-12T21:09:27+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "e7742fcad6960a4a",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee",
+    "link": "https://consequence.net/2026/12/dave-keuning-home-burglarized/",
+    "summary": "At least two intruders reportedly broke into Keuning's Brentwood home on Friday night. The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee Alex Young",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "News",
+      "Alternative Rock",
+      "Rock"
+    ],
+    "published": "2026-12-12T21:03:21+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
+    "id": "9072a5ce731385f5",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
+    "link": "https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/",
+    "summary": "Spears shared a passage from her memoir after Timberlake revisited their breakup in his new docuseries.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "documentary",
+      "docuseries",
+      "genre pop",
+      "TV / Film"
+    ],
+    "published": "2026-12-12T19:47:15+00:00",
+    "collected": "2026-12-13T15:20:15.666883+00:00"
+  },
+  {
     "id": "4843715e22f22e3e",
     "source": "Billboard",
     "source_type": "news",
@@ -38595,1419 +39029,5 @@
     ],
     "published": "2026-11-13T15:20:18+00:00",
     "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "3a285b773a718376",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hear Tom Waits’ Pogues Cover From New Shane MacGowan Tribute Album",
-    "link": "https://stereogum.com/2517806/hear-tom-waits-pogues-cover-from-new-shane-macgowan-tribute-album/music/",
-    "summary": "The post Hear Tom Waits’ Pogues Cover From New Shane MacGowan Tribute Album appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Bruce Springsteen",
-      "Glen Hansard",
-      "Madra Salach",
-      "Primal Scream",
-      "Shane MacGowan",
-      "The Jesus And Mary Chain",
-      "The Libertines",
-      "The Murder Capital",
-      "The Pogues",
-      "Tom Waits",
-      "U2"
-    ],
-    "published": "2026-11-13T15:19:07+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "61b94fcd22b0069d",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "KPop Demon Hunters Sets 2027 “Golden World Tour” Dates",
-    "link": "https://consequence.net/2026/11/kpop-demon-hunters-golden-world-tour-dates/",
-    "summary": "The arena run will stop in 35 cities across North America, the UK, and Europe. KPop Demon Hunters Sets 2027 “Golden World Tour” Dates Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Tour Dates",
-      "Live",
-      "Music",
-      "Music News",
-      "News",
-      "TV & Movie News",
-      "TV & Movies",
-      "2027 Tour Dates",
-      "K-Pop",
-      "KPop Demon Hunters",
-      "Netflix"
-    ],
-    "published": "2026-11-13T15:19:07+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "e80a9c0e2d2a814a",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "U2 Release New Album Carnaval De Luz Featuring Dolly Parton’s Final Recording",
-    "link": "https://stereogum.com/2517815/u2-release-new-album-carnaval-de-luz-featuring-dolly-partons-final-recording/music/",
-    "summary": "The post U2 Release New Album <em>Carnaval De Luz</em> Featuring Dolly Parton’s Final Recording appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Bono",
-      "Daniel Lanois",
-      "Dolly Parton",
-      "Jacknife Lee",
-      "Jimmy Kimmel",
-      "Johnny McDaid",
-      "Kent Wells",
-      "Rosalía",
-      "U2"
-    ],
-    "published": "2026-11-13T15:18:27+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "975c2e9e87322aac",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Violet Grohl shares “dystopian” new song ‘Metal Birds’ from ‘The Hunger Games: Sunrise On The Reaping’",
-    "link": "https://www.nme.com/news/music/violet-grohl-releases-new-song-metal-birds-from-hunger-games-soundtrack-listen-3975895",
-    "summary": "\"It was a total honour to be asked to write a song about a story that I feel so connected to\" The post Violet Grohl shares “dystopian” new song ‘Metal Birds’ from ‘The Hunger Games: Sunrise On The Reaping’ appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Film News",
-      "Music News",
-      "News",
-      "Rock"
-    ],
-    "published": "2026-11-13T15:17:38+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "2764a3d25b8b00c6",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jack Antonoff Is The Sixth Face Of CLASH 135",
-    "link": "https://www.clashmusic.com/magazine/jack-antonoff-is-the-sixth-face-of-clash-135/",
-    "summary": "From his all-star production CV to life on the road with Bleachers, Jack Antonoff’s world is still fuelled by DIY ethics. It’s time for him to reclaim his origin story. Speaking to CLASH shortly after his epochal show at Red Rocks Amphitheatre, the American musician has a lot on his… The post Jack Antonoff Is The Sixth Face Of CLASH 135 appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Magazine",
-      "Bleachers",
-      "Issue 135",
-      "Jack Antonoff"
-    ],
-    "published": "2026-11-13T15:15:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "942c19943890fd0f",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "9 New Albums You Should Listen to Now: 2hollis, Armand Hammer, and More",
-    "link": "https://pitchfork.com/story/9-new-albums-you-should-listen-to-now-2hollis-armand-hammer-and-more/",
-    "summary": "Stream new releases from 2hollis, Ecco2k, Armand Hammer, and U2",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Out This Week"
-    ],
-    "published": "2026-11-13T14:59:02+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "8fb1e6394b84f159",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Stream Merge Records’ Holiday Comp Snowed In Feat. New Songs By The Tubs, The New Pornographers, Rosali, & More",
-    "link": "https://stereogum.com/2517599/stream-merge-records-holiday-comp-snowed-in-feat-new-songs-by-the-tubs-the-new-pornographers-rosali-more/news/",
-    "summary": "The post Stream Merge Records’ Holiday Comp <em>Snowed In</em> Feat. New Songs By The Tubs, The New Pornographers, Rosali, & More appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Case Oats",
-      "Charlotte Cornfield",
-      "Cleaners From Venus",
-      "David Middleman",
-      "Dawn Richard",
-      "Elanor Moss",
-      "Fruit Bats",
-      "Judee Sill",
-      "Mike Krol",
-      "rosali",
-      "Superchunk",
-      "Telekinesis",
-      "The New Pornographers",
-      "The Tubs"
-    ],
-    "published": "2026-11-13T14:56:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "7a12620ef4abfe45",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Dolly Parton’s Final Recorded Performance Arrives on U2’s “Torn”",
-    "link": "https://consequence.net/2026/11/dolly-parton-final-recorded-performance-u2-torn/",
-    "summary": "The duet with Bono closes U2’s first full-length album of new material in nine years, released during the band’s 50th anniversary year. Dolly Parton’s Final Recorded Performance Arrives on U2’s “Torn” Alex Krinsky",
-    "full_text": false,
-    "categories": [
-      "New Music Releases",
-      "Music",
-      "Music News",
-      "News",
-      "Country",
-      "Rock"
-    ],
-    "published": "2026-11-13T14:41:48+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "4148680594fd019e",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘KPop Demon Hunters’ announces 2027 ‘GOLDEN’ world tour – including UK dates",
-    "link": "https://www.nme.com/news/music/kpop-demon-hunters-2027-golden-world-tour-uk-dates-tickets-3975892",
-    "summary": "The animated HUNTR/X stars will be brought to life for seven UK arena performances next October The post ‘KPop Demon Hunters’ announces 2027 ‘GOLDEN’ world tour – including UK dates appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "K-pop",
-      "Live Music News",
-      "Netflix"
-    ],
-    "published": "2026-11-13T14:36:32+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "70143e3cab1dba22",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Pack’s Young L Reportedly Dead At 39",
-    "link": "https://stereogum.com/2517829/the-packs-young-l-reportedly-dead-at-39/news/",
-    "summary": "The post The Pack’s Young L Reportedly Dead At 39 appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Lil B",
-      "The Pack",
-      "Too $hort",
-      "Young L"
-    ],
-    "published": "2026-11-13T14:36:23+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "2a691e38aa152181",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Live Report: Cardinals – Electric Ballroom, Camden",
-    "link": "https://www.clashmusic.com/live/live-report-cardinals-electric-ballroom-camden/",
-    "summary": "Situated in the heart of Camden on what felt like the coldest night of the year, the Electric Ballroom offered a welcome refuge for those arriving to see Cardinals. Inside, the crowd gradually filtered in as opening act Black Nylon took to the stage; a three-guitar line-up creating a wall… The post Live Report: Cardinals – Electric Ballroom, Camden appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Live",
-      "Cardinals"
-    ],
-    "published": "2026-11-13T14:24:34+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "212f2cc82f938a2b",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Martial Arts On Building A Community",
-    "link": "https://www.clashmusic.com/features/martial-arts-on-building-a-community/",
-    "summary": "It is difficult to imagine the Manchester scene of the late-1980s and early-1990s being replicated today. The music industry has changed beyond recognition, as have the ways in which we discover and consume music. There are fewer venues for emerging bands to play, punters have less disposable income to spend… The post Martial Arts On Building A Community appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Martial Arts"
-    ],
-    "published": "2026-11-13T14:16:57+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "3fe927ec77add207",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hayley Williams Brings Out Seu Jorge For A David Bowie Cover In São Paulo",
-    "link": "https://stereogum.com/2517828/hayley-williams-out-seu-jorge-david-bowie-cover-sao-paulo/news/",
-    "summary": "The post Hayley Williams Brings Out Seu Jorge For A David Bowie Cover In São Paulo appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "David Bowie",
-      "Hayley Williams",
-      "Seu Jorge"
-    ],
-    "published": "2026-11-13T14:15:59+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "2afa4f1ee3b46e31",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "EJ Jones Debuts With EP ‘Luh Mo’ Love’",
-    "link": "https://www.udiscovermusic.com/news/ej-jones-luh-mo-love-ep/",
-    "summary": "The Memphis singer-songwriter draws on Southern soul, R&B and jazz, with songs that explore different sides of love.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "EJ Jones",
-      "Homepage Featured",
-      "Jazz",
-      "Luh Mo’ Love",
-      "R&B",
-      "Soul"
-    ],
-    "published": "2026-11-13T13:58:57+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "f006a2ca75525a24",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Listen to Leon Thomas’ New Single ‘TROPHY’",
-    "link": "https://www.udiscovermusic.com/news/leon-thomas-trophy/",
-    "summary": "The slow-burning R&B track was produced by Freaky Rob and D. Phelps.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Camp Flog Gnaw Carnival",
-      "Coachella",
-      "Homepage Featured",
-      "Leon Thomas",
-      "MUTT",
-      "MUTTS DON’T HEEL Tour",
-      "R&B",
-      "TROPHY"
-    ],
-    "published": "2026-11-13T13:56:58+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "e2ea003a6b43141a",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Download XXIV: Three Reasons Why The 2027 Line-Up Will Rock Festival Season",
-    "link": "https://www.clashmusic.com/live/download-xxiv-three-reasons-why-the-2027-line-up-will-rock-festival-season/",
-    "summary": "Last night Download, the UK’s biggest Rock & Metal festival, unleashed their line-up for next year – and boy is there a lot to unpack! With over 100 names announced in the first wave, including many that we at CLASH predicted earlier this week, next year’s festival is already looking… The post Download XXIV: Three Reasons Why The 2027 Line-Up Will Rock Festival Season appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Live",
-      "download"
-    ],
-    "published": "2026-11-13T13:54:06+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "667b469423b46932",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Arthur Hill Releases Christmas Single ‘Santa, Can I Borrow Your Sleigh’",
-    "link": "https://www.udiscovermusic.com/news/arthur-hill-santa-can-i-borrow-your-sleigh/",
-    "summary": "The song draws on the Christmas movie trope of a last-minute airport dash to make amends.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Arthur Hill",
-      "Arthway Round The World Tour",
-      "Can I Borrow Your Sleigh",
-      "Homepage Featured",
-      "Live Music",
-      "Orange Wine",
-      "Pop",
-      "Record Timing",
-      "Santa",
-      "Shaun the Sheep: The Beast of Mossy Bottom"
-    ],
-    "published": "2026-11-13T13:52:50+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "7a7f6933418bc0d2",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Sam Fender Announces 2027 North American Headline Tour",
-    "link": "https://www.udiscovermusic.com/news/sam-fender-north-american-headline-tour/",
-    "summary": "The run includes Radio City Music Hall, the Greek Theatre and Red Rocks Amphitheatre.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "2027 North American Headline Tour",
-      "Brit Awards",
-      "Homepage Featured",
-      "Live Music",
-      "Mercury Prize",
-      "People Watching",
-      "Rein Me In",
-      "Rock",
-      "Sam Fender",
-      "“You Can’t Always Get What You Want”"
-    ],
-    "published": "2026-11-13T13:51:23+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "6180675d2179e670",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Morgan Wallen Announces 2027 ‘Last Time I Checked’ Tour",
-    "link": "https://www.udiscovermusic.com/news/morgan-wallen-last-time-i-checked-tour/",
-    "summary": "The run begins in Tampa in June and closes with two Nashville shows in August.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Country",
-      "Homepage Featured",
-      "Last Time I Checked Tour",
-      "Live Music",
-      "Morgan Wallen"
-    ],
-    "published": "2026-11-13T13:50:27+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "77cb63fd90d9834b",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "You Can Now Add “Latin Grammy Winner” to Sting’s Resume, Thanks to CA7RIEL & Paco Amoroso",
-    "link": "https://consequence.net/2026/11/sting-latin-grammy-winner/",
-    "summary": "The British rock legend's latest Latin music collaboration follows previous work with Charly García and Juan Luis Guerra. You Can Now Add “Latin Grammy Winner” to Sting’s Resume, Thanks to CA7RIEL & Paco Amoroso Pedro Camacho",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Consequence Latino",
-      "News",
-      "Latin Pop",
-      "Pop"
-    ],
-    "published": "2026-11-13T13:47:24+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "d1d77efc1e4712ca",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Venna Links With Odeal On ‘Lo Life’",
-    "link": "https://www.clashmusic.com/news/venna-links-with-odeal-on-lo-life/",
-    "summary": "South London saxophonist, singer and producer Venna has shared new single ‘Lo Life’ featuring UK R&B artist Odeal. The modern soul number, carried by flecks of moonlit guitar and Odeal’s wispy falsetto, was first conceptualised during a jam session back in 2024. It was only when opportune meeting arose mere months ago that Venna and… The post Venna Links With Odeal On ‘Lo Life’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Odeal",
-      "Venna"
-    ],
-    "published": "2026-11-13T13:20:55+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "500e7bcbe83bf81b",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Zsela Invites You to The Party With New Album",
-    "link": "https://pitchfork.com/story/zsela-invites-you-to-the-party-with-new-album/",
-    "summary": "Listen to “Real Romantic” from the Los Angeles singer’s new LP for Nice Life",
-    "full_text": false,
-    "categories": [
-      "News",
-      "New Releases",
-      "Audio"
-    ],
-    "published": "2026-11-13T12:44:36+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "43b7d317c88b6092",
-    "source": "musicOMH",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Trentemøller – Trentemøller",
-    "link": "https://www.musicomh.com/reviews/albums/trentemoller-trentemoller",
-    "summary": "There's added assurance to Anders Trentemøller's writing here, which takes in massive vistas, big volume, moody vocals and industrial-scale drums The post Trentemøller – Trentemøller appeared first on musicOMH .",
-    "full_text": false,
-    "categories": [
-      "Album Reviews",
-      "Mew",
-      "The Raveonettes",
-      "Trentemøller"
-    ],
-    "published": "2026-11-13T12:36:08+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "2a19b7a0dbe35dc7",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Gustavo Cerati’s Children Slam Remastered Video Facing AI Backlash: “We Weren’t Consulted”",
-    "link": "https://consequence.net/2026/11/gustavo-cerati-children-video-ai-backlash/",
-    "summary": "Lisa and Benito Cerati say they were unaware of the changes made to the “Me Quedo Aquí” video and weren't given an opportunity to review them before its release. Gustavo Cerati’s Children Slam Remastered Video Facing AI Backlash: “We Weren’t Consulted” Pedro Camacho",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Consequence Latino",
-      "News",
-      "Argentine music",
-      "Latin music",
-      "Latin rock"
-    ],
-    "published": "2026-11-13T11:25:11+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "af4591710bea781b",
-    "source": "musicOMH",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "U2 – Carnaval De Luz",
-    "link": "https://www.musicomh.com/reviews/albums/u2-carnaval-de-luz",
-    "summary": "The Irish legends' best work in 25 years homages their eras, brings Brian Eno to bear on keys and even wheels out the late Dolly Parton The post U2 – Carnaval De Luz appeared first on musicOMH .",
-    "full_text": false,
-    "categories": [
-      "Album Reviews",
-      "Brian Eno",
-      "Daniel Lanois",
-      "Dolly Parton",
-      "U2"
-    ],
-    "published": "2026-11-13T08:01:04+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "502a2f1900a4af06",
-    "source": "musicOMH",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Blackhaine – Saints In The Wethouse",
-    "link": "https://www.musicomh.com/reviews/albums/blackhaine-saints-in-the-wethouse",
-    "summary": "Tom Heyes' oppressive, ambitious debut is full of distorted drones, extended kick drums and hollow rumbles - and questions, to which no answers are forthcoming The post Blackhaine – Saints In The Wethouse appeared first on musicOMH .",
-    "full_text": false,
-    "categories": [
-      "Album Reviews",
-      "Blackhaine",
-      "Mad Cobra",
-      "Wraith9"
-    ],
-    "published": "2026-11-13T07:31:46+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "8568ec6590704114",
-    "source": "musicOMH",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Radie Peat – No Human Tongue Can Tell",
-    "link": "https://www.musicomh.com/reviews/albums/radie-peat-no-human-tongue-can-tell",
-    "summary": "The Lankum and ØXN star's debut solo album of trad folk and murder ballads showcases songs that emphasise struggle, pain and, most importantly, strength The post Radie Peat – No Human Tongue Can Tell appeared first on musicOMH .",
-    "full_text": false,
-    "categories": [
-      "Album Of The Week",
-      "Album Reviews",
-      "Lankum",
-      "ØXN",
-      "Radie Peat"
-    ],
-    "published": "2026-11-13T07:01:43+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "b90c19f7c51193e2",
-    "source": "Slant (music)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Listen: U2’s “Torn,” featuring Dolly Parton, from New Album ‘Carnaval de Luz’",
-    "link": "https://www.slantmagazine.com/music/u2-dolly-parton-torn-carnaval-de-luz/",
-    "summary": "Parton cut her vocal in Nashville in June, less than three months before her death. The post Listen: U2’s “Torn,” featuring Dolly Parton, from New Album ‘Carnaval de Luz’ appeared first on Slant Magazine .",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "News",
-      "Bono",
-      "Carnaval de Luz",
-      "Dolly Parton",
-      "Jacknife Lee",
-      "U2"
-    ],
-    "published": "2026-11-13T05:29:29+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "4e96a784b8d3640c",
-    "source": "The Needle Drop (YouTube)",
-    "source_type": "video",
-    "weight": 1.0,
-    "title": "Bassvictim - PEACE + WAR ALBUM REVIEW",
-    "link": "https://www.youtube.com/watch?v=7iWhoWlMsWs",
-    "summary": "Listen: https://www.youtube.com/watch?v=v2vWlWkoUWE There's a good EP or album in here somewhere. More electronic reviews: https://www.youtube.com/playlist?list=PLP4CSgl7K7ormX2pL9h0inES2Ub630NoL =================================== Subscribe: http://bit.ly/1pBqGCN Patreon: https://www.patreon.com/theneedledrop Official site: http://theneedledrop.com Twitter: http://twitter.com/theneedledrop Instagram: https://www.instagram.com/afantano TikTok: https://www.tiktok.com/@theneedletok TND Twitch: https://www.twitch.tv/theneedledrop Videos edited by Jeremy and Anthony / posted by austen =================================== FAV TRACKS: HAPPYSAD, GIRL WARS, I DON'T KNOW, GO FASTER, WHITE FLAG LEAST FAV TRACK: GOD I WONDER BASSVICTIM - PEACE + WAR / 2026 / WARNER / INDIE SLEAZE REVIVAL, INDIETRONIC 5/10 Y'all know this is just my opinion, right?",
-    "full_text": false,
-    "categories": [],
-    "published": "2026-11-13T05:03:40+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "c2ce16d987633e50",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Snakes & Ladders",
-    "link": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-    "summary": "It’s a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they’ve cultivated.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-13T05:03:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "60db7383e6a3313f",
-    "source": "Pitchfork (Best New Albums)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Snakes & Ladders",
-    "link": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-    "summary": "It’s a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they’ve cultivated.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-13T05:03:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "19c813209a8c8ef5",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Secret Language",
-    "link": "https://pitchfork.com/reviews/albums/krill-secret-language/",
-    "summary": "On its first album in over a decade, the DIY rock group returns with new perspective, new instrumental touches, and a new element of optimism within its self-reflexive songwriting.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-13T05:02:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "31cdcb900d7dbb5f",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hear U2’s Posthumous Dolly Parton Duet",
-    "link": "https://pitchfork.com/story/hear-u2s-posthumous-dolly-parton-duet/",
-    "summary": "“Torn” is the closing track off the band’s new album, Carnaval de Luz",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Audio"
-    ],
-    "published": "2026-11-13T05:01:36+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "5b749b8d54ebf93d",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Cherry Soda",
-    "link": "https://pitchfork.com/reviews/albums/wavves-cherry-soda/",
-    "summary": "Totally normal new Wavves album, why do you ask?",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-13T05:01:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "7de392809327c474",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Unfindable Ring",
-    "link": "https://pitchfork.com/reviews/albums/grumpy-unfindable-ring/",
-    "summary": "The Brooklyn group prizes playfulness over conformity on its latest album, plumbing country, folk, indie rock, art pop, and more for an album of giddy love songs and existential gender trouble.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-13T05:00:00+00:00",
-    "collected": "2026-11-14T02:38:29.179046+00:00"
-  },
-  {
-    "id": "c97d6d19d568903e",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "CL Signs With THEBLACKLABEL, Reuniting With Longtime Producer Teddy For ‘Full Circle’ Moment",
-    "link": "https://www.billboard.com/business/record-labels/cl-theblacklabel-label-deal-teddy-interview-1236380595/",
-    "summary": "The K-pop superstar and leader of crossover pioneers 2NE1 joins the label on a hot streak with chart hits, Grammy and Oscar recognitions thanks to Taeyang, ROSÉ and KPop Demon Hunters .",
-    "full_text": false,
-    "categories": [
-      "Business",
-      "Record Labels",
-      "genre k-pop",
-      "Global",
-      "Music News",
-      "News",
-      "Pop"
-    ],
-    "published": "2026-11-13T02:36:10+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "6732443d1dc410a8",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Rosalía Perform a Lux Medley at the 2026 Latin Grammys",
-    "link": "https://pitchfork.com/story/watch-rosalia-perform-a-lux-medley-at-the-2026-latin-grammys/",
-    "summary": "Her 2025 album is up for seven statuettes tonight",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Award"
-    ],
-    "published": "2026-11-13T02:33:11+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "b1f1cadd12d49782",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Karol G Embraces Mariachi Soul for Passionate Latin Grammys Performance",
-    "link": "https://www.rollingstone.com/music/music-latin/karol-g-latin-grammys-2026-performance-1235655783/",
-    "summary": "The Colombian superstar sang\"Ese Hombre Es Malo,\" which is up for Best Regional Song this year",
-    "full_text": false,
-    "categories": [
-      "Latin Music",
-      "Music",
-      "Karol G",
-      "Latin Grammys",
-      "Latin Grammys 2026"
-    ],
-    "published": "2026-11-13T02:20:17+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "a15408cb027e73b3",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Warning Shares What Fans Can Expect From Them in 2027 | Latin Grammys 2026",
-    "link": "https://www.billboard.com/video/the-warning-shares-what-fans-can-expect-from-them-in-2027/",
-    "summary": "The Warning chatted with Billboard’s Jessica Roiz on the red carpet of the 2026 Latin Grammys.",
-    "full_text": false,
-    "categories": [
-      "Media",
-      "Videos",
-      "Awards",
-      "genre latin",
-      "Latin Grammys",
-      "Music News"
-    ],
-    "published": "2026-11-13T02:13:05+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "926cbc7bcb5fa00d",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Anitta Shows Off Brazilian Roots and Powerhouse Moves at Latin Grammys",
-    "link": "https://www.rollingstone.com/music/music-latin/anitta-latin-grmamy-performance-1235655736/",
-    "summary": "The Brazilian pop star is up for Album of the Year at this year's ceremony",
-    "full_text": false,
-    "categories": [
-      "Latin Music",
-      "Music",
-      "Anitta",
-      "Latin Grammys",
-      "Latin Grammys 2026"
-    ],
-    "published": "2026-11-13T01:59:44+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "573c18286ecff8e5",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Aria Vega Reveals Her New Album Is Coming in 2027 | Latin Grammys 2026",
-    "link": "https://www.billboard.com/video/aria-vega-reveals-her-new-album-is-coming-in-2027/",
-    "summary": "Aria Vega chatted with Billboard’s Jessica Roiz on the red carpet of the 2026 Latin Grammys.",
-    "full_text": false,
-    "categories": [
-      "Media",
-      "Videos",
-      "Awards",
-      "genre latin",
-      "Latin Grammys",
-      "Music News"
-    ],
-    "published": "2026-11-13T01:55:07+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "01bb5a476162b2b5",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "2026 Latin Grammy Awards Red Carpet: Best Photos",
-    "link": "https://www.billboard.com/photos/2026-latin-grammys-red-carpet-best-photos-1236381069/",
-    "summary": "Check out the best pics from Karol G, Rosalía and more at the 2026 Latin Grammys red carpet.",
-    "full_text": false,
-    "categories": [
-      "Latin",
-      "Music",
-      "Awards",
-      "genre latin",
-      "Latin Grammys",
-      "Photo Gallery"
-    ],
-    "published": "2026-11-13T01:50:36+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "5d98e4f5f1ebd970",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Sting Is Officially a Latin Grammy Winner",
-    "link": "https://www.rollingstone.com/music/music-news/sting-first-latin-grammy-win-1235657253/",
-    "summary": "The rocker won Best Pop/Rock Song for his work on Ca7riel & Paco Amoroso's latest album",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "CA7RIEL & Paco Amoroso",
-      "Sting"
-    ],
-    "published": "2026-11-13T01:45:50+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "cf9f8640bfa83e72",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Sister of Godzilla vs. Kong Star Kaylee Hottle Will Take Over Late Actress’ Role in New Film",
-    "link": "https://consequence.net/2026/11/kaylee-hottle-sister-steps-into-role/",
-    "summary": "The actress's sister is also deaf and will step into her sibling's role in the upcoming film What Doesn’t Kill Us. Sister of Godzilla vs. Kong Star Kaylee Hottle Will Take Over Late Actress’ Role in New Film Travis Bland",
-    "full_text": false,
-    "categories": [
-      "TV & Movie News",
-      "News",
-      "TV & Movies",
-      "Godzilla"
-    ],
-    "published": "2026-11-13T01:44:46+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "907b780fb1f37c09",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "50 Cent Trolls Former Nvidia CEO Jensen Huang’s Affair With ‘P.I.M.P.’ Music Video AI Deepfake: ‘Jensen Don’t Sweat It’",
-    "link": "https://www.billboard.com/music/rb-hip-hop/50-cent-trolls-former-nvidia-ceo-jensen-huang-pimp-video-ai-1236381001/",
-    "summary": "50 posted a second AI-generated clip with Huang as Justin Bieber in Drake's \"Popstar\" video.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre hiphop",
-      "Music News"
-    ],
-    "published": "2026-11-13T01:38:19+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "f67f39452913bb02",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Pink Floyd’s Roger Waters Files for Divorce From Fourth Wife Kamilah Chavis After 5 Years of Marriage",
-    "link": "https://www.rollingstone.com/music/music-news/pink-floyd-roger-waters-files-for-divorce-kamilah-chavis-1235657256/",
-    "summary": "The case is listed as \"contested,\" meaning one or more terms of the divorce remains unresolved",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Pink Floyd",
-      "Roger Waters"
-    ],
-    "published": "2026-11-13T01:38:13+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "cc5a6a12cafa1d30",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Rosalía Bring Operatic Flair to Latin Grammys Performance",
-    "link": "https://www.rollingstone.com/music/music-latin/rosalia-latin-grammys-performance-la-perla-1235655732/",
-    "summary": "The Spanish star is one of the most nominated artists of the night, with nods for Album of the Year, Song of the Year, and more",
-    "full_text": false,
-    "categories": [
-      "Latin Music",
-      "Music",
-      "Latin Grammys",
-      "Latin Grammys 2026",
-      "Rosalia"
-    ],
-    "published": "2026-11-13T01:33:24+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "25c215626f18afdc",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Trueno Teases an EP With Milo J Could Be a Possibility | Latin Grammys 2026",
-    "link": "https://www.billboard.com/video/trueno-teases-an-ep-with-milo-j-could-be-a-possibility/",
-    "summary": "Trueno chatted with Billboard’s Jessica Roiz on the red carpet of the 2026 Latin Grammys.",
-    "full_text": false,
-    "categories": [
-      "Media",
-      "Videos",
-      "Awards",
-      "genre latin",
-      "Latin Grammys",
-      "Music News"
-    ],
-    "published": "2026-11-13T01:22:27+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "9c54eb45337d7091",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Kanye West Sued by Musician Who Says He Was Locked in Wyoming High School to Write Opera",
-    "link": "https://www.rollingstone.com/music/music-news/kanye-west-sued-opera-singer-wyoming-high-school-1235657183/",
-    "summary": "Chase Taylor is suing the artist now known as Ye for “multiple unfair and deceptive trade practices\"",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "controversy",
-      "courts and crime",
-      "Kanye Wast",
-      "Travis Scott",
-      "Ye"
-    ],
-    "published": "2026-11-13T01:05:29+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "3f61e522700181c1",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Deftones announce 2027 North American tour with Knocked Loose and Julie",
-    "link": "https://theneedledrop.com/news/deftones-announce-2027-north-american-tour-with-knocked-loose-and-julie/",
-    "summary": "Deftones hit the road in May and June 2027.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "deftones",
-      "Knocked Loose",
-      "julie"
-    ],
-    "published": "2026-11-13T01:04:34+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "665f4e41346f381b",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Takeoff Estate Resolves Lawsuit Over Alleged 2020 Sexual Assault",
-    "link": "https://www.billboard.com/pro/takeoff-estate-resolves-sexual-assault-lawsuit/",
-    "summary": "The resolution comes just a few weeks before a scheduled trial in the long-running case against the late Migos rapper.",
-    "full_text": false,
-    "categories": [
-      "Business",
-      "Legal News",
-      "genre hiphop",
-      "Hip Hop",
-      "lawsuit",
-      "Legal",
-      "Music News",
-      "nsfs"
-    ],
-    "published": "2026-11-13T01:02:38+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "bb40015dc88ee4c0",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Pivot Gang Announce 2027 “All My Friends Tour”",
-    "link": "https://consequence.net/2026/11/pivot-gang-announce-all-my-friends-tour/",
-    "summary": "The Chicago rap collective hit Brooklyn, Philadelphia, Los Angeles, and more on their spring tour. Pivot Gang Announce 2027 “All My Friends Tour” Travis Bland",
-    "full_text": false,
-    "categories": [
-      "Tour Dates",
-      "Live",
-      "Music",
-      "Music News",
-      "News",
-      "2027 Tour Dates",
-      "Hip-Hop"
-    ],
-    "published": "2026-11-13T00:57:20+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "af418ca2e114397a",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "CA7RIEL y Paco Amoroso Reveal What Fans Can Expect From Their Performance at Harry Styles’ Tour | Latin Grammys 2026",
-    "link": "https://www.billboard.com/video/ca7riel-y-paco-amoroso-fans-can-expect-from-harry-styles/",
-    "summary": "CA7RIEL y Paco Amoroso chatted with Billboard’s Jessica Roiz on the red carpet of the 2026 Latin Grammys.",
-    "full_text": false,
-    "categories": [
-      "Media",
-      "Videos",
-      "Awards",
-      "genre latin",
-      "Latin Grammys",
-      "Music News"
-    ],
-    "published": "2026-11-13T00:54:32+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "cb314ebbd3324fd6",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Days After Winning Congressional Race, Bobby Pulido Lands Third Latin Grammy",
-    "link": "https://www.rollingstone.com/music/music-latin/bobby-pulido-latin-grammy-1235657212/",
-    "summary": "The singer was awarded Best Tejano Album for Bobby Pulido & Friends: Una Tuya y Una Mía (Vol. 2/En Vivo)",
-    "full_text": false,
-    "categories": [
-      "Latin Music",
-      "Music",
-      "Bobby Pulido",
-      "Latin Grammys 2026"
-    ],
-    "published": "2026-11-13T00:52:42+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "ae6514dd2f0b970b",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "See All the Rappers Touring in 2026",
-    "link": "https://www.xxlmag.com/rappers-touring-2026/",
-    "summary": "dwphotos/Ethan Miller/Jemal Countess/Jamie McCarthy/Simone Joyner/Getty Images (5)",
-    "full_text": false,
-    "categories": [
-      "News",
-      "6BLACK",
-      "A Boogie Wit da Hoodie",
-      "A$AP Rocky",
-      "Atmosphere",
-      "AZ Chike",
-      "Babyfxce E",
-      "Bryson Tiller",
-      "Bubba Sparxxx",
-      "Cupcakke",
-      "Doja Cat",
-      "Earl Sweatshirt",
-      "Feature",
-      "Fetty Wap",
-      "Galleries",
-      "Gallery",
-      "Hurricane Wisdom",
-      "J. Cole",
-      "Key Glock",
-      "Latto",
-      "loe shimmy",
-      "Paul Wall",
-      "Pivot Gang",
-      "Pouya",
-      "Rod Wave",
-      "Saba",
-      "Shyne",
-      "Skilla Baby",
-      "swae lee",
-      "That Mexican OT",
-      "Trippie Redd",
-      "Yung Gravy"
-    ],
-    "published": "2026-11-13T00:50:58+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "409b338a6d08ada8",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Thai Idol TEN Talks SM Entertainment Departure & Forming His Own Agency: ‘I’m Starting Again From Zero’",
-    "link": "https://www.billboard.com/music/pop/ten-sm-entertainment-departure-us-tour-interview-1236377194/",
-    "summary": "Following his exit from one of K-pop's most prominent labels, the Thai superstar is taking a big solo step with his 14-city U.S. tour.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Pop",
-      "genre k-pop",
-      "interviews",
-      "Music News"
-    ],
-    "published": "2026-11-13T00:33:20+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "811e4f45467a5669",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Kelly Rowland Compares Her Lifelong Bond With Beyoncé & Michelle Williams to a ‘Marriage’: ‘We Here for the Long Haul’",
-    "link": "https://www.billboard.com/music/rb-hip-hop/kelly-rowland-beyonce-michelle-williams-destinys-child-jennifer-hudson-show-1236380674/",
-    "summary": "\"I'm here, like, through thick and thin,\" Rowland said of her Destiny's Child groupmates.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre rb",
-      "Music News"
-    ],
-    "published": "2026-11-13T00:12:57+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "131e549c42b64788",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Latin Grammy Winner Paloma Morphy Shares “LA APUESTA,” New Single from Upcoming Sophomore Album: Watch",
-    "link": "https://consequence.net/2026/11/paloma-morphy-single-la-apuesta/",
-    "summary": "The rising Mexican indie-pop artist reflects on perseverance and self-belief ahead of the release of MORPHY’S. Latin Grammy Winner Paloma Morphy Shares “LA APUESTA,” New Single from Upcoming Sophomore Album: Watch Pedro Camacho",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Consequence Latino",
-      "News",
-      "Latin music",
-      "Latin Pop"
-    ],
-    "published": "2026-11-13T00:00:10+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "5269019d68544cfe",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "J. Cole's Dreamville Festival May Return Next Year - Report",
-    "link": "https://www.xxlmag.com/j-cole-dreamville-festival-return-permit-filed/",
-    "summary": "Prince Williams/WireImage/Andrew Chin/Getty Images/",
-    "full_text": false,
-    "categories": [
-      "News",
-      "J. Cole"
-    ],
-    "published": "2026-11-12T23:52:33+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "09770a7208291166",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Saba and Pivot Gang Set 2027 North American Tour",
-    "link": "https://pitchfork.com/story/saba-and-pivot-gang-set-2027-north-american-tour/",
-    "summary": "The All My Friends Tour is the Chicago rap collective’s first proper run since 2019",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Tours"
-    ],
-    "published": "2026-11-12T23:15:44+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "33942fbe2639f592",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ralphie Choo Returns With New Album and Song",
-    "link": "https://pitchfork.com/story/ralphie-choo-returns-with-new-album-and-song/",
-    "summary": "“El Hueso” leads Charmain “Le Grand Architecte” ahead of its February release",
-    "full_text": false,
-    "categories": [
-      "News",
-      "New Releases",
-      "Audio"
-    ],
-    "published": "2026-11-12T23:03:19+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "ef7ddcc34d9abef1",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "LEGO Announces First Star Wars 50th Anniversary Sets: A New Hope Poster, Darth Vader Wall Art, and More",
-    "link": "https://consequence.net/2026/11/lego-star-wars-50th-anniversary-sets/",
-    "summary": "An up-scaled Luke Skywalker minifig, two iconic battle scenes, and a bunch of concept art replicas are included in the new releases. LEGO Announces First Star Wars 50th Anniversary Sets: A New Hope Poster, Darth Vader Wall Art, and More Ben Kaye",
-    "full_text": false,
-    "categories": [
-      "Pop Culture News",
-      "News",
-      "Pop Culture",
-      "TV & Movie News",
-      "Lego",
-      "Star Wars",
-      "Toys"
-    ],
-    "published": "2026-11-12T22:53:14+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "c042f0105ec3f247",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Emmylou Harris, Sheryl Crow, Elvis Costello, More Celebrate Gram Parsons at the Troubadour",
-    "link": "https://www.rollingstone.com/music/music-live-reviews/gram-parsons-tribute-emmylou-harris-sheryl-crow-perform-1235656742/",
-    "summary": "\"A Song for Gram\" paid tribute to the late psych-country pioneer ahead of his induction into the Rock & Roll Hall of Fame",
-    "full_text": false,
-    "categories": [
-      "Live Reviews",
-      "Music",
-      "Elvis Costello",
-      "Emmylou Harris",
-      "Gram Parsons",
-      "Sheryl Crow",
-      "The Black Crowes",
-      "Tribute"
-    ],
-    "published": "2026-11-12T22:15:53+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "2207ee7e411c604d",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Courtney Werner (Magic Tuber Stringband, Dowsers, Weirs) Announces Debut Solo Album Tritium Forests: Hear “sierra one whiskey eight”",
-    "link": "https://stereogum.com/2517790/courtney-werner-magic-tuber-stringband-dowsers-weirs-announces-debut-solo-album-tritium-forests-hear-sierra-one-whiskey-eight/music/",
-    "summary": "The post Courtney Werner (Magic Tuber Stringband, Dowsers, Weirs) Announces Debut Solo Album <em>Tritium Forests</em>: Hear “sierra one whiskey eight” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Courtney Werner",
-      "Dowsers",
-      "Magic Tuber Stringband",
-      "Weirs"
-    ],
-    "published": "2026-11-12T21:42:26+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "141e26b2e31cd984",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "2027 Download Festival Features blink-182, Bring Me the Horizon, Evanescence, Turnstile, and Faith No More",
-    "link": "https://consequence.net/2026/11/2027-download-festival-lineup/",
-    "summary": "The festival is set to take place June 9th-13th at Donington Park in Leicestershire, England. 2027 Download Festival Features blink-182, Bring Me the Horizon, Evanescence, Turnstile, and Faith No More Spencer Kaufman",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "Festival Fever",
-      "Festival News and Rumors",
-      "Heavy Consequence",
-      "Heavy Music Concerts",
-      "Heavy Music News",
-      "Live",
-      "Music",
-      "Music News",
-      "News",
-      "Hard Rock",
-      "Hardcore",
-      "Heavy Metal",
-      "Pop Punk"
-    ],
-    "published": "2026-11-12T21:42:15+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "67b01a9c7726b65c",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Deftones to Give ‘Private Music’ Public Offering on Spring Tour",
-    "link": "https://www.rollingstone.com/music/music-news/deftones-knocked-loose-julie-north-american-tour-1235656707/",
-    "summary": "Knocked Loose and Julie will support the alt-metal group on North American dates beginning in May",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Deftones",
-      "knocked loose"
-    ],
-    "published": "2026-11-12T20:54:13+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "cde0d6fac35d12b4",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Yella Beezy 'Fell Out' in Hallway After Life Sentence - Report",
-    "link": "https://www.xxlmag.com/yella-beezy-fell-out-after-life-sentence/",
-    "summary": "txking/iStock/Getty Images Plus/FOX 4 Dallas-Fort Worth/YouTube",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Yella Beezy"
-    ],
-    "published": "2026-11-12T20:51:42+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "b933aa417becdfd7",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Takeoff’s Estate Resolves Sex Assault Lawsuit Two Weeks Before Trial",
-    "link": "https://www.rollingstone.com/music/music-news/takeoff-estate-resolves-sex-assault-lawsuit-trial-1235656626/",
-    "summary": "The late rapper’s estate announced an expected dismissal of the lawsuit at a hearing Thursday",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "controversy",
-      "courts and crime",
-      "Migos",
-      "Takeoff"
-    ],
-    "published": "2026-11-12T20:01:40+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "a4d4edface4fd53f",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "U2 Praise Cameron Winter, Lambrini Girls, & Fontaines D.C.",
-    "link": "https://stereogum.com/2517784/u2-praise-cameron-winter-lambrini-girls-fontaines-d-c/news/",
-    "summary": "The post U2 Praise Cameron Winter, Lambrini Girls, & Fontaines D.C. appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Bono",
-      "Cameron Winter",
-      "Dolly Parton",
-      "Fontaines D.C.",
-      "Kent Wells",
-      "Lambrini Girls",
-      "The Edge",
-      "U2"
-    ],
-    "published": "2026-11-12T20:00:19+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "091daeb832aa4b31",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "TesseracT Announce New EP, Unveil “Crucible”: Stream",
-    "link": "https://consequence.net/2026/11/tesseract-new-ep-single-crucible/",
-    "summary": "ARC_ONE: Obscura, the first part of an album-length project, will be out March 5th. TesseracT Announce New EP, Unveil “Crucible”: Stream Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Heavy New Music",
-      "Live",
-      "Music",
-      "Music News",
-      "Music Videos",
-      "New Music Releases",
-      "News",
-      "Tour Dates",
-      "Heavy Metal",
-      "Progressive Metal"
-    ],
-    "published": "2026-11-12T19:53:22+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "01d5b00bffceac3d",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Brian Eno Turned Down Roxy Music’s 2022 Farewell Tour Because He Stopped Flying “for Environmental Reasons”",
-    "link": "https://consequence.net/2026/11/brian-eno-roxy-music-farewell-tour-flying/",
-    "summary": "The band's Phil Manzanera says the man behind Music for Airports now doesn't use airports. Brian Eno Turned Down Roxy Music’s 2022 Farewell Tour Because He Stopped Flying “for Environmental Reasons” Ben Kaye",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "News",
-      "art-rock",
-      "Pop-Rock",
-      "Quoteworthy",
-      "Rock"
-    ],
-    "published": "2026-11-12T19:42:46+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
-  },
-  {
-    "id": "2391ec010aef1c51",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Discus – “JML” (Feat. Living Hour’s Sam Sarty)",
-    "link": "https://stereogum.com/2517755/discus-jml-feat-living-hours-sam-sarty/music/",
-    "summary": "The post Discus – “JML” (Feat. Living Hour’s Sam Sarty) appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Discus",
-      "Living Hour"
-    ],
-    "published": "2026-11-12T19:30:01+00:00",
-    "collected": "2026-11-13T02:38:02.313084+00:00"
   }
 ]
