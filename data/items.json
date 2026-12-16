@@ -1,5 +1,668 @@
 [
   {
+    "id": "c46dd027c2161b24",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "A New Sphere May Be Coming to Orlando",
+    "link": "https://www.billboard.com/pro/sphere-concert-venue-coming-orlando-florida/",
+    "summary": "The proposed venue would be located at Universal Orlando Resort.",
+    "full_text": false,
+    "categories": [
+      "Business",
+      "Touring",
+      "Music News",
+      "Orlando",
+      "Sphere"
+    ],
+    "published": "2026-12-16T13:00:00+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "01d6444ba8c0e855",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Sex Pistols feat Frank Carter cancel shows after Steve Jones hospitalised: “I’m gutted for all of us”",
+    "link": "https://www.nme.com/news/music/sex-pistols-frank-carter-cancel-shows-after-steve-jones-hospitalised-3979087",
+    "summary": "The shows mark their last with Carter, and a spokesperson said they “remain hopeful” that the London gigs can go ahead as planned The post Sex Pistols feat Frank Carter cancel shows after Steve Jones hospitalised: “I’m gutted for all of us” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Punk"
+    ],
+    "published": "2026-12-16T12:39:44+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "764ea3e262c7bb55",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Slayyyter - wor$t man in america",
+    "link": "https://theneedledrop.com/album-reviews/slayyyter-wort-man-in-america-album-review-kccm82uf80y/",
+    "summary": "Slayyyter comes through with a deluxe that manages to even outdo some of the material on the core album.",
+    "full_text": false,
+    "categories": [
+      "Album Reviews",
+      "Edited by Isaiah",
+      "slayyyter",
+      "7/10",
+      "electropop",
+      "pop rock",
+      "new rave"
+    ],
+    "published": "2026-12-16T12:39:26+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "ade1b2377ad23429",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Don Toliver - NITROUS",
+    "link": "https://theneedledrop.com/album-reviews/don-toliver-nitrous-album-review-ihp5spwwzym/",
+    "summary": "Another mostly unimpressive showing this year from Don Toliver.",
+    "full_text": false,
+    "categories": [
+      "Album Reviews",
+      "Edited by Isaiah",
+      "melo-trap",
+      "don toliver",
+      "4/10"
+    ],
+    "published": "2026-12-16T12:37:20+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "8d9d248d6874b5d1",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘GTA 6 Online’ unlikely to launch before next summer, says new report",
+    "link": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-online-release-date-2027-report-summer-3979088",
+    "summary": "‘Grand Theft Auto 5 Online’ went live two weeks after the base game’s release The post ‘GTA 6 Online’ unlikely to launch before next summer, says new report appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Gaming News",
+      "News"
+    ],
+    "published": "2026-12-16T12:33:44+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "bd01b14848013830",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Ninajirachi - I Love My Computer, All My Friends Are Inside It",
+    "link": "https://theneedledrop.com/album-reviews/ninajirachi-i-love-my-computer-all-my-friends-are-inside-it-album-review-o7iieq7wzeo/",
+    "summary": "A well-earned and fun victory lap for Ninajirachi's breakthrough album.",
+    "full_text": false,
+    "categories": [
+      "Album Reviews",
+      "Edited by Isaiah",
+      "ninajirachi",
+      "remixes"
+    ],
+    "published": "2026-12-16T12:25:01+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "f7709e7049663d65",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘Avengers: Doomsday’ review: silly, overstuffed and often baffling",
+    "link": "https://www.nme.com/reviews/film-reviews/avengers-doomsday-review-3979059",
+    "summary": "**Light spoilers for 'Avengers: Doomsday' ahead** The post ‘Avengers: Doomsday’ review: silly, overstuffed and often baffling appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Film Reviews",
+      "Reviews",
+      "Marvel Cinematic Universe"
+    ],
+    "published": "2026-12-16T11:59:52+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "0b8278013ec14e60",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Aaron Taylor-Johnson talks “tough, demanding” ‘Werwulf’ role: “I really had to disassociate from myself”",
+    "link": "https://www.nme.com/news/film/aaron-taylor-johnson-lily-rose-depp-interview-werwulf-eggers-3979076",
+    "summary": "“It’s what the film asks of you,” his co-star Lily-Rose Depp told NME The post Aaron Taylor-Johnson talks “tough, demanding” ‘Werwulf’ role: “I really had to disassociate from myself” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Features",
+      "Film Interviews",
+      "Film News",
+      "News",
+      "Horror"
+    ],
+    "published": "2026-12-16T11:57:30+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "61ab88cfd290b9bd",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Slipknot officially embrace ‘Samples’ nickname for Craig Jones replacement member",
+    "link": "https://www.nme.com/news/music/slipknot-embrace-samples-nickname-for-craig-jones-replacement-member-3979071",
+    "summary": "His identity hasn’t been revealed since he joined over three years ago The post Slipknot officially embrace ‘Samples’ nickname for Craig Jones replacement member appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Metal"
+    ],
+    "published": "2026-12-16T11:47:40+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "293f6d98c970af7c",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘Doomsday’ is the worst-reviewed ‘Avengers’ film ever",
+    "link": "https://www.nme.com/news/film/avengers-doomsday-one-of-the-worst-reviewed-marvel-movie-3979065",
+    "summary": "The comic book team-up is out in UK cinemas today (December 16) The post ‘Doomsday’ is the worst-reviewed ‘Avengers’ film ever appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Film News",
+      "News",
+      "Marvel Cinematic Universe"
+    ],
+    "published": "2026-12-16T11:03:45+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "318b10c139d7ced4",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
+    "link": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
+    "summary": "Bonanza bonus album Lost Demos is out now after being gifted to concert attendees via USB sticks",
+    "full_text": false,
+    "categories": [
+      "News",
+      "New Releases",
+      "Audio"
+    ],
+    "published": "2026-12-16T10:56:13+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "cf0aeacd5fa6ab41",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Glastonbury 2027 to contribute £1 ticket levy to LIVE Trust, supporting grassroots venues and artists",
+    "link": "https://www.nme.com/news/music/glastonbury-2027-contributes-ticket-levy-live-trust-supporting-grassroots-venues-artists-3979061",
+    "summary": "“We want to support these small venues because they’re nurturing the artists that eventually play on our biggest stages,” festival organiser Emily Eavis said The post Glastonbury 2027 to contribute £1 ticket levy to LIVE Trust, supporting grassroots venues and artists appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News"
+    ],
+    "published": "2026-12-16T10:37:49+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "463e74e74f707c07",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "TV licence fee to be scrapped in favour of every UK household paying £150 to fund BBC",
+    "link": "https://www.nme.com/news/tv/tv-licence-fee-reform-universal-tax-bbc-fund-andy-burnham-proposal-3979055",
+    "summary": "“It’s a good deal for everyone,” said Andy Burnham The post TV licence fee to be scrapped in favour of every UK household paying £150 to fund BBC appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Film News",
+      "Music News",
+      "News",
+      "TV News",
+      "BBC"
+    ],
+    "published": "2026-12-16T10:13:21+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "54bebc4e2363ef5a",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Phoebe Bridgers officially releases ‘Lost Demos’",
+    "link": "https://www.nme.com/news/music/phoebe-bridgers-officially-releases-lost-demos-3979051",
+    "summary": "She told fans it was a chance “to hear what it was like making this album from my phone’s perspective” The post Phoebe Bridgers officially releases ‘Lost Demos’ appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Indie"
+    ],
+    "published": "2026-12-16T09:36:36+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "1e64a002abd9f889",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "J-pop group STARGLOW are stepping into the light",
+    "link": "https://www.nme.com/features/music-interviews/starglow-aurora-interview-radar-3979041",
+    "summary": "On their first studio album ‘Aurora’, the quintet unpack their initial year in the spotlight and personal experiences of coming of age. They tell NME about their journey so far The post J-pop group STARGLOW are stepping into the light appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Features",
+      "Music Features",
+      "Music Interviews",
+      "NME Radar",
+      "J-pop"
+    ],
+    "published": "2026-12-16T09:00:57+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "1875b03bc74862c4",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
+    "link": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/",
+    "summary": "The singer previously shared the album via USB sticks with fans in Berlin",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Phoebe Bridgers"
+    ],
+    "published": "2026-12-16T06:08:32+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "d299980de99c4353",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "NITROUS",
+    "link": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
+    "summary": "The monocultural rap star knows how to make his albums feel like an event, but the music itself barely leaves an impression.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-12-16T05:02:00+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "185561c17f2692b2",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Archives",
+    "link": "https://pitchfork.com/reviews/albums/vanishing-twin-archives/",
+    "summary": "With members now split between France and England, the band collaborated virtually for its fifth album, embracing a mode of leisurely tinkering that yields sprawling, enchanting psych-pop songs.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-12-16T05:01:00+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "cfe03048cdaa9498",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Greatest swamp hits",
+    "link": "https://pitchfork.com/reviews/albums/lene-3000-greatest-swamp-hits/",
+    "summary": "Working in a lineage of bizarre and enchanted electronic pop, the Norwegian artist’s icy synths and sugary rave-ups feel simultaneously sensuous and mischievous.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-12-16T05:00:00+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "71396ed3c58a5f03",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
+    "link": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865/",
+    "summary": "The singer's Good Grief tour worked with the National Alliance on Mental Illness and the Jed Foundation to help bring resources to young people",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Sara Bareilles"
+    ],
+    "published": "2026-12-16T04:46:33+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "fa1a0cacd64580ba",
+    "source": "The Needle Drop (YouTube)",
+    "source_type": "video",
+    "weight": 1.0,
+    "title": "Honorable Mentions of 2026",
+    "link": "https://www.youtube.com/watch?v=mTkik_PXGnY",
+    "summary": "LIST WEEK 2026 HAS STARTED!!! Here's a roundup of the albums that didn't crack my final albums of the year list, but are still quite good an worth shouting out: Isobel - scarlet Listen: https://isobelvee.bandcamp.com/album/scarlet Review: https://www.youtube.com/watch?v=xuCjUE4uU6Y .idk. - e.t.d.s. Listen: https://thr33dot.ffm.to/etds Review: https://www.youtube.com/watch?v=B6eqf-VAOVc Interview: https://www.youtube.com/watch?v=0HQcv1_p6iQ leroy - status update music Listen: https://janeremover.bandcamp.com/album/status-update-music Review: https://www.youtube.com/watch?v=n1Zwgfz7Jxo Interview: https://www.youtube.com/watch?v=OiqYN6yYKcA The Femcels - I Have to Get Hotter Listen: https://thefemcels.bandcamp.com/album/i-have-to-get-hotter Review: https://www.youtube.com/watch?v=ZVBBEwUe8NE horsegiirL - NATURE IS HEALING Listen: https://lnk.to/horsegiirL.NIHIC Review: https://www.youtube.com/watch?v=81eLXzbpKs4 2hollis - Pirouette Listen: https://2hollis.lnk.to/pirouette Review: https://",
+    "full_text": false,
+    "categories": [],
+    "published": "2026-12-16T04:30:03+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "a3e8268e24740c44",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’",
+    "link": "https://www.billboard.com/music/rock/superdrag-drummer-don-coffey-jr-exit-1236407683/",
+    "summary": "The lineup change was announced on Instagram following an apparent medical emergency at a reunion show in Nashville.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Rock",
+      "genre rock",
+      "Music News"
+    ],
+    "published": "2026-12-16T02:41:25+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "56cb0af1e8258f07",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’",
+    "link": "https://www.billboard.com/music/music-news/official-hige-dandism-interview-pokemon-30th-evergreen-1236407710/",
+    "summary": "All four members sat down with Billboard Japan to talk about the making of the track, their memories of Pokémon and more.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Billboard Japan",
+      "Global",
+      "Japan",
+      "Pokemon"
+    ],
+    "published": "2026-12-16T01:39:48+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "1f424aecb26b8c67",
+    "source": "PopCrush",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "What Does the Winner of 'The Voice' Get?",
+    "link": "https://popcrush.com/what-does-winner-the-voice-get/",
+    "summary": "Trae Patton, NBC",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "TV News",
+      "The Voice"
+    ],
+    "published": "2026-12-16T01:33:50+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "e9c040b3974d7ba6",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
+    "link": "https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/",
+    "summary": "The set also sends 12 debuts on the Hot Latin Songs chart.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "genre latin",
+      "Music News"
+    ],
+    "published": "2026-12-16T01:27:59+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "9da857ad4198f4c2",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
+    "link": "https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/",
+    "summary": "The funk musician's death was announced on Facebook by his former bandmates.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "genre rb",
+      "obituary"
+    ],
+    "published": "2026-12-16T01:24:07+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "d93e11d6758a0216",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Billboard’s Music Industry Events Calendar",
+    "link": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "summary": "A complete rundown of the most important events across the music business.",
+    "full_text": false,
+    "categories": [
+      "Business",
+      "Business News",
+      "billboard pro",
+      "conferences",
+      "Events",
+      "festivals",
+      "Touring"
+    ],
+    "published": "2026-12-16T01:11:00+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "da4131925cdc9499",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "These Bestselling Meta Glasses (Plus ‘Oprah’s Favorite’) Are Up to 25% Off & Ship Before Christmas: Shop Online",
+    "link": "https://www.billboard.com/culture/product-recommendations/meta-glasses-discounts-last-minute-christmas-gifts-shop-1236406975/",
+    "summary": "Shopping for a last-minute Christmas gift? Save on Meta glasses and earn a $50 gift card with your purchase.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "gift guide",
+      "Holiday Gift Guide",
+      "meta",
+      "NOADS",
+      "Sales",
+      "shopping"
+    ],
+    "published": "2026-12-16T01:03:18+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "d339a472c0e9f969",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’",
+    "link": "https://www.billboard.com/music/country/voice-winner-joe-henley-interview-coach-riley-green-1236407651/",
+    "summary": "A special icon surprises Henley during the interview and Green answers if he and Kelly Clarkson are planning a duet.",
+    "full_text": false,
+    "categories": [
+      "Country",
+      "Music",
+      "genre country",
+      "Music News",
+      "The Voice",
+      "TV / Film"
+    ],
+    "published": "2026-12-16T00:42:15+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "fedea0868aa47860",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Here’s How to Get a Free Device, Thanks to Metro by T-Mobile",
+    "link": "https://www.billboard.com/culture/product-recommendations/metro-by-t-mobile-free-device-deals-online-1236400128/",
+    "summary": "This limited-time deal gets you a free smartphone, including the Samsung Galaxy A37 5G, Moto G and others.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "NOADS",
+      "sponsored"
+    ],
+    "published": "2026-12-15T23:30:00+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "8e1f78d99db9578e",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
+    "link": "https://www.billboard.com/lists/ellie-goulding-new-record-label-music-artist-signings/",
+    "summary": "Other recent artist signings include Dystinct, Presley Barker and Cassyette.",
+    "full_text": false,
+    "categories": [
+      "Business",
+      "Business News",
+      "Billboard UK",
+      "Music News",
+      "Signed",
+      "signings"
+    ],
+    "published": "2026-12-15T23:28:25+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "a628051b83237231",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ye Lets 10-Foot Tall Bianca Censori Robot Name His Next Album",
+    "link": "https://www.xxlmag.com/ye-bianca-censori-robot-name-next-album/",
+    "summary": "Matt Winkelmeyer/Getty Images (2)",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Bianca Censori",
+      "Kanye West",
+      "Ye"
+    ],
+    "published": "2026-12-15T23:09:54+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "ba3f5beaa7cfe676",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Avengers: Doomsday Is an Epic Bummer: Review",
+    "link": "https://consequence.net/2026/12/avengers-doomsday-review-marvel/",
+    "summary": "Anthony and Joe Russo unfortunately can't recapture that Infinity War/Endgame magic in the newest MCU effort. Avengers: Doomsday Is an Epic Bummer: Review Liz Shannon Miller",
+    "full_text": false,
+    "categories": [
+      "TV & Movie Reviews",
+      "Movie Reviews",
+      "Reviews",
+      "TV & Movies",
+      "Avengers: Doomsday",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Marvel Cinematic Universe",
+      "Robert Downey Jr."
+    ],
+    "published": "2026-12-15T23:00:46+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "45f53c93a84c71be",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
+    "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/",
+    "summary": "The couple’s relationship from 20 years ago is back in the spotlight with new ‘Timberlake’ documentary series",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Britney Spears",
+      "Justin Timberlake"
+    ],
+    "published": "2026-12-15T21:24:23+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "58c554f1e6eb7e65",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "YNW Melly Sees Death Penalty Dropped Before Double-Murder Retrial",
+    "link": "https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/",
+    "summary": "Amy Beth Bennett/South Florida Sun Sentinel/Getty Images",
+    "full_text": false,
+    "categories": [
+      "News",
+      "YNW Melly"
+    ],
+    "published": "2026-12-15T21:24:14+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "879ba1d2286f5628",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "CMAT Makes Hot 100 Debut Thanks To Elton John’s “Step Into Christmas” Remake",
+    "link": "https://stereogum.com/2541648/cmat-makes-hot-100-debut-thanks-to-elton-johns-step-into-christmas-remake/music/",
+    "summary": "The post CMAT Makes Hot 100 Debut Thanks To Elton John’s “Step Into Christmas” Remake appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "CMAT",
+      "Elton John"
+    ],
+    "published": "2026-12-15T21:21:26+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
+    "id": "160667e6b7a58aa1",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Charli XCX Shortlisted for 2027 Oscars",
+    "link": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+    "summary": "She’ll vie with the Decemberists, Damon Albarn, and, predictably, Taylor Swift for a Best Original Song nod",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Award",
+      "Film",
+      "Oscars"
+    ],
+    "published": "2026-12-15T21:12:08+00:00",
+    "collected": "2026-12-16T13:03:51.409712+00:00"
+  },
+  {
     "id": "36bdad6c85430cb0",
     "source": "Billboard",
     "source_type": "news",
@@ -38226,389 +38889,5 @@
     ],
     "published": "2026-11-16T13:12:29+00:00",
     "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "3464604b610f6d27",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "MINI INTERVIEW: Wavves on (re)making 'Cherry Soda'",
-    "link": "https://theneedledrop.com/interviews/wavves-interview-re-making-cherry-soda/",
-    "summary": "Wavves LP10 was... a journey.",
-    "full_text": false,
-    "categories": [
-      "Interviews",
-      "wavves"
-    ],
-    "published": "2026-11-16T13:00:20+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "ff87da5118568732",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Grammy Nominations 2027: See The List",
-    "link": "https://stereogum.com/2518129/grammy-nominations-2027-see-the-list/news/",
-    "summary": "The post Grammy Nominations 2027: See The List appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Grammys"
-    ],
-    "published": "2026-11-16T12:53:21+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "e846ace856d9c121",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "See Jack Black and St. Vincent perform with members of Metallica, Rage Against The Machine and Mötley Crüe at Iron Maiden Rock Hall induction",
-    "link": "https://www.nme.com/news/music/see-jack-black-st-vincent-perform-with-members-of-metallica-rage-against-the-machine-and-motley-crue-perform-for-iron-maiden-rock-hall-induction-3976091",
-    "summary": "“Has there ever been a band that has rocked this hard for this long? The answer is ‘no’,” said Jack Black The post See Jack Black and St. Vincent perform with members of Metallica, Rage Against The Machine and Mötley Crüe at Iron Maiden Rock Hall induction appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Metal"
-    ],
-    "published": "2026-11-16T12:46:49+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "df35619d6c4c3c1d",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Grammy Nominations 2027: See the Full List Here",
-    "link": "https://pitchfork.com/story/grammy-nominations-2027-see-the-full-list-here/",
-    "summary": "Find out who’s up for Record of the Year, Song of the Year, Best New Artist, and more",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Grammys 2027"
-    ],
-    "published": "2026-11-16T12:45:22+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "2f62506013e5dff5",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "LCD Soundsystem Announce Huge Manchester Platt Fields Park Show",
-    "link": "https://www.clashmusic.com/live/lcd-soundsystem-announce-huge-manchester-platt-fields-park-show/",
-    "summary": "LCD Soundsystem have confirmed plans for a huge one-off Manchester show. The band will return to the UK next summer, with the New York group set to play a massive one-off date at Platt Fields Park. Over 15 years since the last outdoor concert to take place on its historic… The post LCD Soundsystem Announce Huge Manchester Platt Fields Park Show appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Live",
-      "LCD Soundsystem"
-    ],
-    "published": "2026-11-16T12:18:49+00:00",
-    "collected": "2026-11-20T02:42:10.173510+00:00"
-  },
-  {
-    "id": "c956a4d3f20b3c44",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Foundations: Ziyad Al-Samman",
-    "link": "https://www.clashmusic.com/features/foundations-ziyad-al-samman/",
-    "summary": "Ziyad Al-Samman wants to embrace creativity in all its forms. The London-based British-Syrian artist has a dazzling array of influences at his disposal, with 2024 EP ‘Pleasure Complex’ displaying the full breadth of his charismatic music-making. Working with French independent label Yotanka, new album ‘ELASTIC’ is – as he puts… The post Foundations: Ziyad Al-Samman appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Ziyad Al-Samman"
-    ],
-    "published": "2026-11-16T12:02:34+00:00",
-    "collected": "2026-11-20T02:42:10.173510+00:00"
-  },
-  {
-    "id": "cbbc1f5cc6444172",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "LYZZA Readies New EP ‘DIS + ORDER’",
-    "link": "https://www.clashmusic.com/news/lyzza-readies-new-ep-dis-order/",
-    "summary": "LYZZA ushers in her new era with forthcoming EP, ‘DIS + ORDER’, out December 5th. On ‘DIS + ORDER’, LYZZA excavates living with a chronic illness from a very young age. She questions the sacrifices that are made to keep public order, allowing the pressurised air of pent-up rage to finally rupture. This… The post LYZZA Readies New EP ‘DIS + ORDER’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "LYZZA"
-    ],
-    "published": "2026-11-16T11:45:57+00:00",
-    "collected": "2026-11-20T02:42:10.173510+00:00"
-  },
-  {
-    "id": "e65ba4b01246c0d0",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Fireboy DML Is Making Music On His Own Terms",
-    "link": "https://www.clashmusic.com/features/fireboy-dml-is-making-music-on-his-own-terms/",
-    "summary": "Seven years into his career, Fireboy DML has become increasingly comfortable with the idea that not everyone will understand him straight away. The Nigerian singer and songwriter has spent much of that time building a catalogue around soulful melodies, emotional honesty and an openness that has become central to his… The post Fireboy DML Is Making Music On His Own Terms appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Fireboy DML"
-    ],
-    "published": "2026-11-16T10:56:42+00:00",
-    "collected": "2026-11-20T02:42:10.173510+00:00"
-  },
-  {
-    "id": "671eb9b3ca83ce35",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Dog Radio’s ‘Southpaw’ Is A Neat Introduction",
-    "link": "https://www.clashmusic.com/news/dog-radios-southpaw-is-a-neat-introduction/",
-    "summary": "South coast duo Dog Radio have shared their new single ‘Southpaw’. The pairing – close friends Alex and Daniel – work from a converted air hanger studio on the Suffolk coast, melting together left-field synth pop, post-punk aesthetics, and beyond. New single ‘Southpaw’ is an introductory statement, and it follows… The post Dog Radio’s ‘Southpaw’ Is A Neat Introduction appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Dog Radio"
-    ],
-    "published": "2026-11-16T10:33:33+00:00",
-    "collected": "2026-11-20T02:42:10.173510+00:00"
-  },
-  {
-    "id": "2e09b0a1f8fd66a8",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Trouble Mountain",
-    "link": "https://pitchfork.com/reviews/albums/aesop-rock-blockhead-trouble-mountain/",
-    "summary": "Aesop Rock is a maverick solo traveler in the craggy cartography of Blockhead’s sample-rich beats on the duo’s second full-length collaboration.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-16T05:03:00+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "047c725d0b142541",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Music for Empty Stadiums",
-    "link": "https://pitchfork.com/reviews/albums/or-music-for-empty-stadiums/",
-    "summary": "Producer John Talabot’s pandemic peak-time tracks envision the vacant dancefloors of spring 2020 with serrated supersaws and endlessly cycling arpeggios that feel like climbing the walls.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-16T05:01:00+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "896d052079304af8",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Advanced White Trash",
-    "link": "https://pitchfork.com/reviews/albums/sam-gendel-advanced-white-trash/",
-    "summary": "The prolific Los Angeles saxophonist’s latest album is a curveball, trading his typically jazz-adjacent turf for a fantasy land of Auto-Tuned sing-rapping, hip-hop beats, and dragon slaying.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-16T05:01:00+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "6e81df08ea10a2c7",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Saints in the Wethouse",
-    "link": "https://pitchfork.com/reviews/albums/blackhaine-saints-in-the-wethouse/",
-    "summary": "The Lancashire rapper’s debut album is a noise-rap juggernaut of overwhelming bass and anguished bloodletting, the fullest expression yet of his theatrical sensibility.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-16T05:00:00+00:00",
-    "collected": "2026-11-17T02:43:05.175425+00:00"
-  },
-  {
-    "id": "34890d9ff7b4e286",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The ‘Twilight’ Crocs Collection Just Got a Surprise Restock & It’s Worth Sinking Your Teeth Into",
-    "link": "https://www.billboard.com/culture/product-recommendations/twilight-crocs-collection-viral-where-to-buy-nov-2026-1236382590/",
-    "summary": "Team Edward and Team Jacob can finally agree on something: These fan-favorite Crocs deserve a spot in your closet.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "NOADS",
-      "shoes",
-      "twilight"
-    ],
-    "published": "2026-11-16T01:40:49+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "7d08d78b1d5c0cde",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Oak Ridge Boys: 10 Essential Songs",
-    "link": "https://www.rollingstone.com/music/music-country-lists/oak-ridge-boys-best-songs-joe-bonsall-1235056397/",
-    "summary": "From their signature \"Elvira\" to high-energy radio hits like \"American Made,\" the country quartet's must-hear tunes",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Country Lists",
-      "Joe Bonsall",
-      "Oak Ridge Boys",
-      "Richard Sterban"
-    ],
-    "published": "2026-11-16T00:55:06+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "65928d5bd6e0e635",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Richard Sterban, Oak Ridge Boys’ Bass Singer, Dead at 83",
-    "link": "https://www.rollingstone.com/music/music-country/richard-sterban-oak-ridge-boys-singer-dead-obituary-1235658566/",
-    "summary": "Sterban's baritone delivery of \"oom poppa mow-mow\" in \"Elvira\" helped give the Country Music Hall of Fame vocal group its signature song",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Country",
-      "Oak Ridge Boys",
-      "obit",
-      "Obituaries",
-      "Obituary",
-      "Richard Sterban"
-    ],
-    "published": "2026-11-16T00:46:58+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "924e713f530922ca",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Fans Choose U2 & Dolly Parton’s ‘Torn’ as This Week’s Favorite New Music",
-    "link": "https://www.billboard.com/music/music-news/u2-dolly-parton-torn-best-new-music-poll-results-1236382556/",
-    "summary": "Parton's posthumous collaboration with U2 brought in 40% of the vote.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre country",
-      "genre rock",
-      "News"
-    ],
-    "published": "2026-11-16T00:26:34+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "611d1a54ff912103",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Here’s How to Watch ‘Darius Rucker: They Called Me Hootie’ Online for Free",
-    "link": "https://www.billboard.com/culture/product-recommendations/darius-rucker-they-called-me-hootie-hulu-stream-online-free-1236382546/",
-    "summary": "The new documentary about the singer-songwriter is available to stream starting on Monday (Nov. 16).",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "documentary",
-      "hootie and the blowfish",
-      "how to watch",
-      "hulu",
-      "NOADS",
-      "streaming"
-    ],
-    "published": "2026-11-15T23:05:55+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "ee1651bb185484f2",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘SNL’ Imagines Bob Dylan & The Pope’s Conversation in Cut-for-Time Sketch",
-    "link": "https://www.billboard.com/culture/tv-film/snl-bob-dylan-pope-john-mulaney-1236382560/",
-    "summary": "\"The photos of their meeting went viral, but the conversation that followed has remained a mystery. Until now,\" the parody's opening crawl read.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "TV/Film",
-      "genre rock",
-      "Music News",
-      "News"
-    ],
-    "published": "2026-11-15T22:51:05+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "e88b75f67df54b12",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bob Dylan Meets the Pope on SNL",
-    "link": "https://consequence.net/2026/11/bob-dylan-the-pope-snl/",
-    "summary": "James Austion Johnson reprised his Dylan impersonation in a sketch co-starring John Mulaney as Pope Francis. Bob Dylan Meets the Pope on SNL Alex Young",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "News",
-      "TV & Movie News",
-      "TV & Movies",
-      "John Mulaney",
-      "Saturday Night Live"
-    ],
-    "published": "2026-11-15T21:53:26+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "7fb53e2d994ab400",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Shane Gillis Addresses ‘SNL’ Monologue Backlash: ‘A Lot to Do With the Climate’",
-    "link": "https://www.billboard.com/culture/tv-film/shane-gillis-addresses-snl-monologue-backlash-1236382542/",
-    "summary": "\"I promise there’s no controversy,\" the comedian told SNL ahead of his Oct. 10 episode.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "TV/Film",
-      "comedy",
-      "Music News",
-      "saturday night live",
-      "snl",
-      "TV / Film"
-    ],
-    "published": "2026-11-15T21:20:29+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
-  },
-  {
-    "id": "6d9074889c6356da",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The 46 Best Christmas Gifts to Shop Online in 2026",
-    "link": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-2026-buy-shop-online-1236368800/",
-    "summary": "ShopBillboard has the best gift ideas for the holiday season — starting at just $25.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "Holiday Gift Guide",
-      "Music News",
-      "NOADS"
-    ],
-    "published": "2026-11-15T21:16:29+00:00",
-    "collected": "2026-11-16T02:44:46.230893+00:00"
   }
 ]
