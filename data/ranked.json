@@ -1,85 +1,13 @@
 {
-  "week_start": "2026-12-05",
-  "week_end": "2026-12-11",
-  "generated": "2026-12-12T19:20:23.729826+00:00",
-  "top": [
-    {
-      "artist": "LYZZA",
-      "title": "DIS + ORDER",
-      "type": "ep",
-      "genre": "Rock / Alternative / Indie",
-      "release_date": "2026-12-05",
-      "date_source": "feeds",
-      "scores": [],
-      "sources": [
-        "Clash"
-      ],
-      "mentions": [
-        {
-          "source": "Clash",
-          "source_type": "news",
-          "weight": 1.0,
-          "mention": "announcement",
-          "score": null,
-          "headline": "LYZZA Readies New EP ‘DIS + ORDER’",
-          "link": "https://www.clashmusic.com/news/lyzza-readies-new-ep-dis-order/",
-          "published": "2026-11-16T11:45:57+00:00"
-        }
-      ],
-      "fans": 594,
-      "star_power": 0.396,
-      "personal": 0.0,
-      "personal_reason": "",
-      "coverage": 1.0,
-      "publications": [
-        "Clash"
-      ],
-      "popularity": 0.819,
-      "rank_score": 0.131,
-      "avg_score": null
-    }
-  ],
+  "week_start": "2026-12-12",
+  "week_end": "2026-12-18",
+  "generated": "2026-12-19T09:53:49.856061+00:00",
+  "top": [],
   "discover": [],
   "by_genre": {
     "Pop": [],
     "Hip-hop / R&B": [],
-    "Rock / Alternative / Indie": [
-      {
-        "artist": "LYZZA",
-        "title": "DIS + ORDER",
-        "type": "ep",
-        "genre": "Rock / Alternative / Indie",
-        "release_date": "2026-12-05",
-        "date_source": "feeds",
-        "scores": [],
-        "sources": [
-          "Clash"
-        ],
-        "mentions": [
-          {
-            "source": "Clash",
-            "source_type": "news",
-            "weight": 1.0,
-            "mention": "announcement",
-            "score": null,
-            "headline": "LYZZA Readies New EP ‘DIS + ORDER’",
-            "link": "https://www.clashmusic.com/news/lyzza-readies-new-ep-dis-order/",
-            "published": "2026-11-16T11:45:57+00:00"
-          }
-        ],
-        "fans": 594,
-        "star_power": 0.396,
-        "personal": 0.0,
-        "personal_reason": "",
-        "coverage": 1.0,
-        "publications": [
-          "Clash"
-        ],
-        "popularity": 0.819,
-        "rank_score": 0.131,
-        "avg_score": null
-      }
-    ],
+    "Rock / Alternative / Indie": [],
     "Electronic / Dance": []
   }
 }

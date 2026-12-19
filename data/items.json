@@ -1,5 +1,77 @@
 [
   {
+    "id": "8da1ead1e8257651",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Man pleads guilty to peeing on family at Morgan Wallen concert",
+    "link": "https://www.nme.com/news/music/man-pleads-guilty-to-peeing-on-family-at-morgan-wallen-concert-3979386",
+    "summary": "The incident took place at the country singer's Baltimore show in July The post Man pleads guilty to peeing on family at Morgan Wallen concert appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Country"
+    ],
+    "published": "2026-12-19T09:31:17+00:00",
+    "collected": "2026-12-19T09:53:20.699222+00:00"
+  },
+  {
+    "id": "696a6a49a0f2afe9",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+    "link": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+    "summary": "The festive classic has broken Kate Bush’s record for the longest time taken for a song to reach the top of the UK singles chart The post Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Christmas",
+      "Pop"
+    ],
+    "published": "2026-12-19T08:33:38+00:00",
+    "collected": "2026-12-19T09:53:20.699222+00:00"
+  },
+  {
+    "id": "d926a9b2579bcbbf",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour",
+    "link": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
+    "summary": "The Irish singer's shows in Hartford, New Orleans, Houston, Denver and Phoenix have been called off, with no reason given.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Pop",
+      "Concerts",
+      "Music News",
+      "one direction"
+    ],
+    "published": "2026-12-19T07:24:32+00:00",
+    "collected": "2026-12-19T09:53:20.699222+00:00"
+  },
+  {
+    "id": "db05ad40a5068057",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
+    "link": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
+    "summary": "A representative for the Guns N' Roses frontman says the fan crossed \"a physical boundary\" before Rose's heated reaction outside a Sydney hotel.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Rock",
+      "axl rose",
+      "genre rock"
+    ],
+    "published": "2026-12-19T07:21:27+00:00",
+    "collected": "2026-12-19T09:53:20.699222+00:00"
+  },
+  {
     "id": "b0053c9f62f5205b",
     "source": "Rolling Stone (music)",
     "source_type": "news",
@@ -37011,22 +37083,6 @@
       "philip frobos"
     ],
     "published": "2026-11-19T12:55:38+00:00",
-    "collected": "2026-11-20T02:42:10.173510+00:00"
-  },
-  {
-    "id": "4d9842d99f7a872e",
-    "source": "musicOMH",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Lael Neale – As Killers Do",
-    "link": "https://www.musicomh.com/reviews/albums/lael-neale-as-killers-do",
-    "summary": "The Omnichord exponent's short and sweet fourth album is the sound of an artist working blissfully on her own terms The post Lael Neale – As Killers Do appeared first on musicOMH .",
-    "full_text": false,
-    "categories": [
-      "Album Reviews",
-      "Lael Neale"
-    ],
-    "published": "2026-11-19T07:31:05+00:00",
     "collected": "2026-11-20T02:42:10.173510+00:00"
   }
 ]
