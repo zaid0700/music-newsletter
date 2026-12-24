@@ -1,5 +1,796 @@
 [
   {
+    "id": "a24029a1bcba47f2",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "You Can’t Be Hyperbolic Enough About Clint Eastwood",
+    "link": "https://consequence.net/2026/12/clint-eastwood-legacy/",
+    "summary": "Few have embodied the possibilities of an American life quite like the iconic actor and filmmaker. You Can’t Be Hyperbolic Enough About Clint Eastwood Michael Roffman",
+    "full_text": false,
+    "categories": [
+      "TV & Movie Editorials",
+      "Editorials",
+      "Features",
+      "TV & Movie Features",
+      "TV & Movies",
+      "Clint Eastwood"
+    ],
+    "published": "2026-12-24T03:00:33+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "c0c6030665413056",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
+    "link": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
+    "summary": "It's not too late to make a great impression.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "christmas",
+      "Holiday Gift Guide",
+      "NOADS"
+    ],
+    "published": "2026-12-24T02:13:59+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "a9239cb79a140954",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+    "link": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
+    "summary": "It’s one of the rapper's two songs featured in the official soundtrack for Grand Theft Auto VI",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Grand Theft Auto",
+      "Grand Theft Auto VI",
+      "Travis Scott"
+    ],
+    "published": "2026-12-24T00:48:36+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "28745395f95ee832",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
+    "link": "https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/",
+    "summary": "The singer opened up about her experience with hair loss.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "R&B/Hip-Hop",
+      "genre rb",
+      "Music News"
+    ],
+    "published": "2026-12-24T00:40:51+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "09b04f95ad0e26b2",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
+    "link": "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/",
+    "summary": "The Grand Theft Auto VI: The Album track reached No. 61 on the Billboard Hot 100.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "R&B/Hip-Hop",
+      "genre hiphop",
+      "Music News"
+    ],
+    "published": "2026-12-24T00:23:53+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "d9b0984b5e64c07b",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Of Monsters and Men and Angus & Julia Stone on Neil Diamond, Covering Spice Girls, and the Festival Circuit: Podcast",
+    "link": "https://consequence.net/2026/12/of-monsters-and-men-angus-julia-stone-interview/",
+    "summary": "The indie folk outfits talk recording at Brad Pitt’s studio, solo detours, and the occupational hazards of an eight-minute song. Of Monsters and Men and Angus & Julia Stone on Neil Diamond, Covering Spice Girls, and the Festival Circuit: Podcast Kyle Meredith",
+    "full_text": false,
+    "categories": [
+      "Kyle Meredith With... Podcast",
+      "Music",
+      "Bourbon and Beyond Festival",
+      "Indie Folk",
+      "Indie Rock"
+    ],
+    "published": "2026-12-24T00:04:28+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "360c8047afdadf3f",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "How to Watch Lifetime Christmas Movies for Free Online, Including Titles Starring Dolly Parton, Brandy & Kelly Rowland",
+    "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lifetime-christmas-movies-free-online-1236412998/",
+    "summary": "For those without cable, you can watch Lifetime's original, celebrity-led movies online for free via live TV streaming services.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "how to watch",
+      "NOADS",
+      "streaming"
+    ],
+    "published": "2026-12-23T23:41:16+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "99f9635c34999610",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital Archive & Merch: ‘This Was the Album I Was Destined to Make’",
+    "link": "https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/",
+    "summary": "Titled Seventy States, the digital archive features personal poems, old photographs and footage from the 2016 era.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "R&B/Hip-Hop",
+      "genre rb",
+      "Music News"
+    ],
+    "published": "2026-12-23T23:16:13+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "8fa7f8e14813dd34",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
+    "link": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
+    "summary": "Featuring 14 previously-unreleased tracks",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Audio",
+      "New Releases"
+    ],
+    "published": "2026-12-23T22:44:32+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "330d7fe14e4f4628",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary",
+    "link": "https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/",
+    "summary": "\"We had two days,\" the guitarist recalls in Godfather of Heavy Metal: Volume Two . \"One day was for recording and the second was for mixing. … You had one go at it.\"",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Black Sabbath",
+      "Tony Iommi"
+    ],
+    "published": "2026-12-23T22:34:53+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "774e3e41f7ab292c",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Meek Mill Rejects Karma Claims Over Exposing Drake's Ghostwriter",
+    "link": "https://www.xxlmag.com/meek-mill-denies-karma-exposing-quentin-miller-drake-ghostwriter/",
+    "summary": "Anna Webber/Jamie McCarthy/Vaughn Ridley/Getty Images (3)",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Drake",
+      "Meek Mill",
+      "Quentin Miller"
+    ],
+    "published": "2026-12-23T22:25:28+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "d869241f61b2a27e",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
+    "link": "https://www.billboard.com/music/rb-hip-hop/kid-cudi-visions-in-the-night-dance-album-ye-movies-1236409845/",
+    "summary": "Free from creative boundaries, Mr. Rager dances into 2027, bringing old friends like Diplo and A-Trak along for the ride.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "R&B/Hip-Hop",
+      "genre dance",
+      "genre hiphop",
+      "Music News"
+    ],
+    "published": "2026-12-23T22:13:04+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "4c09dbb17db16c0c",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "“As Time Goes By,” “Minnie The Moocher,” & More Famous Songs Enter The Public Domain In 2027",
+    "link": "https://stereogum.com/2640288/as-time-goes-by-minnie-the-moocher-more-famous-songs-enter-the-public-domain-in-2027/news/",
+    "summary": "The post “As Time Goes By,” “Minnie The Moocher,” & More Famous Songs Enter The Public Domain In 2027 appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Bing Crosby",
+      "Cab Calloway",
+      "Clarence Gaskill",
+      "Duke Ellington",
+      "Gerald Marks",
+      "Herman Hupfeld",
+      "Irving Mills",
+      "Lew Brown",
+      "Louis Armstrong",
+      "Ray Henderson",
+      "Seymour Simons"
+    ],
+    "published": "2026-12-23T22:08:13+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "603dd56ea33a0a4b",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’",
+    "link": "https://www.billboard.com/music/latin/panteon-rococo-temporarily-bids-farewell-interview-1236413019/",
+    "summary": "Before beginning its indefinite hiatus, the iconic ska-rock band will return this Saturday to the GNP Seguros Stadium in Mexico City.",
+    "full_text": false,
+    "categories": [
+      "Latin",
+      "Music",
+      "genre latin",
+      "interview",
+      "Mexico"
+    ],
+    "published": "2026-12-23T21:55:54+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "a5431f9d44508d17",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Matt Rife, Kevin Bridges & More Make the Monthly Comedy Boxscore Recap: By the Numbers",
+    "link": "https://www.billboard.com/lists/matt-rife-tops-november-2026-comedy-boxscore-recap/",
+    "summary": "Here's a detailed breakdown of the biggest touring comedians of the month.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Billboard Boxscore",
+      "comedy",
+      "Comedy Boxscore",
+      "Touring"
+    ],
+    "published": "2026-12-23T21:44:01+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "9d64d7c98b7b43f5",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jenni Rivera’s History-Making L.A. Concert Is Coming to Streaming This Christmas: Here’s How to Watch It",
+    "link": "https://www.billboard.com/music/latin/jenni-rivera-2011-los-angeles-concert-how-to-watch-1236412936/",
+    "summary": "La Diva de la Banda’s performance features 45 songs and special appearances by Alejandra Guzmán and Olga Tañón.",
+    "full_text": false,
+    "categories": [
+      "Latin",
+      "Music",
+      "genre latin",
+      "Music News"
+    ],
+    "published": "2026-12-23T21:39:16+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "801ae7357f6d35ef",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
+    "link": "https://www.billboard.com/music/pop/justin-timberlake-wheels-new-song-preview-docuseries-timbaland-1236412902/",
+    "summary": "\"New chapter begins,\" collaborator Timbaland captioned a post featuring a snippet of the tune.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Pop",
+      "genre pop",
+      "Music News",
+      "TV / Film"
+    ],
+    "published": "2026-12-23T21:33:02+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "ab1a74e5acf2710d",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
+    "link": "https://consequence.net/2026/12/the-killers-dave-keuning-heart-surgery/",
+    "summary": "The guitarist has suffered a truly brutal 2026, following a stroke and his home being burglarized. The Killers’ Dave Keuning to Undergo Heart Surgery Next Week Liz Shannon Miller",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "Music",
+      "Music News",
+      "News"
+    ],
+    "published": "2026-12-23T20:45:36+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "0d6c3bbfb80ad543",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
+    "link": "https://consequence.net/2026/12/digger-4k-ultra-hd-pre-order-tom-cruise/",
+    "summary": "Alejandro G. Iñárritu's wild satire is a favorite of Neil Young's. Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD Liz Shannon Miller",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "News",
+      "TV & Movie News",
+      "TV & Movies",
+      "4K",
+      "Digger",
+      "Tom Cruise"
+    ],
+    "published": "2026-12-23T20:02:00+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "83dc605d9307d280",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Nick Cannon Reveals the True Cost of Supporting His 12 Kids",
+    "link": "https://www.xxlmag.com/nick-cannon-costs-support-12-kids/",
+    "summary": "IndianSummer/Dia Dipasupil/iStock/Getty Images (2)",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Nick Cannon"
+    ],
+    "published": "2026-12-23T19:58:53+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "f7215cc4eccbef72",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+    "link": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+    "summary": "The pair return to Vice City The post Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Gaming News",
+      "Music News",
+      "News"
+    ],
+    "published": "2026-12-23T19:41:52+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "6d7644d4f37faba0",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Fredo Bang Challenges Court Order to Testify in YNW Melly Retrial",
+    "link": "https://www.xxlmag.com/fredo-bang-challenges-court-order-testify-ynw-melly-trial/",
+    "summary": "Marcus Ingram/Getty Images/Jerritt Clark/Getty Images for 2wenty 2wenty Music",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Fredo Bang",
+      "YNW Melly"
+    ],
+    "published": "2026-12-23T19:41:41+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "c37bf61e2b420153",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies”",
+    "link": "https://consequence.net/2026/12/avengers-doomsday-joe-russo-kids-movies/",
+    "summary": "Joe Russo does say he's glad adults watch the billion-dollar-earning comic book blockbusters. Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies” Liz Shannon Miller",
+    "full_text": false,
+    "categories": [
+      "TV & Movie News",
+      "News",
+      "TV & Movies",
+      "Avengers: Doomsday",
+      "Joe Russo",
+      "Marvel Cinematic Universe",
+      "Quoteworthy"
+    ],
+    "published": "2026-12-23T19:16:27+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "92113c8145dff332",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Pooh Shiesty’s Gucci Mane Kidnapping Case Gets New Trial Date",
+    "link": "https://www.xxlmag.com/pooh-shiesty-gucci-mane-kidnapping-case-new-trial-date/",
+    "summary": "artisteer/iStock/Getty Images Plus/Paras Griffin/Getty Images/Kaufman County Jail",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Gucci Mane",
+      "Pooh Shiesty"
+    ],
+    "published": "2026-12-23T17:56:44+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "6f9a5369d1774ed5",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Sondre Lerche – “drop dead” (Olivia Rodrigo Cover)",
+    "link": "https://stereogum.com/2639964/sondre-lerche-drop-dead-olivia-rodrigo-cover/music/",
+    "summary": "The post Sondre Lerche – “drop dead” (Olivia Rodrigo Cover) appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Olivia Rodrigo",
+      "Sondre Lerche",
+      "The Blue Nile"
+    ],
+    "published": "2026-12-23T17:27:29+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "4c766553cc894246",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Justin Timberlake says he “felt like a piece of shit” after DWI arrest",
+    "link": "https://www.nme.com/news/music/justin-timberlake-says-he-felt-like-a-piece-of-shit-after-dwi-arrest-3979822",
+    "summary": "He likened his decision to stop drinking to a \"breakup\", saying: \"I think this is a good one\" The post Justin Timberlake says he “felt like a piece of shit” after DWI arrest appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Pop"
+    ],
+    "published": "2026-12-23T17:05:16+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "c9157c8c1601ea92",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Hip-Hop Artists We Lost in 2026",
+    "link": "https://www.xxlmag.com/hip-hop-artists-lost-2026/",
+    "summary": "Stock photo/Getty Images/ Prince Williams/WireImage/ Marcus Ingram/Getty Images (3)/ Lil Poppa/YouTube",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Afrika Bambaataa",
+      "Alley Boy",
+      "Bigga Rankin",
+      "BloodHound Q50",
+      "DJ Michael \"5000\" Watts",
+      "Feature",
+      "Galleries",
+      "Gallery",
+      "john forte",
+      "Lil Poppa",
+      "Lord Sear",
+      "promo",
+      "Rob Base",
+      "Tay Keith",
+      "The Pack",
+      "Tragedy Khadafi",
+      "Vinny Cha$e",
+      "Vinny Chase",
+      "Young L"
+    ],
+    "published": "2026-12-23T16:38:51+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "4d45ed3bd3a5c03b",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Bam Margera Blew More Than Twice the Legal Limit After DUI Arrest, Police Say",
+    "link": "https://consequence.net/2026/12/bam-margera-arrested-felony-dui-florida/",
+    "summary": "He registered blood alcohol levels of 0.184 and 0.172 after being arrested in Florida, more than double the legal limit of 0.08 Bam Margera Blew More Than Twice the Legal Limit After DUI Arrest, Police Say Eddie Fu",
+    "full_text": false,
+    "categories": [
+      "Pop Culture News",
+      "News",
+      "Pop Culture",
+      "Bam Margera",
+      "Legal news"
+    ],
+    "published": "2026-12-23T16:34:36+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "7b70ed1937951482",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Queensbridge Rapper Tragedy Khadafi Dead At 55",
+    "link": "https://stereogum.com/2639784/queensbridge-rapper-tragedy-khadafi-dead-at-55/news/",
+    "summary": "The post Queensbridge Rapper Tragedy Khadafi Dead At 55 appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Intelligent Hoodlum",
+      "Juice Crew",
+      "Percy Lee Chapman",
+      "Tragedy Khadafi"
+    ],
+    "published": "2026-12-23T16:32:07+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "dc6691ac9598ded9",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Sexyy Red Reveals She Was a Victim of Domestic Violence",
+    "link": "https://www.xxlmag.com/sexyy-red-domestic-violence-victim/",
+    "summary": "David Becker/Getty Images",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Sexyy Red"
+    ],
+    "published": "2026-12-23T16:24:47+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "bfe0238f0164dd4b",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Phil Lesh’s Son Is Finding New Life in the Grateful Dead’s Forgotten Songs",
+    "link": "https://www.rollingstone.com/music/music-features/grahame-lesh-interview-grateful-dead-lost-songs-phil-lesh-1235681720/",
+    "summary": "Grahame Lesh talks about his musical education, his father’s singular approach to the bass, and why the band’s repertoire still has room to grow",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Dead and Company",
+      "Grahame Lesh",
+      "Gram Parsons",
+      "Grateful Dead",
+      "Jerry Garcia",
+      "John Mayer",
+      "Neal Casal",
+      "Phil Lesh"
+    ],
+    "published": "2026-12-23T16:00:00+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "d673843610a98c66",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Brandi Carlile and Emmylou Harris Demolish Myths About Women’s Shelf Life in Music",
+    "link": "https://www.rollingstone.com/music/music-country/brandi-carlile-emmylou-harris-interview-podcast-1235682484/",
+    "summary": "“I think my record company felt like I was too old at 40,” Harris tells Carlile in a live conversation about creativity, collaboration, and aging gracefully",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Country",
+      "Brandi Carlile",
+      "Emmylou Harris",
+      "Nashville Now"
+    ],
+    "published": "2026-12-23T15:53:50+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "5d7079f91c5cd018",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Clint Eastwood, 1930 – 2026: One of Hollywood’s most iconic figures, both behind and in front of the camera",
+    "link": "https://www.nme.com/features/film-features/clint-eastwood-obituary-1930-2026-3979810",
+    "summary": "NME remembers one of cinema’s all-time greats, who had an impressive 70-year career The post Clint Eastwood, 1930 – 2026: One of Hollywood’s most iconic figures, both behind and in front of the camera appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Features",
+      "Film Features"
+    ],
+    "published": "2026-12-23T15:52:33+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "026f67df55b78bc2",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Wham! lead in race for 2026 UK Christmas Number One – see all the contenders",
+    "link": "https://www.nme.com/news/music/wham-lead-in-race-for-2026-uk-christmas-number-one-see-all-the-contenders-3979795",
+    "summary": "'Last Christmas' is on course to make history by hitting the festive top spot for a third time The post Wham! lead in race for 2026 UK Christmas Number One – see all the contenders appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Christmas"
+    ],
+    "published": "2026-12-23T15:49:27+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "cdd3f485cc6616ed",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Obsession Director Curry Barker Unveils Trailer for Next Movie Anything But Ghosts: Watch",
+    "link": "https://consequence.net/2026/12/anything-but-ghosts-trailer-curry-barker/",
+    "summary": "Barker will direct and star in his second feature-length film, out in theaters on May 7th, 2027. Obsession Director Curry Barker Unveils Trailer for Next Movie Anything But Ghosts: Watch Eddie Fu",
+    "full_text": false,
+    "categories": [
+      "TV & Movie News",
+      "News",
+      "TV & Movies",
+      "Aaron Paul",
+      "David Harbour",
+      "Horror",
+      "Trailer"
+    ],
+    "published": "2026-12-23T15:19:59+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "00e6b94acb92aca9",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘Werwulf’ review: Robert Eggers’ brutal horror will leave you howling in terror",
+    "link": "https://www.nme.com/reviews/film-reviews/werwulf-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-3979789",
+    "summary": "Aaron Taylor-Johnson and Lily-Rose Depp star in one of the best – and most disturbing – werewolf movies ever The post ‘Werwulf’ review: Robert Eggers’ brutal horror will leave you howling in terror appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Film Reviews",
+      "Reviews",
+      "Horror"
+    ],
+    "published": "2026-12-23T15:00:50+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "dce33abd37c0d331",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Counting Crows’ Adam Duritz Goes Deep on Making ‘A Long December’",
+    "link": "https://www.rollingstone.com/music/music-features/counting-crows-adam-duritz-making-a-long-december-1235681685/",
+    "summary": "Counting Crows frontman Duritz explains how he wrote his band’s most beloved song — and talks about the other seasonal classics he loves",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Adam Duritz",
+      "Christmas",
+      "Counting Crows",
+      "holidays"
+    ],
+    "published": "2026-12-23T15:00:00+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "575332904c7f8520",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Blue Nile Co-Founder Robert Bell Dead At 74",
+    "link": "https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/",
+    "summary": "The post The Blue Nile Co-Founder Robert Bell Dead At 74 appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Robert Bell",
+      "The Blue Nile"
+    ],
+    "published": "2026-12-23T14:52:49+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "8dff7c30171ae1d1",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Robert Bell, founding member of The Blue Nile, dies aged 74",
+    "link": "https://www.nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+    "summary": "Tributes have been paid to the bassist and co-songwriter, who helped shape the sound of the revered Scottish band The post Robert Bell, founding member of The Blue Nile, dies aged 74 appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "..",
+      "Indie"
+    ],
+    "published": "2026-12-23T14:36:20+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "a14e1bd5d04a36f1",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Remi Wolf Was a ‘Raw Nerve’ While Making ‘Mud.’ Her Honesty Resonated",
+    "link": "https://www.rollingstone.com/music/music-features/remi-wolf-mud-grammy-nomination-tour-sobriety-1235681502/",
+    "summary": "One of music's true originals goes deep on the messy road to her latest LP, getting that Best New Artist nomination, and the importance of “SpongeBob ascension\"",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Remi Wolf"
+    ],
+    "published": "2026-12-23T14:00:00+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "3b3254dae0f94147",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Tragedy Khadafi dies at 55",
+    "link": "https://theneedledrop.com/news/tragedy-khadafi-dies-at-55/",
+    "summary": "Khadafi would release his debut solo self titled album as Intelligent Hoodlum in 1990.",
+    "full_text": false,
+    "categories": [
+      "News",
+      "tragedy khadafi"
+    ],
+    "published": "2026-12-23T13:34:48+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
+    "id": "a15d152ecf3085aa",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+    "link": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
+    "summary": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
+    "full_text": false,
+    "categories": [
+      "News"
+    ],
+    "published": "2026-12-23T12:25:25+00:00",
+    "collected": "2026-12-24T08:07:05.388018+00:00"
+  },
+  {
     "id": "cf8b92111e3bf5b8",
     "source": "NME",
     "source_type": "news",
@@ -34360,1734 +35151,5 @@
     ],
     "published": "2026-11-24T12:49:02+00:00",
     "collected": "2026-11-25T02:48:17.363700+00:00"
-  },
-  {
-    "id": "274ba1e0a74475e8",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Fly 1111",
-    "link": "https://pitchfork.com/reviews/albums/emma-ogier-fly-1111/",
-    "summary": "The Texas singer-songwriter’s debut channels a cool-girl-next-door vibe and a twangy alt-pop sound. At her best, she sounds wise beyond her years, with a knack for hooks and a literary imagination.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-24T05:01:00+00:00",
-    "collected": "2026-11-25T02:48:17.363700+00:00"
-  },
-  {
-    "id": "321dd6e472c88144",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "American Bully XL",
-    "link": "https://pitchfork.com/reviews/albums/font-american-bully-xl/",
-    "summary": "On its second album, the Texas quartet runs classic country influences through blasts of distortion, pairing its noisy palette with newly confessional lyrics.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-24T05:00:00+00:00",
-    "collected": "2026-11-25T02:48:17.363700+00:00"
-  },
-  {
-    "id": "a5be13d7ac526645",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bob Seger and the Silver Bullet Band Bassist Chris Campbell Dead at 78",
-    "link": "https://www.rollingstone.com/music/music-news/bob-seger-silver-bullet-band-bassist-chris-campbell-dead-1235662929/",
-    "summary": "He spent 50 years playing alongside Seger and appears on \"Turn the Page,\" \"Night Moves,\" \"Rock and Roll Never Forgets,\" \"Still the Same,\" \"Hollywood Nights,\" and \"Against the Wind\"",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Bob Seger & the Silver Bullet Band",
-      "obit",
-      "Obituary"
-    ],
-    "published": "2026-11-24T01:11:22+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "23ebf2c191354ff0",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "See the Sasha & Digweed Poster That Sold for $21,500 at Auction",
-    "link": "https://www.billboard.com/music/music-news/sasha-digweed-poster-sold-21500-auction-photo-1236388407/",
-    "summary": "The poster for the duo's 1994 mix album Renaissance: The Mix Collection was originally created as a temporary ad.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Dance",
-      "genre dance"
-    ],
-    "published": "2026-11-24T00:41:55+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "c2d03fc76eccc5e3",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Robert Glasper on the State of R&B, Kendrick Lamar’s ‘To Pimp a Butterfly’ & Why ‘AI Can’t Copy This’",
-    "link": "https://www.billboard.com/music/rb-hip-hop/robert-glasper-interview-rb-kendrick-lamar-ai-1236388434/",
-    "summary": "The five-time Grammy-winning musician also discusses jazz's influence on hip-hop, scoring upcoming films & helping shape the next generation of Blue Note Records.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre hiphop",
-      "genre rb",
-      "Jazz",
-      "Music News"
-    ],
-    "published": "2026-11-24T00:39:19+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "43838c862408cee3",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jagged Edge Member Brandon Casey Sued by Woman Claiming Child Rape",
-    "link": "https://www.billboard.com/pro/jagged-edge-brandon-casey-lawsuit-child-rape/",
-    "summary": "The woman also alleges she wrote the R&B group’s hit song “Walked Outta Heaven” at age six. Casey \"flatly rejects the untrue allegations.\"",
-    "full_text": false,
-    "categories": [
-      "Business",
-      "Legal News",
-      "genre rb",
-      "lawsuit",
-      "Legal",
-      "nsfs",
-      "R&B"
-    ],
-    "published": "2026-11-24T00:23:25+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "aff55a6c908bf1c9",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jay-Z’s 2027 Super Bowl Halftime Show Coming to IMAX Theaters",
-    "link": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-imax-theaters-2027-1236388294/",
-    "summary": "Get your popcorn ready.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre hiphop",
-      "Music News"
-    ],
-    "published": "2026-11-24T00:19:39+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "b8bd071693c4f17f",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Stevie Wonder Addresses Conspiracy Theories About His Blindness: ‘Get in the Car With Me & We’ll See’",
-    "link": "https://www.billboard.com/music/rb-hip-hop/stevie-wonder-conspiracy-theories-blindness-comments-1236388335/",
-    "summary": "The legendary singer is in on the joke and has been for quite some time.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre rb",
-      "Music News"
-    ],
-    "published": "2026-11-24T00:16:05+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "508f339c8327aa58",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "2 Chainz Survives Terrifying Car Accident in Custom Cybertruck",
-    "link": "https://www.xxlmag.com/2-chainz-survives-car-accident-cybertruck/",
-    "summary": "Kevin C. Cox/Getty Images/2chainz/Instagram",
-    "full_text": false,
-    "categories": [
-      "News",
-      "2 Chainz"
-    ],
-    "published": "2026-11-23T23:51:14+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "1d26ca3c9c7a7225",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Do You Have What It Takes?’: KATSEYE Appears in Trailer for K-Pop Film Inspired by Their Experience",
-    "link": "https://www.billboard.com/music/music-news/katseye-makes-fitting-cameo-k-pop-the-debut-trailer-watch-1236388290/",
-    "summary": "K-Pop: The Debut follows a televised competition series aiming to form the next global girl group.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre kpop",
-      "TV / Film"
-    ],
-    "published": "2026-11-23T23:24:12+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "17b87cd57288931f",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mary J. Blige’s ‘Real Love’ Did Not Infringe on ‘Impeach the President,’ Appeals Court Rules",
-    "link": "https://www.rollingstone.com/music/music-news/mary-j-blige-real-love-impeach-the-president-appeals-ruling-1235663099/",
-    "summary": "“The works as a whole are distinct,” the three-judge panel found",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "controversy",
-      "courts and crime",
-      "Mary J. Blige",
-      "Universal Music Publishing Group"
-    ],
-    "published": "2026-11-23T23:18:01+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "043811b5e69b7359",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Every Track From ‘Grand Theft Auto VI: The Album’ Ranked — Now Including the Deluxe Bonus Tracks",
-    "link": "https://www.billboard.com/lists/grand-theft-auto-vi-the-album-songs-ranked/",
-    "summary": "GTA 's accompanying soundtrack arrived 24 hours after the long-anticipated Rockstar video game — and they didn't waste time releasing the deluxe edition days later.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Pop",
-      "gaming",
-      "genre hiphop",
-      "genre latin",
-      "genre pop",
-      "Music News"
-    ],
-    "published": "2026-11-23T23:10:00+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "6a92c8a4601d8d64",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Nick Cave & The Bad Seeds Unearth Feral 1986 Live Footage for Your Funeral… My Trial’s 40th Anniversary: Stream",
-    "link": "https://consequence.net/2026/11/nick-cave-bad-seeds-1986-live-footage-your-funeral-my-trial/",
-    "summary": "The 10-song VHS set captures Cave and the Bad Seeds in a haze of leather, sweat, cigarette smoke, howls, and early-career chaos. Nick Cave & The Bad Seeds Unearth Feral 1986 Live Footage for Your Funeral… My Trial’s 40th Anniversary: Stream Alex Krinsky",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "New Music Releases",
-      "News",
-      "Alternative Rock",
-      "Rock",
-      "Singer-Songwriter"
-    ],
-    "published": "2026-11-23T22:38:37+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "b2749eaf8526faeb",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Here’s How to Save 50% Off HBO Max Annual Streaming Subscription",
-    "link": "https://www.billboard.com/culture/product-recommendations/hbo-max-2026-streaming-deals-black-friday-online-1236387950/",
-    "summary": "For Black Friday, get HBO Max for check to watch The Pitt , House of the Dragon , Euphoria , The Last of Us and original music programming.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "black friday",
-      "Deals",
-      "hbo max",
-      "NOADS",
-      "streaming",
-      "streaming deals"
-    ],
-    "published": "2026-11-23T22:36:00+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "8eb5485196120336",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Burning Man CEO Marian Goodell to Exit: ‘I’m Not Tired, I’m Not Done — I’m Ready to Be a Mentor’",
-    "link": "https://www.billboard.com/pro/burning-man-ceo-marian-goodell-exit-interview/",
-    "summary": "Burning Man’s CEO since 2013, Goodell will remain in the role during the search for a new leader and keep her seat on the Burning Man board.",
-    "full_text": false,
-    "categories": [
-      "Business",
-      "Business News",
-      "billboard green",
-      "Burning Man",
-      "Live",
-      "Music News"
-    ],
-    "published": "2026-11-23T22:31:04+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "9f8b82a874845ae2",
-    "source": "The Needle Drop (YouTube)",
-    "source_type": "video",
-    "weight": 1.0,
-    "title": "Odor Eater - But for Who? ALBUM REVIEW",
-    "link": "https://www.youtube.com/watch?v=EhCtDveJFOg",
-    "summary": "Listen: https://odoreater.bandcamp.com/album/but-for-who A very fun minimal wave throwback. Other reviews: https://www.youtube.com/playlist?list=PLP4CSgl7K7orSnEBkcBRqI5fDgKSs5c8o =================================== Subscribe: http://bit.ly/1pBqGCN Patreon: https://www.patreon.com/theneedledrop Official site: http://theneedledrop.com Twitter: http://twitter.com/theneedledrop Instagram: https://www.instagram.com/afantano TikTok: https://www.tiktok.com/@theneedletok TND Twitch: https://www.twitch.tv/theneedledrop Videos edited by Jeremy and Anthony / posted by austen =================================== FAV TRACKS: BOA CONSTRICTOR, BUT FOR WHO?, NIGHTCALLER, HOTWIRED, PINOCCHIO, ISHMAEL ODOR EATER - BUT FOR WHO? / 2026 / FEEL IT / MINIMAL WAVE, SYNTH PUNK, ZOLO 7/10 Y'all know this is just my opinion, right?",
-    "full_text": false,
-    "categories": [],
-    "published": "2026-11-23T22:13:28+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "72957244f4f383e4",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Two of David Lee Roth’s Drummers Take on Van Halen’s “Jump” for Drumeo: Watch",
-    "link": "https://consequence.net/2026/11/two-former-david-lee-roth-drummers-jump-drumeo/",
-    "summary": "Gregg Bissonette and Korn's Ray Luzier, both former David Lee Roth drummers, each played their versions of the iconic rock track. Two of David Lee Roth’s Drummers Take on Van Halen’s “Jump” for Drumeo: Watch Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music News",
-      "News",
-      "Classic Rock",
-      "Drumeo",
-      "Hard Rock"
-    ],
-    "published": "2026-11-23T22:07:21+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "5eea7d3d44c71ee6",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Slayyyter, Charli XCX Added As Final SNL Musical Guests Of 2026",
-    "link": "https://stereogum.com/2520410/slayyyter-charli-xcx-added-as-final-snl-musical-guests-of-2026/news/",
-    "summary": "The post Slayyyter, Charli XCX Added As Final <em>SNL</em> Musical Guests Of 2026 appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Amanda Seyfried",
-      "Charli XCX",
-      "Don Toliver",
-      "Robert De Niro",
-      "Saturday Night Live",
-      "Slayyyter",
-      "Timothée Chalamet"
-    ],
-    "published": "2026-11-23T21:52:17+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "a164ec1c275467c5",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Sleeper Hit Support Group: \"God I'm Just Grateful\" by Elevation Worship",
-    "link": "https://theneedledrop.com/editors-choice/sleeper-hit-support-group-god-im-just-grateful-by-elevation-worship/",
-    "summary": "Elevation Worship are like Broken Social scene but if Toronto was actually just a megachurch in North Carolina",
-    "full_text": false,
-    "categories": [
-      "Editorial",
-      "Editor's Choice",
-      "sleeper hit support group"
-    ],
-    "published": "2026-11-23T21:32:39+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "9d3ee382d8658f05",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Adéla Announces 2027 World Tour",
-    "link": "https://pitchfork.com/story/adela-announces-2027-world-tour/",
-    "summary": "It runs nearly every single night from January to April",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-23T21:23:36+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "064b95ca2ff41340",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "SNL Sets New Episodes with Timothée Chalamet, Charli xcx, and Slayyyter",
-    "link": "https://consequence.net/2026/11/snl-christmas-episode-timothee-chalamet-charli-xcx/",
-    "summary": "Upcoming episodes will also feature Robert De Niro, Amanda Seyfried, and Don Toliver. SNL Sets New Episodes with Timothée Chalamet, Charli xcx, and Slayyyter Alex Young",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "Music",
-      "Music News",
-      "News",
-      "TV & Movie News",
-      "TV & Movies",
-      "Saturday Night Live",
-      "Timothée Chalamet"
-    ],
-    "published": "2026-11-23T21:00:08+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "6e218ab874189cec",
-    "source": "Pitchfork (track reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "“Kamikazi”",
-    "link": "https://pitchfork.com/reviews/tracks/dangelo-kamikazi/",
-    "summary": "“Kamikazi,” a funky single reminiscent of Black Messiah, is the songwriter’s first official posthumous release.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Tracks"
-    ],
-    "published": "2026-11-23T20:53:31+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "b31a55435b571bff",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Courtney Love Praises Nirvana’s ‘Unsung Hero’ Tracy Marander Amid Cancer Battle",
-    "link": "https://www.rollingstone.com/music/music-news/courtney-love-tracy-marander-cancer-battle-1235662840/",
-    "summary": "The photographer behind Bleach 's album cover and pivotal early Nirvana supporter enters hospice care after four-year cancer battle",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Courtney Love",
-      "Kurt Cobain",
-      "Nirvana",
-      "Tracy Marander"
-    ],
-    "published": "2026-11-23T20:52:09+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "0a7e5327edda2ae4",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jaÿ-Z’s Super Bowl Halftime Show Will Be Shown in IMAX Theaters",
-    "link": "https://www.xxlmag.com/jay-z-superbowl-halftime-show-movie-theaters/",
-    "summary": "Apple Music/YouTube/Tero Vesalainen/iStock/Getty Images Plus",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Jay-Z"
-    ],
-    "published": "2026-11-23T20:49:20+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "ad358a8b5478f768",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rappers Who Have the Most Kids",
-    "link": "https://www.xxlmag.com/rappers-who-have-a-lot-of-kids/",
-    "summary": "Nosyrevy/Paras Griffin/Erin Chang/iStock/ISI Photos/Getty Images (3)/YoungBoy Never Broke Again/YouTube",
-    "full_text": false,
-    "categories": [
-      "News",
-      "21 Savage",
-      "Blueface",
-      "Boosie Badazz",
-      "Chief Keef",
-      "Dae Dae",
-      "Diddy",
-      "DMX",
-      "Dr. Dre",
-      "Eazy-E",
-      "Fetty Wap",
-      "Flavor Flav",
-      "Foogiano",
-      "Future",
-      "Galleries",
-      "Gallery",
-      "Jay Fizzle",
-      "Lil Durk",
-      "Loon",
-      "Master P",
-      "Max B",
-      "Moneybagg Yo",
-      "NBA YoungBoy",
-      "Nick Cannon",
-      "ODB",
-      "ol dirty bastard",
-      "peter gunz",
-      "Rev Run",
-      "Shawty Lo",
-      "T.I.",
-      "Tate Kobang",
-      "Young Thug",
-      "YoungBoy Never Broke Again",
-      "Yung Joc"
-    ],
-    "published": "2026-11-23T20:48:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "3f17e94023a90d78",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Metallica Bring the Heat to Mohegan Sun Arena for Final Show of 2026: Review, Photos, Video",
-    "link": "https://consequence.net/2026/11/metallica-mohegan-sun-arena-final-show-2026/",
-    "summary": "The legendary metal act helped celebrate the Connecticut arena's 25th anniversary. Metallica Bring the Heat to Mohegan Sun Arena for Final Show of 2026: Review, Photos, Video Spencer Kaufman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music Concerts",
-      "Concert Reviews",
-      "Heavy Consequence",
-      "Live",
-      "Music",
-      "Photo Galleries",
-      "Heavy Metal",
-      "Thrash Metal"
-    ],
-    "published": "2026-11-23T20:44:31+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "db438678177d7ce6",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Billy Corgan’s Supergroup Zwan to Reissue Debut Album With 19 Unreleased Tracks",
-    "link": "https://www.rollingstone.com/music/music-news/zwan-reissue-mary-star-of-the-sea-unreleased-music-1235662842/",
-    "summary": "Mary Star of the Sea will also return to streaming services, where it hasn’t been available for years",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Billy Corgan",
-      "jimmy chamberlin",
-      "Smashing Pumpkins",
-      "Zwan"
-    ],
-    "published": "2026-11-23T20:31:45+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "5c73ef933e0f8b7f",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Nicktoons Quietly Censors Two Jokes from Classic SpongeBob Episode",
-    "link": "https://consequence.net/2026/11/nicktoons-censors-spongebob-gary-takes-a-bath-jokes/",
-    "summary": "Fans quickly noticed the edits, especially given the show’s long history of cartoon explosions, including the bomb-pie plot of “Dying for Pie.” Nicktoons Quietly Censors Two Jokes from Classic SpongeBob Episode Alex Krinsky",
-    "full_text": false,
-    "categories": [
-      "TV & Movie News",
-      "News",
-      "TV & Movies",
-      "NickToons",
-      "SpongeBob Squarepants"
-    ],
-    "published": "2026-11-23T20:06:31+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "f50dad7ab11a5575",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Molly Santana Says Underground Rap Fans Don't Really Like Women",
-    "link": "https://www.xxlmag.com/molly-santana-underground-fans-dislike-women/",
-    "summary": "bootlegkev/YouTube",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Molly Santana"
-    ],
-    "published": "2026-11-23T20:03:48+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "edd9c12fe8c2a2fc",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "GTA 6 Players Are Learning the Hard Way Not to Steal Teslas",
-    "link": "https://consequence.net/2026/11/gta-6-steal-tesla-coil-car/",
-    "summary": "Each in-game Coil car comes with a brutal anti-theft security system. GTA 6 Players Are Learning the Hard Way Not to Steal Teslas Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "News",
-      "Pop Culture",
-      "Pop Culture News",
-      "Tech News",
-      "Grand Theft Auto",
-      "Tesla"
-    ],
-    "published": "2026-11-23T20:01:07+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "0a1c6038eba1bf1d",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Grand Theft Auto 6 Has a Super Mario Bros. Easter Egg – and You Have to Be High to Activate It",
-    "link": "https://consequence.net/2026/11/grand-theft-auto-vi-super-mario-bros-hats/",
-    "summary": "Players have unlocked some hidden clothing by first taking a big ol' rip and then climbing up some ruins. Grand Theft Auto 6 Has a Super Mario Bros. Easter Egg – and You Have to Be High to Activate It Ben Kaye",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "News",
-      "Pop Culture",
-      "Pop Culture News",
-      "Grand Theft Auto",
-      "Super Mario Bros.",
-      "Video Games"
-    ],
-    "published": "2026-11-23T19:59:44+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "16b26e76c69440d5",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Super Bowl LXI to Be Shown in IMAX Theaters",
-    "link": "https://consequence.net/2026/11/super-bowl-lxi-in-imax-theaters/",
-    "summary": "The game, set for February 14th, 2017, and featuring JAY-Z as its halftime performer, will also be broadcast on ESPN, ABC, and Univision, and stream on Disney+. Super Bowl LXI to Be Shown in IMAX Theaters Alex Young",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "News",
-      "TV & Movie News",
-      "TV & Movies",
-      "IMAX",
-      "Super Bowl"
-    ],
-    "published": "2026-11-23T19:15:30+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "9abaf62d1d0c255a",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Swae Lee Gets Hit With Beer While Performing at India Show",
-    "link": "https://www.xxlmag.com/swae-lee-india-beer-thrown-fan/",
-    "summary": "swaelee/Instagram/therickyway/Instagram",
-    "full_text": false,
-    "categories": [
-      "News",
-      "swae lee"
-    ],
-    "published": "2026-11-23T19:07:50+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "f51538ec926d1d86",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hear Clairo Cover MF Doom With El Michels Affair",
-    "link": "https://pitchfork.com/story/hear-clairo-cover-mf-doom-with-el-michels-affair/",
-    "summary": "Leon Michels & co. enlisted the singer-songwriter to recreate the hook on 2002’s “Lavender Buds”",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Audio"
-    ],
-    "published": "2026-11-23T19:03:40+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "762dbc7a5e83be21",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Clairo Covers Beloved MF Doom Song With El Michels Affair",
-    "link": "https://www.rollingstone.com/music/music-news/clairo-mf-doom-lavender-buds-cover-1235662772/",
-    "summary": "The singer-songwriter provided vocals to a rendition of Doom’s “Lavender Buds” which is available via 7-inch and Bandcamp",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Clairo",
-      "El Michels Affair",
-      "MF Doom"
-    ],
-    "published": "2026-11-23T18:47:53+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "9e070caf90cd9257",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Steven Spielberg to Direct a New Western Written by Paul Thomas Anderson That Sounds Rad as Hell",
-    "link": "https://consequence.net/2026/11/steven-spielberg-western-paul-thomas-anderson/",
-    "summary": "Jessie Buckley, Cillian Murphy, and Mark Rylance are set to star in the 2028 adaptation of The Heart in Winter. Steven Spielberg to Direct a New Western Written by Paul Thomas Anderson That Sounds Rad as Hell Liz Shannon Miller",
-    "full_text": false,
-    "categories": [
-      "TV & Movie News",
-      "News",
-      "TV & Movies",
-      "Cillian Murphy",
-      "Jessie Buckley",
-      "Paul Thomas Anderson",
-      "Steven Spielberg"
-    ],
-    "published": "2026-11-23T18:36:05+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "312574d76bd62436",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "You Can Buy AirPods Knockoffs in GTA 6 and Listen to the Radio on Foot",
-    "link": "https://consequence.net/2026/11/gta-6-earbuds-listen-to-radio/",
-    "summary": "You can also buy wireless headphones in the game. You Can Buy AirPods Knockoffs in GTA 6 and Listen to the Radio on Foot Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Tech News",
-      "News",
-      "Pop Culture",
-      "Pop Culture News",
-      "Grand Theft Auto",
-      "Video Games"
-    ],
-    "published": "2026-11-23T18:33:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "de7fee67a63161b1",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "GloRilla Addresses Rumored Beef With Megan Thee Stallion",
-    "link": "https://www.xxlmag.com/glorilla-addresses-megan-thee-stallion-beef/",
-    "summary": "Kevin Winter/Getty Images for iHeartRadio/Maya Dehlin/Getty Images",
-    "full_text": false,
-    "categories": [
-      "News",
-      "GloRilla",
-      "Megan Thee Stallion"
-    ],
-    "published": "2026-11-23T18:16:48+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "517f0381f54c93e5",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "El Michels Affair & Clairo – “Lavender Buds” (MF DOOM Cover)",
-    "link": "https://stereogum.com/2520307/el-michels-affair-clairo-lavender-buds-mf-doom-cover/music/",
-    "summary": "The post El Michels Affair & Clairo – “Lavender Buds” (MF DOOM Cover) appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Clairo",
-      "El Michels Affair",
-      "MF Doom"
-    ],
-    "published": "2026-11-23T18:09:09+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "06e5088008444f5c",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Phoebe Bridgers Sets More Planetarium Listening Parties for Lost Weekend",
-    "link": "https://pitchfork.com/story/phoebe-bridgers-sets-more-planetarium-listening-parties-for-lost-weekend/",
-    "summary": "Stargazers of North America, Europe, and Australasia, unite",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-23T18:07:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "6d000ded01043f36",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Zwan, Billy Corgan and Jimmy Chamberlin’s Short-Lived Supergroup, Announce Deluxe Reissue of 2003 Album Mary Star of the Sea",
-    "link": "https://consequence.net/2026/11/zwan-mary-star-of-the-sea-deluxe-reissue-billy-corgan-jimmy-chamberlin-supergroup/",
-    "summary": "The group have also shared a previously unheard track, \"The Empty Sea.\" Zwan, Billy Corgan and Jimmy Chamberlin’s Short-Lived Supergroup, Announce Deluxe Reissue of 2003 Album Mary Star of the Sea Paolo Ragusa",
-    "full_text": false,
-    "categories": [
-      "New Music Releases",
-      "Music",
-      "Music News",
-      "News",
-      "Alternative Rock",
-      "Reissue",
-      "Rock",
-      "Vinyl"
-    ],
-    "published": "2026-11-23T17:55:14+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "fc5b9a5c43f9d326",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Soundwalk Collective With Patti Smith – “Cry Of The Lost”",
-    "link": "https://stereogum.com/2520300/soundwalk-collective-with-patti-smith-cry-of-the-lost/music/",
-    "summary": "The post Soundwalk Collective With Patti Smith – “Cry Of The Lost” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Patti Smith",
-      "Soundwalk Collective"
-    ],
-    "published": "2026-11-23T17:52:13+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "5bff45d66decd98b",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "D’Angelo, Belle and Sebastian, and More: This Week’s Pitchfork Selects Playlist",
-    "link": "https://pitchfork.com/story/dangelo-belle-and-sebastian-and-more-this-weeks-pitchfork-selects-playlist/",
-    "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Pitchfork",
-      "Pitchfork Selects",
-      "Staff Picks"
-    ],
-    "published": "2026-11-23T17:50:53+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "23eb4fd783dc56c9",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "A Convo Between Fivio Foreign & Kirk Franklin About Christianity",
-    "link": "https://www.xxlmag.com/fivio-foreign-kirk-franklin-interview-christianity/",
-    "summary": "XXL",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Videos",
-      "Feature",
-      "Fivio Foreign",
-      "Kirk Franklin"
-    ],
-    "published": "2026-11-23T17:50:37+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "c21a0c2793c6a648",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Amy Lee on Evanescence’s Sanctuary, Fighting Manipulation, and 20 Years of The Open Door: Podcast",
-    "link": "https://consequence.net/2026/11/evanescence-amy-lee-sanctuary-the-open-door/",
-    "summary": "The frontwoman discusses finding hope in a fractured world, the grief behind her most personal songs, and why she’s finally ready to revisit some painful memories. Amy Lee on Evanescence’s Sanctuary, Fighting Manipulation, and 20 Years of The Open Door: Podcast Kyle Meredith",
-    "full_text": false,
-    "categories": [
-      "Kyle Meredith With... Podcast",
-      "Consequence Podcast Network",
-      "Music",
-      "Alternative Metal",
-      "Gothic Rock",
-      "Hard Rock"
-    ],
-    "published": "2026-11-23T17:45:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "10b73b7e2f280a5c",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Previously Unseen Footage of Led Zeppelin at Madison Square Garden Surfaces After 49 Years",
-    "link": "https://www.rollingstone.com/music/music-news/led-zeppelin-madison-square-garden-49-years-1235662709/",
-    "summary": "A 17-year-old fan sneaked a Super 8 camera into the New York arena in 1977 by stuffing it into his jacket, and Zeppelin fans worldwide owe him a debt of gratitude",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Led Zeppelin"
-    ],
-    "published": "2026-11-23T17:38:39+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "f30a7e0ef7ed7966",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Craig Wedren & Anna Waronker Announce Yellowjackets Final Season Soundtrack: Hear “Feed Someone”",
-    "link": "https://stereogum.com/2520293/craig-wedren-anna-waronker-announce-yellowjackets-final-season-soundtrack-hear-feed-someone/music/",
-    "summary": "The post Craig Wedren & Anna Waronker Announce <em>Yellowjackets</em> Final Season Soundtrack: Hear “Feed Someone” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Anna Waronker",
-      "Craig Wedren",
-      "Shudder To Think",
-      "That Dog.",
-      "Yellowjackets"
-    ],
-    "published": "2026-11-23T17:33:08+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "4f783a2e7d389747",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "RUSH’s Geddy Lee Dismisses Claim “Woke Agenda” Affected Drummer Choice",
-    "link": "https://consequence.net/2026/11/rush-geddy-lee-dismisses-woke-agenda-claims-new-drummer/",
-    "summary": "Geddy Lee dismisses the claim that the hiring of Anika Nilles was driven by a \"woke agenda\" rather than her universally lauded playing. RUSH’s Geddy Lee Dismisses Claim “Woke Agenda” Affected Drummer Choice Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music News",
-      "News",
-      "Classic Rock",
-      "Hard Rock",
-      "Progressive rock"
-    ],
-    "published": "2026-11-23T17:24:39+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "fc91452e00ac6003",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "D’Angelo’s ‘GTA VI’ Song ‘Kamikaze’ Released as Brother Teases Future Posthumous Songs",
-    "link": "https://www.rollingstone.com/music/music-news/dangelos-gta-vi-kamikaze-brother-new-music-1235662740/",
-    "summary": "“We look forward to sharing more of my brother’s legacy with you,” Luther Archer Jr. said",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "D'Angelo",
-      "Grand Theft Auto",
-      "Grand Theft Auto VI"
-    ],
-    "published": "2026-11-23T17:14:37+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "a822e5014c7d0da8",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Billy Corgan Announces Deluxe Zwan Reissue With Previously Unreleased Tracks",
-    "link": "https://stereogum.com/2520267/billy-corgan-announces-deluxe-zwan-reissue-with-previously-unreleased-tracks/music/",
-    "summary": "The post Billy Corgan Announces Deluxe Zwan Reissue With Previously Unreleased Tracks appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Billy Corgan",
-      "David Pajo",
-      "Jimmy Chamberlin",
-      "Matt Sweeney",
-      "Paz Lenchantin",
-      "Smashing Pumpkins",
-      "Zwan"
-    ],
-    "published": "2026-11-23T17:06:59+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "6a12cc9b5db70a4d",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Focker-In-Law’ review: Even Ariana Grande’s comedy chops can’t save this legacy sequel",
-    "link": "https://www.nme.com/reviews/film-reviews/focker-in-law-review-ariana-grande-ben-stiller-rober-de-niro-3976765",
-    "summary": "A quarter of a century after their first encounter, Ben Stiller’s Greg Focker once again clashes with Robert De Niro’s patriarch Jack Byrnes The post ‘Focker-In-Law’ review: Even Ariana Grande’s comedy chops can’t save this legacy sequel appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Film Reviews",
-      "Reviews"
-    ],
-    "published": "2026-11-23T17:03:51+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "f23b68e7220c0941",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "ADÉLA announces new North American tour",
-    "link": "https://theneedledrop.com/news/adela-announces-new-north-american-tour/",
-    "summary": "The mini tour will start at Coachella and end in Toronto.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "adela"
-    ],
-    "published": "2026-11-23T16:56:55+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "accbedde6065739c",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Travis Scott, Slayyyter, the Dare Feature on Deluxe GTA VI Soundtrack",
-    "link": "https://pitchfork.com/story/travis-scott-slayyyter-the-dare-feature-on-deluxe-gta-vi-soundtrack/",
-    "summary": "The new version features 23 more songs, including contributions from Overmono and 21 Savage",
-    "full_text": false,
-    "categories": [
-      "News",
-      "New Releases",
-      "Audio"
-    ],
-    "published": "2026-11-23T16:54:39+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "f7122be40ec5e583",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "FKA Twigs and Patti Smith added to Gasometer grand opening as we go inside the “new cultural landmark for Northern Europe”",
-    "link": "https://www.nme.com/news/music/gasometer-stockholm-new-venue-interview-opening-tickets-gig-plans-3976585",
-    "summary": "Ahead of Gasometer's ambitious inaugural performances in March 2027, NME takes a look around the new state-of-the-art renovated gig destination that offers many \"historic moments\" to come The post FKA Twigs and Patti Smith added to Gasometer grand opening as we go inside the “new cultural landmark for Northern Europe” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Pop",
-      "Rock"
-    ],
-    "published": "2026-11-23T16:37:17+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "88c60e1f221c439f",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "AC/DC, Blondie and Kylie Minogue lead tributes after beloved music promoter Molly Meldrum dies, aged 83",
-    "link": "https://www.nme.com/news/music/ac-dc-blondie-and-kylie-minogue-lead-tributes-after-beloved-music-promoter-molly-meldrum-dies-aged-83-3976776",
-    "summary": "\"He shaped not only the sound of a nation but also the dreams of generations who grew up with his voice guiding them\" The post AC/DC, Blondie and Kylie Minogue lead tributes after beloved music promoter Molly Meldrum dies, aged 83 appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "..",
-      "Pop"
-    ],
-    "published": "2026-11-23T16:36:45+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "4a3fb64bfde9148e",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "More Than 12,000 Fans Evacuated From Don Toliver’s U.K. Concert",
-    "link": "https://www.xxlmag.com/don-toliver-manchester-show-evacuated-tear-gas/",
-    "summary": "Ryan Jenkinson/Getty Images/Paras Griffin/Getty Images for BET",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Don Toliver"
-    ],
-    "published": "2026-11-23T16:35:39+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "29a0a5acb1e99b7e",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Fontaines D.C. Dedicate “I Love You” To Liam Gallagher After He Dissed Them, Singer Responds",
-    "link": "https://stereogum.com/2520257/fontaines-d-c-dedicate-i-love-you-to-liam-gallagher-after-he-dissed-them-singer-responds/news/",
-    "summary": "The post Fontaines D.C. Dedicate “I Love You” To Liam Gallagher After He Dissed Them, Singer Responds appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Fontaines D.C.",
-      "Liam Gallagher",
-      "Oasis"
-    ],
-    "published": "2026-11-23T16:34:12+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "48c308fa3b1b09c1",
-    "source": "Slant (music)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Justin Timberlake Faces Tough Questions in Trailer for Apple TV Docuseries ‘Timberlake’",
-    "link": "https://www.slantmagazine.com/news/justin-timberlake-docuseries-trailer-apple-tv/",
-    "summary": "The four-part series revisits Britney Spears, the Super Bowl, and his 2024 arrest. The post Justin Timberlake Faces Tough Questions in Trailer for Apple TV Docuseries ‘Timberlake’ appeared first on Slant Magazine .",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "News",
-      "TV",
-      "Fisher Stevens",
-      "Justin Timberlake"
-    ],
-    "published": "2026-11-23T16:31:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "1422faa2d33f0c78",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Justin Timberlake Will Open Up About Highs and Lows of Stardom on Four-Part Documentary",
-    "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-apple-tv-documentary-1235662641/",
-    "summary": "First two parts of Timberlake premiere on Apple TV on Dec. 11, with trailer out now",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Apple TV",
-      "Apple TV+",
-      "Justin Timberlake"
-    ],
-    "published": "2026-11-23T16:28:32+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "2f2d6165c7e4fc93",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "&TEAM Joins SANTOS BRAVOS for ‘ORIGAMI’",
-    "link": "https://www.udiscovermusic.com/news/santos-bravos-origami/",
-    "summary": "The single, produced by “hitman” Bang and Julia Lewis, is accompanied by a video set in Mexico.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "ACRUX",
-      "Homepage Featured",
-      "HYBE",
-      "K-pop",
-      "Latin",
-      "Music Videos",
-      "ORIGAMI",
-      "Pop",
-      "SANTOS BRAVOS",
-      "Team"
-    ],
-    "published": "2026-11-23T16:19:00+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "89f5d6fea43daabc",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Yuja Wang Announces Live Prokofiev and Bartók Concertos",
-    "link": "https://www.udiscovermusic.com/news/yuja-wang-prokofiev-bartok-piano-concertos/",
-    "summary": "The recordings capture Wang’s 2015 Berlin debut and a 2017 performance with Simon Rattle in Asia.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Bartók’s Second Piano Concerto",
-      "Berliner Philharmoniker",
-      "Classical",
-      "Classical News",
-      "Deutsche Grammophon",
-      "Homepage Featured",
-      "Live Music",
-      "Paavo Järvi",
-      "Prokofiev’s Second Piano Concerto",
-      "Simon Rattle",
-      "Vinyl",
-      "Yuja Wang"
-    ],
-    "published": "2026-11-23T16:13:29+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "87530eac0c9a7db8",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lauren Spencer Smith Turns Holiday Memories Into ‘Birthdays & Christmas’",
-    "link": "https://www.udiscovermusic.com/news/lauren-spencer-smith-birthdays-christmas/",
-    "summary": "The singer says the song draws on her relationship with her father and the memories tied to holidays.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Birthdays and Christmas",
-      "Homepage Featured",
-      "Lauren Spencer Smith",
-      "New Music",
-      "Pop"
-    ],
-    "published": "2026-11-23T16:10:54+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "37bb34da11f13a0a",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Taylor Swift Surprise Brenda Lee With ‘Rockin’ Around the Christmas Tree’ Honor",
-    "link": "https://www.rollingstone.com/music/music-country/taylor-swift-rockin-around-the-christmas-tree-brenda-lee-1235662663/",
-    "summary": "Lee’s 1958 chestnut is one of just two Christmas songs to ever be certified Diamond",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Country",
-      "Brenda Lee",
-      "Taylor Swift"
-    ],
-    "published": "2026-11-23T16:10:30+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "ca72bdef15bf6263",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Steve Lacy Brought Out SZA, Childish Gambino, Tyler, The Creator & More In LA",
-    "link": "https://stereogum.com/2520245/steve-lacy-brought-out-sza-childish-gambino-tyler-the-creator-more-in-la/news/",
-    "summary": "The post Steve Lacy Brought Out SZA, Childish Gambino, Tyler, The Creator & More In LA appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Cecile Believe",
-      "Childish Gambino",
-      "Fousheé",
-      "Ravyn Lenae",
-      "Steve Lacy",
-      "Syd",
-      "SZA",
-      "The Internet",
-      "Thundercat",
-      "Tyler The Creator"
-    ],
-    "published": "2026-11-23T16:09:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "35e0602ce9c65c1d",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Drummer John Dolmayan Promises “Big Things” from System of a Down",
-    "link": "https://consequence.net/2026/11/john-dolmayan-big-things-system-of-a-down/",
-    "summary": "The drummer has grand plans for the band's future concerts. Drummer John Dolmayan Promises “Big Things” from System of a Down Spencer Kaufman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music News",
-      "News",
-      "Alternative Metal",
-      "Heavy Metal"
-    ],
-    "published": "2026-11-23T16:09:32+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "a1528b81f1400087",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Listen to Mergui’s New EP ‘Gut Feeling’",
-    "link": "https://www.udiscovermusic.com/news/mergui-gut-feeling-ep-out-now/",
-    "summary": "The five-song release moves from the rush of new attraction to the work of facing conflict together.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Gut Feeling",
-      "Homepage Featured",
-      "Jesse Shatkin",
-      "Mergui",
-      "Pop"
-    ],
-    "published": "2026-11-23T16:05:36+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "a131121829a8f049",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Portishead Reportedly Pull Music From Israeli Streaming Services",
-    "link": "https://pitchfork.com/story/portishead-reportedly-pull-music-from-israeli-streaming-services/",
-    "summary": "The band, long aligned with the Palestinian cause, has not commented on the removal",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Politics"
-    ],
-    "published": "2026-11-23T16:00:53+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "4011612964239e53",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Frankie Grande Joins Ben Plum on ‘Sunshine’",
-    "link": "https://www.udiscovermusic.com/news/ben-plum-frankie-grande-sunshine/",
-    "summary": "The collaboration began after Grande discovered Plum’s music online and reached out to praise his song “Boys Like You.”",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Ben Plum",
-      "Electronic",
-      "Frankie Grande",
-      "Homepage Featured"
-    ],
-    "published": "2026-11-23T15:58:41+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "fcf8dd6a4fa6cffc",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Confidence Man Releases ‘Active Scenes Vol Two’",
-    "link": "https://www.udiscovermusic.com/news/confidence-man-active-scenes-vol-two/",
-    "summary": "The second installment draws on the band's Active Scenes parties and includes remixes from The Trip and Ben Sterling.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Active Scenes",
-      "Active Scenes Vol Two",
-      "Ben Sterling",
-      "Confidence Man",
-      "Electronic",
-      "Ewan McVicar",
-      "Homepage Featured",
-      "Rhythm Is Dope",
-      "The Trip",
-      "Young London"
-    ],
-    "published": "2026-11-23T15:56:19+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "7bfc5ee74f8dfbe5",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Diana Krall Marks 25 Years of ‘The Look of Love’",
-    "link": "https://www.udiscovermusic.com/news/diana-krall-the-look-of-love-25th-anniversary-edition/",
-    "summary": "The expanded release adds a digital debut, a CD-exclusive live track and a numbered One-Step vinyl edition.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "25th Anniversary",
-      "Diana Krall",
-      "Homepage Featured",
-      "Jazz",
-      "Reissues",
-      "The Look Of Love",
-      "Verve Records",
-      "Vinyl"
-    ],
-    "published": "2026-11-23T15:53:34+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "9c4db42a51ccf932",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rema and Wizkid Join Forces on ‘Feel Alright’",
-    "link": "https://www.udiscovermusic.com/news/rema-wizkid-e-mortal-boy-ep/",
-    "summary": "The seven-track EP draws on Kompa, electronic and Caribbean influences.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "E-Mortal Boy",
-      "Feel Alright",
-      "Homepage Featured",
-      "Pop",
-      "Rema",
-      "Wizkid"
-    ],
-    "published": "2026-11-23T15:50:59+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "eb8a76b787b25c0c",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Nick Cave’s Raucous, Druggy Johnny Cash Cover Will Improve Your Day",
-    "link": "https://www.rollingstone.com/music/music-news/nick-cave-bob-dylan-johnny-cash-wanted-man-1986-concert-1235662612/",
-    "summary": "The Bad Seeds performed “Wanted Man” and other Cave classics at a 1986 gig that’s newly posted to YouTube",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Bob Dylan",
-      "Johnny Cash",
-      "Nick Cave",
-      "Nick Cave and the Bad Seeds"
-    ],
-    "published": "2026-11-23T15:49:44+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "ea430b48d87eb133",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hear FINNEAS’ Cover of Feist’s ‘My Moon My Man’",
-    "link": "https://www.udiscovermusic.com/news/finneas-my-moon-my-man-cover/",
-    "summary": "The cover, first released as an Amazon Music Original, followed a viral performance at the Canadian Songwriters Hall of Fame.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Canadian Songwriters Hall of Fame",
-      "Feist",
-      "Finneas",
-      "Homepage Featured",
-      "My Moon My Man",
-      "Pop",
-      "TikTok"
-    ],
-    "published": "2026-11-23T15:48:42+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "f040c7be714f753c",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "D’Angelo’s Previously Unheard GTA VI Song “Kamikazi” Hits Streaming Services",
-    "link": "https://stereogum.com/2520241/dangelos-previously-unheard-gta-vi-song-kamikazi-hits-streaming-services/music/",
-    "summary": "The post D’Angelo’s Previously Unheard <em>GTA VI</em> Song “Kamikazi” Hits Streaming Services appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "D'Angelo",
-      "Grand Theft Auto",
-      "Grand Theft Auto VI",
-      "James Gadson",
-      "Jermaine Holmes",
-      "June McDoom",
-      "KeiyaA",
-      "Nick Hakim",
-      "Slingbaum",
-      "Yussef Dayes"
-    ],
-    "published": "2026-11-23T15:48:01+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "6c23abf03ed428d5",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Paris Jackson Releases New Single ‘Albatross’",
-    "link": "https://www.udiscovermusic.com/news/paris-jackson-albatross/",
-    "summary": "The single follows her sophomore album and arrives ahead of a 2027 tour across North America and Europe.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Albatross",
-      "Alternative",
-      "Homepage Featured",
-      "paris jackson"
-    ],
-    "published": "2026-11-23T15:42:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "e42e12c8f3e007bf",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "December 10 Release First Co-Written Single ‘Everybody’s Leaving’",
-    "link": "https://www.udiscovermusic.com/news/december-10-everybodys-leaving/",
-    "summary": "The single is the seven-member group’s first release to include songwriting credits from within the band.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Captain Cuts",
-      "December 10",
-      "Everybody’s Leaving",
-      "Homepage Featured",
-      "Live Music",
-      "On Your Side",
-      "Pop"
-    ],
-    "published": "2026-11-23T15:40:33+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "04199c5a2bd41950",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Brenda Lee’s ‘Rockin’ Around The Christmas Tree’ Earns Diamond Certification",
-    "link": "https://www.udiscovermusic.com/news/brenda-lees-rockin-around-the-christmas-tree-diamond-certification/",
-    "summary": "Taylor Swift presented Lee with the plaque during a surprise visit in Nashville on November 16.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Brenda Lee",
-      "Classic Pop",
-      "Country",
-      "Holiday",
-      "Homepage Featured",
-      "Rockin' Around The Christmas Tree",
-      "Taylor Swift"
-    ],
-    "published": "2026-11-23T15:36:53+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "35f045087c65cf43",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Olivia Rodrigo Covers Another White Stripes Song At Third Man Records Pop-Up Show",
-    "link": "https://stereogum.com/2520238/olivia-rodrigo-covers-another-white-stripes-song-at-third-man-records-pop-up-show/news/",
-    "summary": "The post Olivia Rodrigo Covers Another White Stripes Song At Third Man Records Pop-Up Show appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Jack White",
-      "Olivia Rodrigo",
-      "The White Stripes"
-    ],
-    "published": "2026-11-23T15:30:12+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "e108c9199af9387a",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Blade Runner 2099’ review: a hollow retread of the cult dystopian classic",
-    "link": "https://www.nme.com/reviews/tv-reviews/blade-runner-2099-review-michelle-yeoh-hunter-schafer-amazon-prime-3976755",
-    "summary": "The eight-hour series fails to bring anything new to the slowly-expanding sci-fi franchise The post ‘Blade Runner 2099’ review: a hollow retread of the cult dystopian classic appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Reviews",
-      "TV Reviews"
-    ],
-    "published": "2026-11-23T15:28:26+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "2aa202c426567d24",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch The Trailer For Justin Timberlake’s Tell-All Documentary",
-    "link": "https://stereogum.com/2520225/watch-the-trailer-for-justin-timberlakes-tell-all-documentary/news/",
-    "summary": "The post Watch The Trailer For Justin Timberlake’s Tell-All Documentary appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Fisher Stevens",
-      "Janet Jackson",
-      "Jessica Biel",
-      "Justin Timberlake",
-      "Lorne Michaels",
-      "Lynn Harless",
-      "Pharrell",
-      "Timbaland"
-    ],
-    "published": "2026-11-23T15:03:35+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "ad1c5aba5f4a9dd6",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Listen to D’Angelo’s Posthumous Song “Kamikazi”",
-    "link": "https://pitchfork.com/story/listen-to-dangelos-posthumous-song-kamikazi/",
-    "summary": "The previously unreleased track surfaced in Grand Theft Auto VI’s Worldwide FM radio station",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Audio",
-      "Video Game"
-    ],
-    "published": "2026-11-23T15:02:19+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "6d45f4cd5576b674",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Live music to be banned from rooftop of The Beatles’ Saville Row London fan experience",
-    "link": "https://www.nme.com/news/music/live-music-to-be-banned-from-rooftop-of-the-beatles-saville-row-london-fan-experience-3976748",
-    "summary": "The Fab Four famously played their final public performance there in 1969 The post Live music to be banned from rooftop of The Beatles’ Saville Row London fan experience appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Live Music News",
-      "Pop"
-    ],
-    "published": "2026-11-23T14:43:57+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "c907d27e0d05dbfe",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Deluxe Grand Theft Auto VI Album Adds 23 Tracks By Travis Scott, Slayyyter, Power Trip, & More",
-    "link": "https://stereogum.com/2520215/deluxe-grand-theft-auto-vi-album-adds-23-tracks-by-travis-scott-slayyyter-power-trip-more/music/",
-    "summary": "The post Deluxe <em>Grand Theft Auto VI</em> Album Adds 23 Tracks By Travis Scott, Slayyyter, Power Trip, & More appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Anitta",
-      "Carly Rae Jepsen",
-      "Denzel Curry",
-      "Grand Theft Auto",
-      "Grand Theft Auto VI",
-      "GTA",
-      "Jagged Edge",
-      "Nelly",
-      "Overmono",
-      "Power Trip",
-      "Sexyy Red",
-      "Slayyyter",
-      "Travis Scott"
-    ],
-    "published": "2026-11-23T14:42:38+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "2b9383d379027ed3",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Premature Evaluation: Atlas Sound Thanatos",
-    "link": "https://stereogum.com/2518477/premature-evaluation-atlas-sound-thanatos/reviews/premature-evaluation/",
-    "summary": "The post Premature Evaluation: Atlas Sound <em>Thanatos</em> appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "Premature Evaluation",
-      "Reviews",
-      "Atlas Sound",
-      "Bradford Cox"
-    ],
-    "published": "2026-11-23T14:26:06+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "679b7d24f280c2b0",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Number Ones: Lizzo’s “About Damn Time”",
-    "link": "https://stereogum.com/2518606/the-number-ones-lizzos-about-damn-time/columns/the-number-ones/",
-    "summary": "The post The Number Ones: Lizzo’s “About Damn Time” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "Columns",
-      "The Number Ones",
-      "Blake Slatkin",
-      "JazzyJust",
-      "Larry Price",
-      "Lizzo",
-      "Malcolm McLaren",
-      "Ricky Reed",
-      "Stephen Hague",
-      "Terrace Martin",
-      "Theron Thomas",
-      "Wprld's Famous Supreme Team"
-    ],
-    "published": "2026-11-23T14:07:32+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "92db84b4875c6ad9",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Grand Theft Auto 6: The Album’ gets ‘Deluxe’ version with 23 more tracks",
-    "link": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-the-album-deluxe-version-tracklist-slayyyter-travis-scott-3976738",
-    "summary": "Featuring new music from Slayyyter, The Dare, Denzel Curry, Travis Scott and more The post ‘Grand Theft Auto 6: The Album’ gets ‘Deluxe’ version with 23 more tracks appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Gaming News",
-      "Music News",
-      "News",
-      "Video game music"
-    ],
-    "published": "2026-11-23T14:00:54+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "14963055cc78ad9f",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "TND Film Review: Robert Christgau documentary ‘The Last Critic’",
-    "link": "https://theneedledrop.com/tnd-film-review-robert-christgau-documentary-the-last-critic/",
-    "summary": "TND’s Tyler Roland attended a screening of the new critic-focused doc for this critic-founded website.",
-    "full_text": false,
-    "categories": [
-      "Editorial",
-      "robert christgau"
-    ],
-    "published": "2026-11-23T13:00:19+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
-  },
-  {
-    "id": "80c0d0546571b2ca",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Don Toliver Concert Evacuated After Airborne Substance Released Into Crowd",
-    "link": "https://pitchfork.com/story/don-toliver-concert-evacuated-after-airborne-substance-released-into-crowd/",
-    "summary": "Fans were reportedly “screaming” and “coughing up blood” at UK arena Co-Op Live",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-23T12:48:14+00:00",
-    "collected": "2026-11-24T02:46:44.213380+00:00"
   }
 ]
