@@ -1,5 +1,24 @@
 [
   {
+    "id": "cc6f2a20a65fc5a3",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘Harry Potter’ fans react to HBO series’ Christmas Day debut: “They exceeded all my expectations”",
+    "link": "https://www.nme.com/news/tv/harry-potter-fans-react-hbo-christmas-day-debut-exceeded-all-expectations-3979918",
+    "summary": "The new adaptation has also been warmly received by critics, while a new trailer has teased the season's remaining episodes The post ‘Harry Potter’ fans react to HBO series’ Christmas Day debut: “They exceeded all my expectations” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "TV News",
+      "Harry Potter",
+      "HBO",
+      "HBO Max"
+    ],
+    "published": "2026-12-26T08:02:53+00:00",
+    "collected": "2026-12-26T10:50:00.122912+00:00"
+  },
+  {
     "id": "e345f384f1776e92",
     "source": "Pitchfork (album reviews)",
     "source_type": "reviews",
