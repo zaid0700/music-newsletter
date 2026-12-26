@@ -1,5 +1,377 @@
 [
   {
+    "id": "e345f384f1776e92",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Harmacy (30th Anniversary Expanded Edition)",
+    "link": "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/",
+    "summary": "Conceived in hope of a mainstream breakthrough, the indie rock band’s intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and live recordings.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-12-26T05:00:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "34e3be8d07591883",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch",
+    "link": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/",
+    "summary": "The guitar legend brought the shred to \"The Star-Spangled Banner\" at Lumen Field in Seattle. Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch Spencer Kaufman",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "Heavy Consequence",
+      "Heavy Music News",
+      "Music",
+      "News",
+      "Heavy Metal",
+      "National Anthem"
+    ],
+    "published": "2026-12-26T01:47:22+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "cc2f67a696196655",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
+    "summary": "Livestream the NFL holiday game on Friday, Dec. 25 — watch online free.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "Fox",
+      "how to watch",
+      "nfl",
+      "NOADS",
+      "streaming"
+    ],
+    "published": "2026-12-25T23:15:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "66360ad97ee2d3d6",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jane Remover – “Push”",
+    "link": "https://stereogum.com/2644808/jane-remover-push/music/",
+    "summary": "The post Jane Remover – “Push” appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Brendon Burton",
+      "Jane Remover"
+    ],
+    "published": "2026-12-25T19:08:47+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "19d697a183e07090",
+    "source": "The Needle Drop (YouTube)",
+    "source_type": "video",
+    "weight": 1.0,
+    "title": "TOP 5 ROCK ALBUMS OF 2026",
+    "link": "https://www.youtube.com/shorts/sNe-OCNT_oo",
+    "summary": "#music #rock #top5 #list #best",
+    "full_text": false,
+    "categories": [],
+    "published": "2026-12-25T19:00:29+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "3a7e6c7eb17d8c38",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’",
+    "link": "https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/",
+    "summary": "Sources tell Rolling Stone that the tour was being discussed while interviews for the new four-part doc on Timberlake were taking place",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "'NSync"
+    ],
+    "published": "2026-12-25T17:44:57+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "2eef4e97122f9ccd",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
+    "link": "https://consequence.net/2026/12/harry-potter-tv-show-jk-rowling/",
+    "summary": "J.K. Rowling has made it impossible to embrace the new HBO series. Harry Potter the TV Show Is a Poison Pill of Nostalgia Liz Shannon Miller",
+    "full_text": false,
+    "categories": [
+      "TV & Movie Editorials",
+      "Editorials",
+      "Features",
+      "TV & Movies",
+      "Harry Potter",
+      "HBO",
+      "JK Rowling"
+    ],
+    "published": "2026-12-25T17:00:39+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "030b0822604beb95",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Califone Surprise-Release Deceleration Three 23 Years After Previous Installment",
+    "link": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
+    "summary": "The post Califone Surprise-Release <em>Deceleration Three</em> 23 Years After Previous Installment appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Califone",
+      "Michael Krassner",
+      "Tim Rutili"
+    ],
+    "published": "2026-12-25T16:47:56+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "2a21a8b76711e28f",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Forever No. 1: Frankie Valli, ‘Grease’",
+    "link": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+    "summary": "For Valli's final Hot 100 No. 1, he linked up with a fellow pop great with a generational falsetto for one of the most iconic movie songs of its era.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Forever No. 1"
+    ],
+    "published": "2026-12-25T15:12:55+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "58a0f0195cb26f95",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+    "link": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+    "summary": "The festive classic returns to the top spot on the 10th anniversary of George Michael’s death The post Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Christmas",
+      "Pop"
+    ],
+    "published": "2026-12-25T15:10:10+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "7ada42f320aaf2ca",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+    "link": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
+    "summary": "Alabama-born musician went from Muscle Shoals to Nashville's top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Elvis Presley",
+      "Muscle Shoals",
+      "Norbert Putnam",
+      "obit",
+      "Obituary",
+      "RSX"
+    ],
+    "published": "2026-12-25T15:04:04+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "c08deddb5f42f755",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+    "link": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+    "summary": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
+    "full_text": false,
+    "categories": [
+      "Latin",
+      "Music",
+      "genre latin",
+      "merry christmas",
+      "Uplifting Moments"
+    ],
+    "published": "2026-12-25T15:00:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "4f557a70af121c9c",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
+    "summary": "Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "disney",
+      "disney plus",
+      "espn",
+      "nba",
+      "NOADS",
+      "streaming"
+    ],
+    "published": "2026-12-25T15:00:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "1a9424083539b1db",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)",
+    "link": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
+    "summary": "This 'Vintage Pop Stardom' episode of the 'Greatest Pop Stars' podcast looks at Mariah in the second half of her 'Daydream' era, making chart history and getting snubbed at award shows.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Pop",
+      "Greatest Pop Stars Podcast",
+      "Podcasts",
+      "Vintage Pop Stardom"
+    ],
+    "published": "2026-12-25T14:55:52+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "30b155d6b1bfe5e9",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Cloud Nothings’ Dylan Baldi Shares Demos Comp What Can I Even Do With These",
+    "link": "https://stereogum.com/2644701/cloud-nothings-dylan-baldi-shares-demos-comp-what-can-i-even-do-with-these/music/",
+    "summary": "The post Cloud Nothings’ Dylan Baldi Shares Demos Comp <em>What Can I Even Do With These</em> appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Cloud Nothings",
+      "Dylan Baldi"
+    ],
+    "published": "2026-12-25T14:13:10+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "6af719e2ab7bd2e7",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Lana Del Rey Previews New Ballad, Promises More On New Year’s Eve",
+    "link": "https://stereogum.com/2644697/lana-del-rey-previews-new-ballad-promises-more-on-new-years-eve/news/",
+    "summary": "The post Lana Del Rey Previews New Ballad, Promises More On New Year’s Eve appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Lana Del Rey"
+    ],
+    "published": "2026-12-25T14:01:45+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "c3cebc4c6efbe039",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Rolling Stone’s 26 Best Photos of 2026",
+    "link": "https://www.rollingstone.com/music/music-pictures/best-photos-of-2026-1235681173/",
+    "summary": "Superstars, secret shows, and more — see our most unforgettable images from this year",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Pictures"
+    ],
+    "published": "2026-12-25T14:00:20+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "9ffc0416f60de89b",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Phish’s Page McConnell Wanted to Make a Chill Solo Album. He Called Iggy Pop’s Drummer",
+    "link": "https://www.rollingstone.com/music/music-features/page-mcconnell-phish-solo-album-dirty-keys-interview-1235681868/",
+    "summary": "With Urian Hackney as his co-producer — and Iggy as a collaborator — the Phish keyboardist took a no-pressure approach to his LP Dirty Keys",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Madison Square Garden",
+      "Page McConnell",
+      "Phish"
+    ],
+    "published": "2026-12-25T14:00:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "8e6de73afe1d8ed8",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/",
+    "summary": "The NBA holiday games tipoff with San Antonio Spurs vs. New York Knicks — watch live on Dec. 25 online free.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "espn",
+      "how to watch",
+      "nba",
+      "NOADS",
+      "sports",
+      "streaming"
+    ],
+    "published": "2026-12-25T14:00:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
+    "id": "3c0be286f78fbb1a",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/",
+    "summary": "Celebrate the holidays with Disney on Friday, Dec. 25 — watch performances by Kelly Clarkson, aespa, Madison Beer, Alanis Morissette and others.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "abc",
+      "disney",
+      "disney plus",
+      "how to watch",
+      "NOADS",
+      "streaming"
+    ],
+    "published": "2026-12-25T13:00:00+00:00",
+    "collected": "2026-12-26T08:00:25.269545+00:00"
+  },
+  {
     "id": "bdec2236312fe4e2",
     "source": "NME",
     "source_type": "news",
@@ -33143,1496 +33515,5 @@
     ],
     "published": "2026-11-26T11:31:44+00:00",
     "collected": "2026-11-27T02:47:01.212592+00:00"
-  },
-  {
-    "id": "62c80ef21eaea932",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "U2 Perform Dolly Parton’s Final Recording During NFL Halftime Show",
-    "link": "https://www.rollingstone.com/music/music-news/u2-tribute-dolly-parton-torn-thanksgiving-nfl-halftime-show-1235664834/",
-    "summary": "The band delivered the moving Parton and Bono duet, \"Torn,\" during Wednesday night's performance",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Bono",
-      "Dolly Parton",
-      "Super Bowl Halftime Show"
-    ],
-    "published": "2026-11-26T05:15:21+00:00",
-    "collected": "2026-11-27T02:47:01.212592+00:00"
-  },
-  {
-    "id": "fbf656b58f521abb",
-    "source": "The Needle Drop (YouTube)",
-    "source_type": "video",
-    "weight": 1.0,
-    "title": "Conway the Machine - OTIS ALBUM REVIEW",
-    "link": "https://www.youtube.com/watch?v=_UwAwTU2LYM",
-    "summary": "Listen: https://www.youtube.com/watch?v=bVl6qk_nvvQ OTIS is just an alright album from Conway. More rap reviews: https://www.youtube.com/playlist?list=PLP4CSgl7K7ormBIO138tYonB949PHnNcP =================================== Subscribe: http://bit.ly/1pBqGCN Patreon: https://www.patreon.com/theneedledrop Official site: http://theneedledrop.com Twitter: http://twitter.com/theneedledrop Instagram: https://www.instagram.com/afantano TikTok: https://www.tiktok.com/@theneedletok TND Twitch: https://www.twitch.tv/theneedledrop Videos edited by Jeremy and Anthony / posted by austen =================================== FAV TRACKS: TRICKNOLOGY!, LUPITA!, GOD IS A JEALOUS GOD!, COBRA!, ALMIGH!, CLOSE MY EYES! LEAST FAV TRACK: GREASE PAINT! CONWAY THE MACHINE - OTIS / 2026 / ROC NATION / EAST COAST HIP HOP 6/10 Y'all know this is just my opinion, right?",
-    "full_text": false,
-    "categories": [],
-    "published": "2026-11-26T05:14:22+00:00",
-    "collected": "2026-11-27T02:47:01.212592+00:00"
-  },
-  {
-    "id": "05ab17703b27e974",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ariana Grande Says Reaction to ‘Petal’ Video Felt Like ‘Black Mirror’",
-    "link": "https://www.rollingstone.com/music/music-news/ariana-grande-petal-video-reaction-black-mirror-1235664830/",
-    "summary": "\"I wouldn't change a thing,\" Grande said of the video. \"I would put it out again today, exactly as is\"",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Ariana Grande"
-    ],
-    "published": "2026-11-26T04:13:01+00:00",
-    "collected": "2026-11-27T02:47:01.212592+00:00"
-  },
-  {
-    "id": "b682d2840831267f",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "U2 Play the Hits, Pay Tribute to Dolly Parton for NFL Thanksgiving Eve Halftime Show",
-    "link": "https://consequence.net/2026/11/u2-thanksgiving-eve-nfl-show/",
-    "summary": "The five-song set included \"Torn,\" \"Sunday Bloody Sunday,\" \"Where the Streets Have No Name,\" and \"Pride (In the Name of Love).\" U2 Play the Hits, Pay Tribute to Dolly Parton for NFL Thanksgiving Eve Halftime Show Travis Bland and Alex Young",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Classic Rock",
-      "NFL"
-    ],
-    "published": "2026-11-26T03:20:26+00:00",
-    "collected": "2026-11-27T02:47:01.212592+00:00"
-  },
-  {
-    "id": "732a4e9ab67f5429",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duran Duran’s Andy Taylor Was the Wildest of the Wild Boys",
-    "link": "https://www.rollingstone.com/music/music-features/duran-duran-andy-taylor-guitarist-tribute-1235664822/",
-    "summary": "The late guitarist gave the band an aggressive edge that no other New Romantic act had — which is part of the reason the songs never fade into the past",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Features",
-      "Andy Taylor",
-      "Duran Duran"
-    ],
-    "published": "2026-11-26T02:21:58+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "74f6936df5d823d6",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Legss – “Angels Hide (Their Faces)”",
-    "link": "https://stereogum.com/2521577/legss-angels-hide-their-faces/music/",
-    "summary": "The post Legss – “Angels Hide (Their Faces)” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Legss"
-    ],
-    "published": "2026-11-26T02:14:36+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "10b330538fe9655a",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duran Duran’s Biggest Billboard Hits: ‘Rio,’ ‘Hungry Like the Wolf’ & More",
-    "link": "https://www.billboard.com/lists/duran-duran-biggest-billboard-hits/",
-    "summary": "The band sent 15 classics to the Hot 100’s top 40 in the 1980s and ‘90s.",
-    "full_text": false,
-    "categories": [
-      "Chart Beat",
-      "Music",
-      "genre pop",
-      "Music News"
-    ],
-    "published": "2026-11-25T23:53:32+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "2d9b2b8382b98bcf",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "King Crimson Co-Founder Michael Giles Dies at 84",
-    "link": "https://pitchfork.com/story/king-crimson-co-founder-michael-giles-dies-at-84/",
-    "summary": "The drummer played an essential role in the recording of In the Court of the Crimson King",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Obituary"
-    ],
-    "published": "2026-11-25T23:52:08+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "300dda6b4f8bedd4",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Hunger Games’ Series Returns to No. 1 on Soundtracks Chart After More Than a Decade",
-    "link": "https://www.billboard.com/music/chart-beat/hunger-games-sunrise-reaping-album-tops-soundtracks-chart-1236390012/",
-    "summary": "The Hunger Games: Sunrise on the Reaping — with music by Noah Kahan, Ella Langley & more — bows atop the Soundtracks chart.",
-    "full_text": false,
-    "categories": [
-      "Chart Beat",
-      "Music",
-      "genre rock",
-      "Music News",
-      "soundtracks",
-      "TV / Film"
-    ],
-    "published": "2026-11-25T23:42:43+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "1649a3a1d37eae8e",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duran Duran pay tribute after death of guitarist Andy Taylor, age 65: “His playing drove the songs that took us around the world”",
-    "link": "https://www.nme.com/news/music/duran-duran-pay-tribute-after-death-of-guitarist-andy-taylor-age-65-his-playing-drove-the-songs-that-took-us-around-the-world-3976971",
-    "summary": "\"The 'Geordie Genius', 'the live wire from Newcastle': how fortunate we were to have found him\" The post Duran Duran pay tribute after death of guitarist Andy Taylor, age 65: “His playing drove the songs that took us around the world” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      ".."
-    ],
-    "published": "2026-11-25T23:08:22+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "f4f51d1cd4bfe434",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "U2’s ‘Carnaval de Luz’ Debuts at No. 1 on 3 Billboard Album Charts",
-    "link": "https://www.billboard.com/music/chart-beat/u2-carnaval-de-luz-number-1-billboard-charts-debut-1236389982/",
-    "summary": "It arrives in the top 10 on seven charts in total, including the Billboard 200.",
-    "full_text": false,
-    "categories": [
-      "Chart Beat",
-      "Music",
-      "genre rock",
-      "Music News",
-      "Top Album Sales"
-    ],
-    "published": "2026-11-25T22:57:07+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "518ef3ea31c9376d",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duran Duran’s Andy Taylor Dies at 65",
-    "link": "https://pitchfork.com/story/duran-durans-andy-taylor-dies-at-65/",
-    "summary": "The guitarist was diagnosed with prostate cancer in 2018",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Obituary"
-    ],
-    "published": "2026-11-25T22:25:46+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "c31c4cec7014698a",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "King Crimson Co-Founder Michael Giles Dead at 84",
-    "link": "https://www.rollingstone.com/music/music-news/king-crimson-michael-giles-dead-obituary-1235664328/",
-    "summary": "As part of Giles, Giles, and Fripp, he'd laid the sound that would change prog rock forever when he helpd form King Crimson to record In the Court of the Crimson King",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "King Crimson",
-      "obit",
-      "Obituary"
-    ],
-    "published": "2026-11-25T22:22:36+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "a0bd1cc2352858f5",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Andy Taylor, Former Duran Duran Guitarist, Dead at 65",
-    "link": "https://www.billboard.com/music/rock/andy-taylor-death-duran-duran-guitarist-1236389920/",
-    "summary": "The rocker had been battling prostate cancer for about eight years.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Rock",
-      "genre pop",
-      "genre rock",
-      "Music News",
-      "obit"
-    ],
-    "published": "2026-11-25T22:10:26+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "c6ccc17f76464650",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hold Your Turkeys! Macy’s 100th Thanksgiving Day Parade Has Been Postponed: Here’s the New Date",
-    "link": "https://www.billboard.com/music/music-news/macys-thanksgiving-day-parade-2026-canceled-delay-new-date-1236389923/",
-    "summary": "As it turns out, Mother Nature spares no man nor parade.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre pop",
-      "holiday",
-      "Macy's Thanksgiving Day Parade",
-      "TV & Film"
-    ],
-    "published": "2026-11-25T22:05:34+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "0771bd0204a34f3e",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Coachella Sues Walmart Over Unauthorized Festival Merch, Citing ‘Willful and Repeated Acts’",
-    "link": "https://www.rollingstone.com/music/music-news/coachella-walmart-over-trademark-infringement-lawsuit-1235664484/",
-    "summary": "“Walmart has intentionally created a likelihood of confusion and false association,\" the new lawsuit claims",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Coachella",
-      "controversy",
-      "courts and crime",
-      "Walmart"
-    ],
-    "published": "2026-11-25T21:56:29+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "d22284707d99f930",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Black Friday 2026: Peacock Is More Than 65% Off for 3 Months",
-    "link": "https://www.billboard.com/culture/product-recommendations/peacock-2026-black-friday-streaming-deals-1236389460/",
-    "summary": "Subscribers get three months of Peacock Select for just $2.99 per month (was $8.99 per month) for a limited time.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "black friday",
-      "Deals",
-      "how to watch",
-      "NOADS",
-      "peacock",
-      "streaming",
-      "streaming deals"
-    ],
-    "published": "2026-11-25T21:52:44+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "2ad6be5b822c109b",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duran Duran’s Andy Taylor Dead At 65",
-    "link": "https://stereogum.com/2521680/duran-durans-andy-taylor-dead-at-65/news/",
-    "summary": "The post Duran Duran’s Andy Taylor Dead At 65 appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Andy Taylor",
-      "Duran Duran",
-      "The Power Station"
-    ],
-    "published": "2026-11-25T21:49:43+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "826277a7c4290cc7",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "From Exception to the Norm: The Latin Boom That Redefined LOS40 in Spain, ‘Integrating Naturally’",
-    "link": "https://www.billboard.com/music/latin/latin-boom-redefines-los40-spain-music-market-1236389915/",
-    "summary": "How Latin American artists and genres went from occupying niche spaces to gaining significant traction in the European country.",
-    "full_text": false,
-    "categories": [
-      "Latin",
-      "Music",
-      "genre latin"
-    ],
-    "published": "2026-11-25T21:49:12+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "067ac7849ff4ec9c",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rihanna Shares Adorable BTS Footage With Her 3 Kids on Set for Fenty Holiday Campaign: ‘With the Actual Gifts’",
-    "link": "https://www.billboard.com/music/rb-hip-hop/rihanna-kids-fenty-holiday-photos-1236389697/",
-    "summary": "Rih and the Mayers family got a head start on spreading holiday cheer.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre pop",
-      "genre rb",
-      "Music News"
-    ],
-    "published": "2026-11-25T21:47:58+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "dd27e0819c1a3e83",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Andy Taylor, Duran Duran Guitarist, Dead at 65",
-    "link": "https://consequence.net/2026/11/andy-taylor-dead-duran-duran-obituary/",
-    "summary": "The band's longtime guitarist passed away following a lengthy battle with prostate cancer Andy Taylor, Duran Duran Guitarist, Dead at 65 Bryan Kress",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Classic Rock",
-      "New Wave",
-      "Obituary"
-    ],
-    "published": "2026-11-25T21:36:04+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "c8069a52bb331f40",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duran Duran Guitarist Andy Taylor Dead at 65",
-    "link": "https://www.rollingstone.com/music/music-news/duran-duran-guitarist-andy-taylor-dead-obituary-1234634531/",
-    "summary": "Rock & Roll Hall of Fame inductee, who co-wrote “Hungry Like the Wolf” and “Rio,” had been battling stage 4 prostate cancer",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Duran Duran",
-      "obit",
-      "Obituary"
-    ],
-    "published": "2026-11-25T21:32:48+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "db2aeff9bd8f300b",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Macy’s Thanksgiving Day Parade Postponed Until Saturday",
-    "link": "https://consequence.net/2026/11/macys-thanksgiving-day-parade-postponed-until-saturday/",
-    "summary": "Due to the threat of severe weather. Macy’s Thanksgiving Day Parade Postponed Until Saturday Alex Young",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "News",
-      "Pop Culture",
-      "Pop Culture News",
-      "Thanksgiving"
-    ],
-    "published": "2026-11-25T21:06:57+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "cd7bfe5dba300c01",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Taylor Swift Uggs Story Sparks Hilarious Memes: ‘She Wears High Heels, I Wear Ugg Boots’",
-    "link": "https://www.rollingstone.com/music/music-news/taylor-swift-ugg-memes-1235664209/",
-    "summary": "The internet is having a field day with a new detail revealing the pop star’s middle school shoe choices",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Taylor Swift"
-    ],
-    "published": "2026-11-25T21:03:54+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "aebe1ece55e5ea04",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bob Seger Mourns ‘Extraordinary’ Silver Bullet Band Bassist Chris Campbell",
-    "link": "https://www.rollingstone.com/music/music-news/bob-seger-silver-bullet-band-chris-campbell-tribute-1235664442/",
-    "summary": "\"Chris was like family; we raised our kids together,\" Seger said. \"It was a blessing to share this journey with Chris, and I'll cherish the memories forever\"",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Bob Seger"
-    ],
-    "published": "2026-11-25T20:49:42+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "d8476957ef2accb7",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "JO1’s ‘IGNITE’ Tops Japan Hot 100 as Hiromi Ohta’s 1975 Hit ‘Momen no Handkerchief’ Debuts",
-    "link": "https://www.billboard.com/music/chart-beat/jo1-ignite-japan-hot-100-hiromi-ohta-momen-no-handkerchief-1236389887/",
-    "summary": "Plus: BUDDiiS' \"Mugendai LOVE!!!\" jumps 48-2.",
-    "full_text": false,
-    "categories": [
-      "Chart Beat",
-      "Music",
-      "Billboard Japan",
-      "Global",
-      "Japan",
-      "Music News"
-    ],
-    "published": "2026-11-25T20:39:38+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "6033f1f2050138fa",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The 10 Most Memorable Thanksgiving Halftime Shows",
-    "link": "https://www.rollingstone.com/music/music-lists/best-thanksgiving-halftime-shows-1235471384/",
-    "summary": "From Dolly Parton to Shaboozey to Mariah Carey, these artists have heroically served our nation at game time",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Lists",
-      "Bebe Rexha",
-      "Big Sean",
-      "Creed",
-      "Destiny's Child",
-      "Dolly Parton",
-      "Eric Church",
-      "Mariah Carey",
-      "Selena Gomez",
-      "Shaboozey",
-      "Sheryl Crow"
-    ],
-    "published": "2026-11-25T19:57:10+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "98fec4ecf7d8c97c",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Cardi B and Offset See Beverly Hills Mansion Lawsuit Dismissed After Settlement",
-    "link": "https://www.rollingstone.com/music/music-news/cardi-b-offset-beverly-hills-mansion-lawsuit-settlement-1235664297/",
-    "summary": "The estranged couple was accused of filming Cardi B’s “Like What” music video at the iconic mansion under the guise of shooting a TikTok clip",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Cardi B",
-      "controversy",
-      "courts and crime",
-      "Offset"
-    ],
-    "published": "2026-11-25T19:29:17+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "77824fad82a7afdf",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Original King Crimson Drummer Michael Giles Dead At 84",
-    "link": "https://stereogum.com/2521598/original-king-crimson-drummer-michael-giles-dead-at-84/news/",
-    "summary": "The post Original King Crimson Drummer Michael Giles Dead At 84 appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "King Crimson",
-      "Michael Giles"
-    ],
-    "published": "2026-11-25T19:27:17+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "36416a262d04f245",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rose Chamber Announce Debut Album My Silhouette: Hear “Modern Rot”",
-    "link": "https://stereogum.com/2521643/rose-chamber-announce-debut-album-my-silhouette-hear-modern-rot/music/",
-    "summary": "The post Rose Chamber Announce Debut Album <em>My Silhouette</em>: Hear “Modern Rot” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Ace Stallings",
-      "Eliminators",
-      "Mutually Assured Destruction",
-      "Rose Chamber",
-      "Sentinel"
-    ],
-    "published": "2026-11-25T19:27:08+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "bf4bd84d8c12882b",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Tom Petty Drummer Steve Ferrone Plays Evanescence’s “Bring Me to Life” as He Hears It for First Time: Watch",
-    "link": "https://consequence.net/2026/11/tom-petty-drummer-steve-ferrone-evanescences-bring-me-to-life-drumeo/",
-    "summary": "The world famous session drummer was the first participant in five years of the show to have not heard the iconic mega-hit. Tom Petty Drummer Steve Ferrone Plays Evanescence’s “Bring Me to Life” as He Hears It for First Time: Watch Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music News",
-      "News",
-      "Drumeo",
-      "Hard Rock"
-    ],
-    "published": "2026-11-25T19:25:12+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "ba0f06db0c04ef13",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bradford Cox Reveals Autism Diagnosis",
-    "link": "https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
-    "summary": "“I didn’t understand that I was unable to stop talking, that I was in this neurodivergent state”",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-25T19:17:29+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "c01467bd911f98d0",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Michael Giles, King Crimson’s Founding Drummer, Dead at 84",
-    "link": "https://consequence.net/2026/11/michael-giles-king-crimson-founding-drummer-dead/",
-    "summary": "Giles played on the band's landmark 1969 album In the Court of the Crimson King. Michael Giles, King Crimson’s Founding Drummer, Dead at 84 Alex Young",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Heavy Consequence",
-      "Heavy Music News",
-      "Music",
-      "News",
-      "Classic Rock",
-      "Obituary"
-    ],
-    "published": "2026-11-25T18:17:12+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "e15ab44e45f8cae9",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Country Song About Losing Your Virginity That Became an Enduring Hit",
-    "link": "https://www.rollingstone.com/music/music-country/strawberry-wine-deana-carter-song-about-sex-1235663801/",
-    "summary": "Three decades ago this week, Deana Carter sang about sex that’s as sweet as “Strawberry Wine” in a Number One country radio hit",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Country",
-      "Deana Carter",
-      "Lainey Wilson"
-    ],
-    "published": "2026-11-25T18:08:33+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "3966c572ec978fda",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Stream On This Week: Celebrate Thanksgiving with Raunchy Comedy, Happy Endings, and Magic Mike",
-    "link": "https://consequence.net/2026/11/stream-on-gail-daughtry-the-greatest-dig/",
-    "summary": "Here are the best movies and TV shows to stream the weekend of November 25th. Stream On This Week: Celebrate Thanksgiving with Raunchy Comedy, Happy Endings, and Magic Mike Liz Shannon Miller",
-    "full_text": false,
-    "categories": [
-      "Stream On",
-      "Features",
-      "TV & Movie Features",
-      "TV & Movies",
-      "Amy Poehler",
-      "John Slattery",
-      "Magic Mike",
-      "Michael Schur"
-    ],
-    "published": "2026-11-25T18:00:58+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "da80c452bfee8569",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Stephen Wilson Jr.’s Month Just Got Even Bigger Thanks to U2",
-    "link": "https://www.rollingstone.com/music/music-country/stephen-wilson-jr-u2-tour-new-artist-1235663518/",
-    "summary": "The country-grunge songwriter, who gave a viral CMA Awards acceptance speech, is set to open the bulk of U2’s U.S. stadium tour next year",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Country",
-      "Stephen Wilson Jr.",
-      "U2"
-    ],
-    "published": "2026-11-25T17:54:17+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "588e1e59ef98fe72",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Steven Page on Steven’s Greetings, Holiday Anxiety, and Classic Barenaked Ladies Songs: Podcast",
-    "link": "https://consequence.net/2026/11/steven-page-stevens-greetings-barenaked-ladies/",
-    "summary": "The former BNL frontman finds heartbreak in a cheese log and explains why insulting Toronto is practically a Canadian tradition. Steven Page on Steven’s Greetings, Holiday Anxiety, and Classic Barenaked Ladies Songs: Podcast Kyle Meredith",
-    "full_text": false,
-    "categories": [
-      "Kyle Meredith With... Podcast",
-      "Consequence Podcast Network",
-      "Music",
-      "Alternative Rock",
-      "Christmas Music"
-    ],
-    "published": "2026-11-25T17:50:44+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "4684faf02567ff5c",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Anna Meredith – “Mink”",
-    "link": "https://stereogum.com/2521558/anna-meredith-mink/music/",
-    "summary": "The post Anna Meredith – “Mink” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Anna Meredith"
-    ],
-    "published": "2026-11-25T17:48:40+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "392b5285408c4911",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "ILoveMakonnen: Not Feeling Useful in Music, Has Grocery Store Job",
-    "link": "https://www.xxlmag.com/ilovemakonnen-grocery-store-job/",
-    "summary": "makoregon503/TikTok",
-    "full_text": false,
-    "categories": [
-      "News",
-      "ILoveMakonnen"
-    ],
-    "published": "2026-11-25T17:48:36+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "6b39da09256fc063",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Beats Headphones Are Up to 50% Off for Black Friday",
-    "link": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/",
-    "summary": "The Beats Studio Pro and Beats Solo 4 are both available for half price. Beats Headphones Are Up to 50% Off for Black Friday Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "News",
-      "Pop Culture",
-      "Tech News"
-    ],
-    "published": "2026-11-25T17:47:46+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "229b3fdd4c18b679",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "King Crimson founding drummer Michael Giles has died at 84",
-    "link": "https://theneedledrop.com/news/king-crimson-founding-drummer-michael-giles-has-died-at-84/",
-    "summary": "Giles drummed on iconic King Crimson debut 'In the Court of the Crimson King' and lent his talents to follow-up 'In the Wake of Poseidon.'",
-    "full_text": false,
-    "categories": [
-      "News",
-      "king crimson",
-      "Michael Giles"
-    ],
-    "published": "2026-11-25T17:41:11+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "3939674eafd4c4d0",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Manchester Police Say Don Toliver Concert Gas Incident May Be Linked To Jewelry Thefts",
-    "link": "https://stereogum.com/2521553/manchester-police-say-don-toliver-concert-gas-incident-may-be-linked-to-jewelry-thefts/news/",
-    "summary": "The post Manchester Police Say Don Toliver Concert Gas Incident May Be Linked To Jewelry Thefts appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-25T17:01:41+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "e9081149fe52d5e0",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Fuerza Regida Announce Central and South American Tour After Selling Out 15 Shows in Mexico",
-    "link": "https://consequence.net/2026/11/fuerza-regida-announce-2027-central-south-america/",
-    "summary": "The San Bernardino corridos outfit will hit nine cities in February and March, including Managua, Bogotá, Lima, and Quito. Fuerza Regida Announce Central and South American Tour After Selling Out 15 Shows in Mexico Pedro Camacho",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Consequence Latino",
-      "News",
-      "Latin America tours",
-      "Música Mexicana"
-    ],
-    "published": "2026-11-25T16:52:38+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "a58da3d5d6db1798",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jungle announce run of huge summer 2027 UK shows",
-    "link": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
-    "summary": "Dates include their first full set at Latitude in 14 years, and their biggest Manchester show to date The post Jungle announce run of huge summer 2027 UK shows appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Alternative",
-      "Electronic",
-      "Live Music News"
-    ],
-    "published": "2026-11-25T16:36:54+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "49e07ad9af0e76eb",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Vince Staples Covers A Geto Boys Classic In The BBC Live Lounge",
-    "link": "https://stereogum.com/2521547/vince-staples-covers-a-geto-boys-classic-in-the-bbc-live-lounge/news/",
-    "summary": "The post Vince Staples Covers A Geto Boys Classic In The BBC Live Lounge appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Bushwick Bill",
-      "Geto Boys",
-      "Scarface",
-      "Vince Staples",
-      "Willie D"
-    ],
-    "published": "2026-11-25T16:34:56+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "ce5f2d147779472f",
-    "source": "XXL",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Cardi B Delivers Empowering Speech as Global Woman of the Year",
-    "link": "https://www.xxlmag.com/cardi-b-global-woman-of-the-year-speech-billboard-canada/",
-    "summary": "bardiupdatess/X",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Cardi B"
-    ],
-    "published": "2026-11-25T16:22:40+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "81176a072683a64c",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Erykah Badu’s Weird, Great Fallon Performance",
-    "link": "https://stereogum.com/2521537/watch-erykah-badus-weird-great-fallon-performance/news/",
-    "summary": "The post Watch Erykah Badu’s Weird, Great <em>Fallon</em> Performance appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Elton John",
-      "Erykah Badu",
-      "Jimmy Fallon"
-    ],
-    "published": "2026-11-25T16:01:28+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "cdfb07717a6dce24",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Getdown Services announce ‘The Massive Champion Ship’ curated UK Summer 2027 shows",
-    "link": "https://www.nme.com/news/music/getdown-services-announce-the-massive-champion-ship-curated-uk-2027-shows-tickets-3976947",
-    "summary": "“Think 'The Little Mermaid' meets 'The Greatest Showman' meets 'Alien: Romulus'\" The post Getdown Services announce ‘The Massive Champion Ship’ curated UK Summer 2027 shows appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Indie",
-      "Live Music News"
-    ],
-    "published": "2026-11-25T15:57:17+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "dee0d60978fabfbb",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Patti Smith Makes NPR Tiny Desk Concert Debut: Watch",
-    "link": "https://consequence.net/2026/11/patti-smith-npr-tiny-desk-concert-debut/",
-    "summary": "The Godmother of Punk delivered a spoken-word tale and performances of \"Nine,\" \"Fireflies,\" \"Peaceable Kingdom,\" and \"People Have the Power.\" Patti Smith Makes NPR Tiny Desk Concert Debut: Watch Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Alternative Rock",
-      "Tiny Desk Concert"
-    ],
-    "published": "2026-11-25T15:55:33+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "242f2b5a299dd14a",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Rosa Walton Shares Art-Pop Banger ‘Tell Me It’s A Dream’",
-    "link": "https://www.clashmusic.com/news/rosa-walton-shares-art-pop-banger-tell-me-its-a-dream/",
-    "summary": "Rosa Walton has shared her new single ‘Tell Me It’s A Dream’. One half of Mercury nominated group Let’s Eat Grandma, the songwriter went solo with an excellent album, one packed with ideas. Titled ‘Tell Me It’s A Dream’ the LP didn’t actually contain a title track… until now. Steering… The post Rosa Walton Shares Art-Pop Banger ‘Tell Me It’s A Dream’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Rosa Walton"
-    ],
-    "published": "2026-11-25T15:51:14+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "a291f97dcd3fc023",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Robert Trujillo Says Metallica Plan to “Start Working on New Material”",
-    "link": "https://consequence.net/2026/11/robert-trujillo-metallica-new-material/",
-    "summary": "The bassist has been working on new music with Kirk Hammett, while James Hetfield has been coming up with ideas, as well. Robert Trujillo Says Metallica Plan to “Start Working on New Material” Langdon Hickman",
-    "full_text": false,
-    "categories": [
-      "Heavy Music News",
-      "Heavy Consequence",
-      "Music",
-      "Music News",
-      "News",
-      "Heavy Metal",
-      "Thrash Metal"
-    ],
-    "published": "2026-11-25T15:47:49+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "f1f9154f1021707c",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "6LACK Releases ‘WWYG’ Ahead of ‘Vault 6’",
-    "link": "https://www.udiscovermusic.com/news/6lack-wwyg-vault-6/",
-    "summary": "The new song leads an EP of previously unreleased tracks, arriving as 6LACK marks 10 years of 'FREE 6LACK.'",
-    "full_text": false,
-    "categories": [
-      "News",
-      "6LACK",
-      "FREE 6LACK",
-      "Homepage Featured",
-      "Live Music",
-      "Music Videos",
-      "R&B",
-      "Vault 6",
-      "WWYG",
-      "WWYG (Where Would You Go)"
-    ],
-    "published": "2026-11-25T15:45:40+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "7f089516a7f41f38",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "U2 Announces 2027 North American Stadium Tour Dates",
-    "link": "https://www.udiscovermusic.com/news/u2-carnaval-de-luz-north-american-tour/",
-    "summary": "The 15-show leg starts in Miami and includes two-night runs in East Rutherford, Toronto, and Los Angeles.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Carnaval De Luz",
-      "Homepage Featured",
-      "North American Tour",
-      "Rock",
-      "The Greatest Show On Earth World Tour",
-      "Tour",
-      "U2"
-    ],
-    "published": "2026-11-25T15:42:55+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "f9c7b6940b411591",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Noah Kahan Announces Live Album ‘Live From The Great Divide’",
-    "link": "https://www.udiscovermusic.com/news/noah-kahan-live-from-the-great-divide/",
-    "summary": "The album features performances recorded on Kahan’s sold-out North American tour.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Folk",
-      "Grammy Awards",
-      "Homepage Featured",
-      "Live From The Great Divide",
-      "Live Music",
-      "Music Videos",
-      "Noah Kahan",
-      "Orbiter",
-      "The Great Divide",
-      "The Great Divide World Tour",
-      "The Last Of The Bugs World Tour"
-    ],
-    "published": "2026-11-25T15:39:48+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "964f5b7befc8ad57",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ninajirachi Shares I Love My Computer Remix Album Feat. Wet Leg, Slayr, Genesis Owusu, More",
-    "link": "https://stereogum.com/2521530/ninajirachi-shares-i-love-my-computer-remix-album-feat-wet-leg-slayr-genesis-owusu-more/music/",
-    "summary": "The post Ninajirachi Shares <em>I Love My Computer</em> Remix Album Feat. Wet Leg, Slayr, Genesis Owusu, More appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "DJ_Dave",
-      "Dylan Brady",
-      "Effy",
-      "Frost Children",
-      "Genesis Owusu",
-      "horsegiirL",
-      "Madeon",
-      "Mallrat",
-      "nate sib",
-      "Nikki Nair",
-      "ninajirachi",
-      "Slayr",
-      "underscores",
-      "Wet Leg"
-    ],
-    "published": "2026-11-25T15:35:03+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "1663f680bd4fa875",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "2ManyDJs, Ben UFO, Honey Dijon For Queen’s Park Spring Weekender",
-    "link": "https://www.clashmusic.com/live/2manydjs-ben-ufo-honey-dijon-for-queens-park-spring-weekender/",
-    "summary": "2ManyDJs, Ben UFO, and Honey Dijon are amongst the first names to be confirmed for Queen’s Park Spring Weekender. The Glasgow event is housed in the city’s Queen’s Park, a Southside vigil and home to some of the area’s best views. Growing in stature each year, Queen’s Park Spring Weekender… The post 2ManyDJs, Ben UFO, Honey Dijon For Queen’s Park Spring Weekender appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Live"
-    ],
-    "published": "2026-11-25T15:25:31+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "f66e683ee588d136",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Jack Johnson’s ‘SURFILMUSIC’ Arrives on On-Demand",
-    "link": "https://www.udiscovermusic.com/news/jack-johnson-surfilmusic-on-demand/",
-    "summary": "The documentary follows Johnson’s early surf films and the creative path that grew from them.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Hermanos Gutierrez",
-      "Homepage Featured",
-      "Jack Johnson",
-      "Rock",
-      "Soundtracks",
-      "SURFILMUSIC",
-      "Surfrider Foundation",
-      "The September Sessions",
-      "Thicker Than Water"
-    ],
-    "published": "2026-11-25T15:24:49+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "ae8031aef5c78338",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Phil Collins Wants to Collaborate with Travis Barker",
-    "link": "https://consequence.net/2026/11/travis-barker-phil-collins-collaborate/",
-    "summary": "Barker recently inducted Collins into the Rock & Roll Hall of Fame. Phil Collins Wants to Collaborate with Travis Barker Alex Young",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Classic Rock",
-      "Rock"
-    ],
-    "published": "2026-11-25T15:21:11+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "7c6f7df9dae1af54",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Erykah Badu Drives Through “Breezy” on Fallon: Watch",
-    "link": "https://consequence.net/2026/11/erykah-badu-breezy-fallon-watch/",
-    "summary": "Badu held a steering wheel for most of the performance, and at one point, segued into a cover of Elton John's \"Bennie and the Jets.\" Erykah Badu Drives Through “Breezy” on Fallon: Watch Paolo Ragusa",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "Late Night Performances",
-      "Music",
-      "Music News",
-      "News",
-      "Hip-Hop",
-      "R&B",
-      "Soul",
-      "The Tonight Show Starring Jimmy Fallon"
-    ],
-    "published": "2026-11-25T15:15:32+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "88fb1b2c82bdd2ef",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Helena Deland – “Whole Life”",
-    "link": "https://stereogum.com/2521527/helena-deland-whole-life/music/",
-    "summary": "The post Helena Deland – “Whole Life” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Helena Deland"
-    ],
-    "published": "2026-11-25T15:13:02+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "2b9ea06f44559108",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Advance Base – “The 1st Noelle”",
-    "link": "https://stereogum.com/2521516/advance-base-the-1st-noelle/music/",
-    "summary": "The post Advance Base – “The 1st Noelle” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Advance Base",
-      "Moontype"
-    ],
-    "published": "2026-11-25T14:39:13+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "3ccc607104e4fcf1",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Paralympian Still Wins Dancing with the Stars After Prosthetic Leg Falls Off During Linkin Park Routine: Watch",
-    "link": "https://consequence.net/2026/11/paralympian-ezra-frech-dancing-with-the-stars-winner/",
-    "summary": "Ezra Frech and his partner Daniella Karagach were crowned champions of the dance competition. Paralympian Still Wins Dancing with the Stars After Prosthetic Leg Falls Off During Linkin Park Routine: Watch Spencer Kaufman",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "Heavy Consequence",
-      "Heavy Music News",
-      "Music",
-      "News",
-      "Alternative Metal",
-      "Dancing with the Stars",
-      "Nu-Metal"
-    ],
-    "published": "2026-11-25T14:27:23+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "18f4927ac41f3b98",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Andy Burnham says UK government have “negotiated language that may make it easier in future for British bands, performers and artists to tour in Europe”",
-    "link": "https://www.nme.com/news/music/andy-burnham-says-government-negotiated-language-make-it-easier-for-british-bands-tour-europe-3976938",
-    "summary": "“Brexit made it harder to tour, but we now have a chance to explore mutually beneficial solutions” The post Andy Burnham says UK government have “negotiated language that may make it easier in future for British bands, performers and artists to tour in Europe” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Politics"
-    ],
-    "published": "2026-11-25T14:22:18+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "8f394836c2a03283",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "True Sound: Tiffany Calver Interviewed",
-    "link": "https://www.clashmusic.com/features/true-sound-tiffany-calver-interviewed/",
-    "summary": "For 60 years, Bowers & Wilkins has been driven by a singular pursuit: bringing listeners closer to the music they love through True Sound. To mark its 60th anniversary, the brand has partnered with CLASH on The Future of True Sound – a series of intimate supper clubs and live… The post True Sound: Tiffany Calver Interviewed appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Bowers & Wilkins",
-      "Clash Live",
-      "Tiffany Calver"
-    ],
-    "published": "2026-11-25T14:20:44+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "ffe7c1b240ea66c3",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Patti Smith Is Resplendent On NPR’s Tiny Desk",
-    "link": "https://www.clashmusic.com/news/patti-smith-is-resplendent-on-nprs-tiny-desk/",
-    "summary": "Patti Smith appears in the latest session for NPR’s Tiny Desk. The American artist is blessed with almost infinite amounts of energy, blending her prose writing with music in the process. Recently popping up in conversation with Dua Lipa at London’s Southbank Centre, Patti Smith returns to the stage for… The post Patti Smith Is Resplendent On NPR’s Tiny Desk appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Patti Smith"
-    ],
-    "published": "2026-11-25T14:17:58+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "0e7ae21e524f7033",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Carly Rae Jepsen’s “Run Away With Me” Soars on Streaming Thanks to GTA VI Feature",
-    "link": "https://consequence.net/2026/11/carly-rae-jepsen-run-away-with-me-gta-6/",
-    "summary": "Worldwide streams of the 2015 single jumped 288% in a week, and the song has now surpassed 200 million streams on Spotify. Carly Rae Jepsen’s “Run Away With Me” Soars on Streaming Thanks to GTA VI Feature Karan Singh",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Grand Theft Auto",
-      "Pop",
-      "Spotify"
-    ],
-    "published": "2026-11-25T14:14:08+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "716d58c514459453",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Hell Hath No Fury Turns 20",
-    "link": "https://stereogum.com/2518866/hell-hath-no-fury-turns-20/reviews/the-anniversary/",
-    "summary": "The post <em>Hell Hath No Fury</em> Turns 20 appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "Reviews",
-      "The Anniversary",
-      "Clipse",
-      "Malice",
-      "Pharrell",
-      "Pusha T",
-      "The Neptunes"
-    ],
-    "published": "2026-11-25T14:11:36+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "e558bd5eab34169a",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Seal Returns The Honor And Covers Tame Impala",
-    "link": "https://stereogum.com/2521345/seal-returns-the-honor-and-covers-tame-impala/news/",
-    "summary": "The post Seal Returns The Honor And Covers Tame Impala appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Seal",
-      "Tame Impala"
-    ],
-    "published": "2026-11-25T14:07:00+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "477f39699692bfe5",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Leonor Arnaut Introduces Her Debut Album",
-    "link": "https://www.clashmusic.com/news/leonor-arnaut-introduces-her-debut-album/",
-    "summary": "Leonor Arnaut will release her debut album ‘Banho de Pássaro’ on February 5th. The Portuguese artist is now based in Copenhagen, where she has been studying for her Master’s in Performance at the Rhythmic Music Conservatory (RMC). An illustrious site, word of her reputation quickly spread, and Leonor has been mentored… The post Leonor Arnaut Introduces Her Debut Album appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Leonor Arnaut"
-    ],
-    "published": "2026-11-25T14:05:18+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "b01db52098f1431c",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Many Accomplishments Of DJ Python",
-    "link": "https://stereogum.com/2521365/the-many-accomplishments-of-dj-python/columns/crossing-wires/",
-    "summary": "Brian Piñeyro’s work is languid, yet he has a knack for chunky rhythm. As a teenager, he drummed in a marching ensemble and free jazz bands. He hoarded MP3s from blogs, purchased a Korg Electribe, and was gifted Technics by his best friend’s father. Relocating from Miami to Chicago for college, he frequented Gramaphone Records and Kstarke Records; spun at dives; and made beats as DJ Wey. Upon moving to New York City, he flirted with monikers, including Luis and Deejay Xanax, before forging a career as DJ Python. The post The Many Accomplishments Of DJ Python appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "Columns",
-      "Crossing Wires: The Month In Electronic Music",
-      "Interviews",
-      "Q&A",
-      "Alchemical Sisters",
-      "Andy Stott",
-      "Arthur Hnatek",
-      "Atrice",
-      "Aurora Halal",
-      "DJ Python",
-      "DjRUM",
-      "Donato Dozzy",
-      "Elaine Howley",
-      "Eris Drew",
-      "Iglew",
-      "John Talabot",
-      "K-LONE",
-      "Loidis",
-      "Octo Octa",
-      "OR",
-      "Skee Mask"
-    ],
-    "published": "2026-11-25T14:00:19+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "fc4eb219a3815f6d",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "London Venue Village Underground Unveils 20th Birthday Celebrations",
-    "link": "https://www.clashmusic.com/live/london-venue-village-underground-unveils-20th-birthday-celebrations/",
-    "summary": "East London venue Village Underground has confirmed plans for its 20th birthday celebrations. The Shoreditch venue is a milestone in the area, easily recognisable thanks to the disused tube carriages on its roof. Next year Village Underground toasts 20 years of independent culture, planning a year-long series of celebrations. The… The post London Venue Village Underground Unveils 20th Birthday Celebrations appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Live",
-      "Village Underground"
-    ],
-    "published": "2026-11-25T13:42:41+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "44ff35731f156e46",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Coachella Sues Walmart",
-    "link": "https://consequence.net/2026/11/coachella-sues-walmart/",
-    "summary": "The Indio, CA, music festival says Walmart has violated its trademark on multiple occasions dating back to 2017. Coachella Sues Walmart Alex Young",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "News",
-      "Coachella Music Festival",
-      "Walmart"
-    ],
-    "published": "2026-11-25T13:38:48+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "7c74424303b10a79",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "These musicians are obsessed with ‘Grand Theft Auto 6’",
-    "link": "https://www.nme.com/news/gaming-news/musicians-obsessed-grand-theft-auto-6-noah-kahan-underscores-3976936",
-    "summary": "Noah Kahan, Underscores, The Weeknd and more have been spotted in Vice City The post These musicians are obsessed with ‘Grand Theft Auto 6’ appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Gaming News",
-      "Music News",
-      "News"
-    ],
-    "published": "2026-11-25T13:18:17+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "9d99c7abf43123ad",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Erykah Badu Does “Breezy,” Salutes Elton John on Fallon",
-    "link": "https://pitchfork.com/story/erykah-badu-does-breezy-salutes-elton-john-on-fallon/",
-    "summary": "Her rendition of the Alchemist-assisted single interpolated “Bennie and the Jets”",
-    "full_text": false,
-    "categories": [
-      "News",
-      "TV",
-      "Video"
-    ],
-    "published": "2026-11-25T13:15:56+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "94ad22c77bdc3e7c",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Bonehead to raffle iconic signed Oasis Live ’25 cut-out of himself for charity",
-    "link": "https://www.nme.com/news/music/bonehead-to-raffle-iconic-signed-oasis-live-25-cut-out-of-himself-for-charity-3976932",
-    "summary": "“Cancer affects us all in one way or another. I’m pleased I can do something positive with the cut-out and raise money to help other people facing cancer” The post Bonehead to raffle iconic signed Oasis Live ’25 cut-out of himself for charity appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Britpop",
-      "Rock"
-    ],
-    "published": "2026-11-25T12:47:15+00:00",
-    "collected": "2026-11-26T02:46:34.658181+00:00"
-  },
-  {
-    "id": "164380eb549bf32a",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ólafur Arnalds, Nils Frahm Share ‘Time Flies’ – Their First Collaboration In A Decade",
-    "link": "https://www.clashmusic.com/news/olafur-arnalds-nils-frahm-share-time-flies-their-first-collaboration-in-a-decade/",
-    "summary": "Ólafur Arnalds and Nils Frahm combine on new release ‘Time Flies’. The pair are formidable names in the field of modern classical, two composers whose work has helped open up an entire lexicon for others to follow. There’s a deep and abiding friendship between the two, but their last official… The post Ólafur Arnalds, Nils Frahm Share ‘Time Flies’ – Their First Collaboration In A Decade appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Nils Frahm",
-      "Olafur Arnalds"
-    ],
-    "published": "2026-11-25T12:29:54+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "c8019b09a0be6177",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Tara Lily, Alabaster dePlume Combine On ‘The Walk Of Tears’",
-    "link": "https://www.clashmusic.com/news/tara-lily-alabaster-deplume-combine-on-the-walk-of-tears/",
-    "summary": "Tara Lily and Alabaster dePlume combine on new single ‘The Walk Of Tears’. Out now, the song brings together two special talents, with Tara’s impeccable songwriting transformed into something elastic, and malleable. A wonderful vocalist, the jazz aspects in her work come to the fore on ballad-like ‘The Walk Of… The post Tara Lily, Alabaster dePlume Combine On ‘The Walk Of Tears’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Tara Lily"
-    ],
-    "published": "2026-11-25T12:13:14+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "c3a4a45dd51459f8",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Amy Taylor Is Set For World Domination In Dr. Martens and Chopova Lowena’s Debut Collection",
-    "link": "https://www.clashmusic.com/fashion/amy-taylor-is-set-for-world-domination-in-dr-martens-and-chopova-lowenas-debut-collection/",
-    "summary": "Dedicating their debut collection to all the girls around the world, Dr. Martens and Chopova Lowena are splashing our wardrobes with tartan maximalism this winter. An ever-evolving world-building exercise, the collection reimagines the British footwear brand’s classic silhouettes with a folkloric twist. Starring Amy Taylor, best known as frontwoman of… The post Amy Taylor Is Set For World Domination In Dr. Martens and Chopova Lowena’s Debut Collection appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "Fashion",
-      "Chopova Lowena",
-      "dr. martens"
-    ],
-    "published": "2026-11-25T12:08:35+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "dcc90db8df5908a1",
-    "source": "Clash",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lynks Announces New Album ‘Attention Economy’",
-    "link": "https://www.clashmusic.com/news/lynks-announces-new-album-attention-economy/",
-    "summary": "Lynks will release his new album ‘Attention Economy’ next year. The new album is his first as an independent artist, and it follows the acclaim lavished on outrageous 2024 debut ‘ABOMINATION’. Taking the lead, Lynks produces every single track on ‘Attention Economy’, the central curator of this groundbreaking experience. Along… The post Lynks Announces New Album ‘Attention Economy’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Lynks"
-    ],
-    "published": "2026-11-25T11:52:00+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
   }
 ]
