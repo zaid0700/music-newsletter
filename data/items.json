@@ -1,5 +1,555 @@
 [
   {
+    "id": "2417b5ff3e446cb4",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "hotel room",
+    "link": "https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/",
+    "summary": "Two artists with similarly gauzy, atmospheric styles find common ground in hushed ambient music woven from whispers, field recordings, and zither.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-12-28T05:00:00+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "47bae0998ab87137",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
+    "link": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/",
+    "summary": "\"Berlin, Berlin. Out Now,\" Styles posted on social media Sunday (Dec. 27).",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "genre pop",
+      "News"
+    ],
+    "published": "2026-12-28T03:05:53+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "3c879f8c9c26d264",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "TOP 5 POP ALBUMS OF 2026",
+    "link": "https://theneedledrop.com/top-5-pop-albums-of-2026/",
+    "summary": "List Week 2026, here are my top five pop albums of the year.",
+    "full_text": false,
+    "categories": [
+      "Best Albums",
+      "Edited by Brandon"
+    ],
+    "published": "2026-12-28T01:42:17+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "0a2f35f769c8f45f",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
+    "link": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
+    "summary": "Rapper canceled the remainder of his African tour following the incident",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Death",
+      "tragedy"
+    ],
+    "published": "2026-12-28T00:24:50+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "a575ffa65dc90fda",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+    "link": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
+    "summary": "\"a hundred slides and words wouldn’t be nearly enough,\" Grande wrote alongside the pics.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "genre pop",
+      "News"
+    ],
+    "published": "2026-12-27T23:28:04+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "edea1f7491721c8d",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Here’s Where to Watch 2026 Kennedy Center Honors Online for Free",
+    "link": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/",
+    "summary": "Stream the 49th annual gala on Dec. 27 — watch online free.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "how to watch",
+      "Kennedy Center Honors",
+      "NOADS",
+      "paramount plus",
+      "streaming"
+    ],
+    "published": "2026-12-27T23:00:00+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "3dad87f5d6cf07fb",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+    "link": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
+    "summary": "\"Our Wedding,\" the rap star captioned the clip.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "genre hiphop",
+      "lifestyle",
+      "wedding"
+    ],
+    "published": "2026-12-27T21:27:54+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "44afea104fdfae5a",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+    "link": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
+    "summary": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Bing Crosby",
+      "Christmas",
+      "On the Charts"
+    ],
+    "published": "2026-12-27T21:20:36+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "57227ec074cb3ec2",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+    "link": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+    "summary": "It wouldn’t be Christmas without it.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Billboard Family",
+      "film/tv",
+      "Music News",
+      "soundtracks"
+    ],
+    "published": "2026-12-27T20:53:17+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "294b27814bce0d56",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+    "link": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+    "summary": "Plus, a record eight holiday albums decorate the top 10.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "Billboard 200",
+      "breaking",
+      "Charts",
+      "genre pop",
+      "holiday",
+      "Music News"
+    ],
+    "published": "2026-12-27T20:09:47+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "51cc1948b2216f80",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Frank Ocean releases first song since 2020",
+    "link": "https://theneedledrop.com/news/frank-ocean-releases-first-song-since-2020/",
+    "summary": "The untitled track is six minutes long.",
+    "full_text": false,
+    "categories": [
+      "News",
+      "frank ocean"
+    ],
+    "published": "2026-12-27T19:35:05+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "a027b62712860eb4",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
+    "link": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
+    "summary": "It was the second show on the artist’s African tour to face major issues.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Concerts",
+      "genre hiphop",
+      "Global",
+      "nsfs",
+      "Touring"
+    ],
+    "published": "2026-12-27T18:39:56+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "00e5ac80318b1a67",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Computerwife – “Strength” & “Film Scan”",
+    "link": "https://stereogum.com/2648763/computerwife-strength-film-scan/music/",
+    "summary": "The post Computerwife – “Strength” & “Film Scan” appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Computerwife"
+    ],
+    "published": "2026-12-27T18:31:18+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "c3b8a9fff0826fe9",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
+    "link": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
+    "summary": "The elusive singer's latest release marks his first new music since 2021.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "R&B/Hip-Hop",
+      "christmas",
+      "genre rb",
+      "holiday",
+      "Music News"
+    ],
+    "published": "2026-12-27T17:58:35+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "f8438862367fc219",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70",
+    "link": "https://www.rollingstone.com/music/music-news/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead-obit-1235683743/",
+    "summary": "Drummer also formed dub band Dreadzone following stint in Mick Jones' post-Clash outfit",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "big audio dynamite",
+      "greg roberts",
+      "obit",
+      "Obituary",
+      "RSX"
+    ],
+    "published": "2026-12-27T17:50:20+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "889301169ec7bbaa",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Former Fievel Is Glauque Singer Ma Clément Launches New Project Oriental Ghost",
+    "link": "https://stereogum.com/2648665/former-fievel-is-glauque-singer-ma-clement-launches-new-project-oriental-ghost/music/",
+    "summary": "The post Former Fievel Is Glauque Singer Ma Clément Launches New Project Oriental Ghost appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Fievel Is Glauque",
+      "Ma Clément",
+      "Oriental Ghost",
+      "Tim Koh"
+    ],
+    "published": "2026-12-27T17:41:22+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "9aa44e936f29ea14",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Greg Roberts Of Big Audio Dynamite & Dreadzone Dead At 70",
+    "link": "https://stereogum.com/2648486/greg-roberts-of-big-audio-dynamite-dreadzone-dead-at-70/news/",
+    "summary": "The post Greg Roberts Of Big Audio Dynamite & Dreadzone Dead At 70 appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Big Audio Dynamite",
+      "Don Letts",
+      "Dreadzone",
+      "Greg Roberts"
+    ],
+    "published": "2026-12-27T16:46:20+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "2059174356c037b7",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The 26 Best Live Performances of 2026",
+    "link": "https://www.rollingstone.com/music/music-lists/best-live-performances-of-2026-1235677850/",
+    "summary": "From Phoebe Bridgers' phone-free pop-up to Bruce Springsteen's blistering protest show, here are the best live stops and festival sets",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Lists",
+      "Phoebe Bridgers",
+      "Rosalía",
+      "Rush"
+    ],
+    "published": "2026-12-27T16:35:36+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "34dbdbce2192be90",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Brandon Flowers Shares Rehearsal Video Of Unreleased Song “More Than That To Me”",
+    "link": "https://stereogum.com/2648476/brandon-flowers-shares-rehearsal-video-of-unreleased-song-more-than-that-to-me/music/",
+    "summary": "The post Brandon Flowers Shares Rehearsal Video Of Unreleased Song “More Than That To Me” appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Brandon Flowers",
+      "Dave Keuning",
+      "Emilie Keuning",
+      "The Killers"
+    ],
+    "published": "2026-12-27T15:31:06+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "19ab37d24f1b4ee3",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Doja Cat Releases Surprise Mixtape Girljunk",
+    "link": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+    "summary": "“enjoy my mixtape or don’t but i hope you do”",
+    "full_text": false,
+    "categories": [
+      "News"
+    ],
+    "published": "2026-12-27T14:39:56+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "c986d92a0eadf2de",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Troubadour Jesse Ahern Wants Other Artists to Stand With the Working Class",
+    "link": "https://www.rollingstone.com/music/music-features/jesse-ahern-protest-songs-dropkick-murphys-1235682800/",
+    "summary": "“I’d like to go back to writing songs about love and broken hearts and drinking and fighting, but that’s not my calling during this time,” says the Boston protest singer",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Features",
+      "Jesse Ahern",
+      "Protest songs"
+    ],
+    "published": "2026-12-27T14:30:00+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "b4efa63782688069",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frank Ocean Releases First New Song in Five Years",
+    "link": "https://consequence.net/2026/12/frank-ocean-new-song-my-letter/",
+    "summary": "Ocean's new song, which some fans dubbed \"My Letter,\" is a raw, hazy acoustic ballad that finds him grappling with loneliness and longing amid the backdrop of the holiday season. Frank Ocean Releases First New Song in Five Years Alex Young",
+    "full_text": false,
+    "categories": [
+      "New Music Releases",
+      "Music",
+      "Music News",
+      "News",
+      "Pop",
+      "R&B"
+    ],
+    "published": "2026-12-27T14:10:20+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "f705ab77defe365c",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frank Ocean Debuts New Song",
+    "link": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+    "summary": "The sparse, currently untitled track features actress Taylor Russell",
+    "full_text": false,
+    "categories": [
+      "News",
+      "New Releases"
+    ],
+    "published": "2026-12-27T13:51:38+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "3c5a7d8c8c5ea0eb",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frank Ocean Shares First New Song In Five Years",
+    "link": "https://stereogum.com/2648229/frank-ocean-shares-first-new-song-in-six-years/music/",
+    "summary": "The post Frank Ocean Shares First New Song In Five Years appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "A24",
+      "Frank Ocean",
+      "Taylor Russell"
+    ],
+    "published": "2026-12-27T12:38:56+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "8cbd929517e877a4",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+    "link": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+    "summary": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature film, is the “Taylor” heard on the track",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Frank Ocean"
+    ],
+    "published": "2026-12-27T12:33:54+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "a3fea67702fe5ea8",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Australia’s Beyond The Valley festival cancels first two days due to extreme heat and bushfire risk",
+    "link": "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
+    "summary": "Organisers of the sold-out New Year’s festival have promised partial refunds and are working on a revised line-up The post Australia’s Beyond The Valley festival cancels first two days due to extreme heat and bushfire risk appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Live Music News"
+    ],
+    "published": "2026-12-27T11:38:27+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "5cc9c3333372afd3",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Lana Del Rey previews new song and teases New Year’s Eve announcement: “Can’t wait to show you everything”",
+    "link": "https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
+    "summary": "The singer recently confirmed that she had finished work on two new albums, including the long-awaited ‘Stove' The post Lana Del Rey previews new song and teases New Year’s Eve announcement: “Can’t wait to show you everything” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Pop"
+    ],
+    "published": "2026-12-27T10:37:22+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "0b37550ccd152e48",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
+    "link": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929",
+    "summary": "The musician passed away on Christmas Eve, just weeks after Dreadzone announced their retirement from touring The post Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70 appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      ".."
+    ],
+    "published": "2026-12-27T09:28:49+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "b78da78d648a8b40",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+    "link": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+    "summary": "The mixtape features material from her last three album eras, with Mac DeMarco among the songwriting credits The post Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’ appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Pop"
+    ],
+    "published": "2026-12-27T08:27:26+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
+    "id": "7faf45c11578cc41",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+    "link": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+    "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "R&B/Hip-Hop",
+      "Feuds",
+      "genre hiphop",
+      "Hip-Hop",
+      "lil durk",
+      "Meek Mill",
+      "Music News"
+    ],
+    "published": "2026-12-27T08:11:25+00:00",
+    "collected": "2026-12-28T09:09:25.141543+00:00"
+  },
+  {
     "id": "3d61c31b2d9e482d",
     "source": "Consequence",
     "source_type": "news",
@@ -32294,818 +32844,5 @@
     ],
     "published": "2026-11-28T09:30:00+00:00",
     "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "d8b4745da95917ec",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "“Small group of organised criminals” sought over Don Toliver show evacuation at Manchester’s Co-op Live",
-    "link": "https://www.nme.com/news/music/small-group-organised-criminals-don-toliver-evacuation-manchesters-co-op-live-3977184",
-    "summary": "Police are looking to contact more than 100 concertgoers and are investigating similar incidents at two of the rapper’s European shows The post “Small group of organised criminals” sought over Don Toliver show evacuation at Manchester’s Co-op Live appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      ".."
-    ],
-    "published": "2026-11-28T08:36:57+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "4c36472d38d314c8",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Killers’ Dave Keuning Says He Survived a Major Stroke: ‘By Some Miracle I Am Fine’",
-    "link": "https://www.billboard.com/music/rock/the-killers-dave-keuning-stroke-recovery-instagram-1236390473/",
-    "summary": "The guitarist says doctors gave him a 40% chance of survival — and that the first thing he checked after surgery was whether he could still play.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Rock",
-      "Dave Keuning",
-      "The Killers"
-    ],
-    "published": "2026-11-28T06:32:29+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "14ade137675840e9",
-    "source": "Pitchfork (album reviews)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "La Ola Nocturna: Experimental Songs & Deviant Pop From the Spanish ’80s",
-    "link": "https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/",
-    "summary": "The third in a series dedicated to the Spanish pop vanguard of the 1980s captures a moment when Franco’s dictatorship gave way to an explosion of youthful creativity across post-punk, new wave, and more.",
-    "full_text": false,
-    "categories": [
-      "Reviews / Albums"
-    ],
-    "published": "2026-11-28T05:00:00+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "06a0dfca11abdfbf",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "The Killers' Dave Keuning reveals \"major stroke\" in Thanksgiving post",
-    "link": "https://theneedledrop.com/news/killers-dave-keuning-reveals-major-stroke-thanksgiving-post/",
-    "summary": "Rest assured, Keuning can 'play guitar just as good as before.'",
-    "full_text": false,
-    "categories": [
-      "News",
-      "the killers"
-    ],
-    "published": "2026-11-28T01:20:34+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "3f36a34b087135cb",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Olivia Rodrigo Shares Second Holiday Song ‘Miss This Christmas’ on Amazon Music",
-    "link": "https://www.billboard.com/music/pop/olivia-rodrigo-miss-this-christmas-amazon-music-1236390458/",
-    "summary": "The new track follows the pop star’s debut holiday song, “Take Me Home (4 Christmas).”",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Pop",
-      "christmas",
-      "genre pop",
-      "holiday",
-      "Music News"
-    ],
-    "published": "2026-11-28T00:41:10+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "40f9bccdd47a7ce7",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Brandy Returns in ‘Christmas Everyday: Married and Bright’ — Stream Lifetime Holiday Movie Online Free Here",
-    "link": "https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/",
-    "summary": "Premiering Nov. 28, the new film is a follow-up to last year's holiday hit, Christmas Everyday .",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "christmas",
-      "lifetime",
-      "NOADS",
-      "streaming"
-    ],
-    "published": "2026-11-27T23:48:51+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "b256f0732b9fec63",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Fuerza Regida Announces ‘Pisteando Con La Regida Vol. 4’ After Partial Legal Victory Against Rancho Humilde",
-    "link": "https://www.billboard.com/music/latin/fuerza-regida-pisteando-con-la-regida-vol-4-rancho-humilde-1236390434/",
-    "summary": "“I’m free now they’ve finally taken their foot off the tiger’s neck,” frontman Jesús Ortiz Paz wrote in Spanish on Instagram.",
-    "full_text": false,
-    "categories": [
-      "Latin",
-      "Music",
-      "genre latin",
-      "Legal",
-      "Music News",
-      "Record Labels"
-    ],
-    "published": "2026-11-27T23:39:37+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "a5df26da07a10893",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Black Friday Deal: Amazon Marks Down AMC+ Subscription to Just $1.99/Month, A 75% Savings",
-    "link": "https://www.billboard.com/culture/product-recommendations/amc-plus-2026-streaming-deals-black-friday-online-1236390413/",
-    "summary": "For Black Friday, get AMC+ for cheap to stream The Walking Dead , Interview With the Vampire , Dark Winds , Gangs of London and original music programming.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "AMC",
-      "black friday",
-      "Deals",
-      "how to watch",
-      "NOADS",
-      "streaming",
-      "streaming deals"
-    ],
-    "published": "2026-11-27T22:38:16+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "2b9d4da464a76f49",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Soul Train Awards 2026: Here’s Where to Watch the Awards Ceremony Online Free",
-    "link": "https://www.billboard.com/culture/product-recommendations/soul-train-awards-2026-nov-how-to-watch-live-online-free-1236388588/",
-    "summary": "Hosted by Anthony Anderson, stream the 37th edition of the Soul Train Awards on Nov. 27.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "bet",
-      "CBS",
-      "how to watch",
-      "NOADS",
-      "Soul Train",
-      "Soul Train Awards",
-      "streaming"
-    ],
-    "published": "2026-11-27T22:33:12+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "6b6cdcb1006fab19",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "FOX One Black Friday Deal: Here’s How to Save 75% Off a Streaming Subscription",
-    "link": "https://www.billboard.com/culture/product-recommendations/fox-one-2026-streaming-deals-black-friday-online-1236390396/",
-    "summary": "Watch FOX, FOX News, FOX Sports, TMZ and original music programming for just $4.99 per month (was $19.99 per month).",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "black friday",
-      "Deals",
-      "Fox",
-      "how to watch",
-      "NOADS",
-      "streaming",
-      "streaming deals"
-    ],
-    "published": "2026-11-27T21:01:26+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "e917e0720f2f08a0",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Best Black Friday Audio Deals 2026: Save Up to 60% Off Bose, Apple & Beats, Sonos, Sony & More Online",
-    "link": "https://www.billboard.com/culture/product-recommendations/best-black-friday-2026-nov-audio-headphones-deals-online-1236390314/",
-    "summary": "Shop the best Black Friday headphones, earbuds, soundbars, turntables and other audio deals — save up to 60% off the top brands.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "black friday",
-      "Deals",
-      "electronics",
-      "NOADS"
-    ],
-    "published": "2026-11-27T20:09:20+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "26f5e26898e59cfb",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Goo Goo Dolls Fans Slam NBC Over Thanksgiving Halftime Show Snub: ‘Badly Handled’",
-    "link": "https://www.billboard.com/music/music-news/goo-goo-dolls-fans-slam-thanksgiving-halftime-show-snub-1236390401/",
-    "summary": "The network aired just 90 seconds of the band's performance in favor of Aaron Rodgers coverage.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre rock",
-      "halftime show",
-      "thanksgiving"
-    ],
-    "published": "2026-11-27T19:59:09+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "8db4b3ff700f215f",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Goo Goo Dolls’ Complete NFL Halftime Show",
-    "link": "https://www.rollingstone.com/music/music-news/goo-goo-dolls-complete-nfl-halftime-show-iris-slide-1235665349/",
-    "summary": "The band performed \"Iris,\" \"Broadway,\" and \"Slide\" during the Kansas City Chiefs vs. Buffalo Bills game as the broadcast was cut by NBC",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Goo Goo Dolls",
-      "NFL"
-    ],
-    "published": "2026-11-27T19:58:36+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "e194df53ffa367c2",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Listen To Torture Methods’ Bewitching Dark Realities For The Quasi-Angelic",
-    "link": "https://stereogum.com/2522132/listen-to-torture-methods-bewitching-dark-realities-for-the-quasi-angelic/music/",
-    "summary": "The post Listen To Torture Methods’ Bewitching <em>Dark Realities For The Quasi-Angelic</em> appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Torture Methods"
-    ],
-    "published": "2026-11-27T19:41:37+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "0b046e60023cdb9b",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ticketmaster Launches Black Friday 2026 Sale",
-    "link": "https://consequence.net/2026/11/ticketmaster-black-friday-2026-sale/",
-    "summary": "Ticketmaster's 2026 Black Friday and holiday sale offers up to 50% off select concert and event tickets, plus two-for-one and four-pack deals through December 31st. Ticketmaster Launches Black Friday 2026 Sale Scoop Harrison",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "Music",
-      "Music News",
-      "News",
-      "Ticketmaster"
-    ],
-    "published": "2026-11-27T19:39:16+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "590a9bf2e2f4d3b0",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Dating – “Lesbians”",
-    "link": "https://stereogum.com/2522123/dating-lesbians/music/",
-    "summary": "The post Dating – “Lesbians” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Dating"
-    ],
-    "published": "2026-11-27T18:59:17+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "9e35bf31a4568f2d",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Amazon Just Dropped One-Cent Deals (No, Really) for Black Friday: Shop Here",
-    "link": "https://www.billboard.com/culture/product-recommendations/amazon-haul-one-cent-deals-black-friday-2026-offer-products-1236390364/",
-    "summary": "The retailer has clothing, jewelry and home decor items discounted to just one penny for a limited time.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "Amazon",
-      "black friday",
-      "NOADS"
-    ],
-    "published": "2026-11-27T18:44:46+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "0382e8637af6b101",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Double Virgo – “City Zen”",
-    "link": "https://stereogum.com/2522115/double-virgo-city-zen/music/",
-    "summary": "The post Double Virgo – “City Zen” appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Double Virgo"
-    ],
-    "published": "2026-11-27T18:05:25+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "74891ca916acfc66",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘The Traitors’ season five premiere date revealed",
-    "link": "https://www.nme.com/news/tv/the-traitors-season-five-premiere-date-revealed-3977169",
-    "summary": "We're heading back to the castle very soon... The post ‘The Traitors’ season five premiere date revealed appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "TV News"
-    ],
-    "published": "2026-11-27T18:01:31+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "e028ed063b2f59c6",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Duran Duran guitarist Andy Taylor dies at 65",
-    "link": "https://theneedledrop.com/news/duran-duran-guitarist-dies-at/",
-    "summary": "He is survived by his wife, four children and a grandchild.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "duran duran",
-      "andy taylor"
-    ],
-    "published": "2026-11-27T17:45:24+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "e48c9116b40d22e6",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Justin Timberlake Explains Why He Was ‘Reluctant’ to Make New Docuseries During ‘Tonight Show’ Interview",
-    "link": "https://www.billboard.com/music/pop/justin-timberlake-tonight-show-documentary-series-interview-1236390349/",
-    "summary": "The singer told Jimmy Fallon why he was initially hesitant to open up about his private life in the upcoming four-part documentary series.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Pop",
-      "genre pop",
-      "Music News",
-      "The Tonight Show",
-      "TV / Film"
-    ],
-    "published": "2026-11-27T17:34:30+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "86f8797cf7346951",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Killers Guitarist Details Recovery From Major Stroke",
-    "link": "https://stereogum.com/2522105/killers-guitarist-details-recovery-from-major-stroke/news/",
-    "summary": "The post Killers Guitarist Details Recovery From Major Stroke appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Dave Keuning",
-      "The Killers"
-    ],
-    "published": "2026-11-27T17:24:30+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "74c3bebe902b97fb",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mastodon follow Grammy nomination and ‘GTA 6’ appearance with first UK and European tour in eight years",
-    "link": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154",
-    "summary": "Tickets are on sale now The post Mastodon follow Grammy nomination and ‘GTA 6’ appearance with first UK and European tour in eight years appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Grammys",
-      "Live Music News",
-      "Metal",
-      "Rock"
-    ],
-    "published": "2026-11-27T17:24:07+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "feafeb9667d670f8",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Olivia Rodrigo Delivers Another Christmas Song",
-    "link": "https://pitchfork.com/story/olivia-rodrigo-delivers-another-christmas-song/",
-    "summary": "Listen to “Miss This Christmas”",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Audio"
-    ],
-    "published": "2026-11-27T16:47:24+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "f01d4f1f89018185",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "These Are the Black Friday Deals I Would Actually Buy",
-    "link": "https://consequence.net/2026/11/best-black-friday-deals-2026-editors-picks/",
-    "summary": "AirPods Pro 3, a Disney+ and Hulu bundle, and deals on Kindle, iPad, and The Criterion Collection are among the recommendations. These Are the Black Friday Deals I Would Actually Buy Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Tech News",
-      "News",
-      "Pop Culture",
-      "AirPods",
-      "Criterion",
-      "Disney Plus",
-      "Hulu",
-      "iPad"
-    ],
-    "published": "2026-11-27T16:44:17+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "b3fdbebd60a916ab",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Killers Dave Keuning Reveals He Suffered ‘Major Stroke’: ‘I Am Alive and Well’",
-    "link": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-major-stroke-recovery-1235665233/",
-    "summary": "\"The doctors said I had a 40% chance or survival and I would have disabilities after, but by some miracle I am fine\"",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Brandon Flowers",
-      "The Killers"
-    ],
-    "published": "2026-11-27T16:19:42+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "b9e3ebbd00bca916",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Heartworms explores “time, escape, limitlessness, self-reflection and rebirth” on “spiritual” new single ‘The Window’",
-    "link": "https://www.nme.com/news/music/heartworms-releases-spiritual-new-single-the-window-listen-3977140",
-    "summary": "The musician recently told NME that she'd \"finished recording\" her second album The post Heartworms explores “time, escape, limitlessness, self-reflection and rebirth” on “spiritual” new single ‘The Window’ appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Indie",
-      "Post-Punk"
-    ],
-    "published": "2026-11-27T16:18:32+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "f892b6e28fc33fde",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "How ‘Glee’ Changed the Music Industry",
-    "link": "https://www.rollingstone.com/music/music-features/glee-reboot-music-business-trends-1235661911/",
-    "summary": "With the series confirmed for a reboot, a look at how its initial run impacted the charts",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Features",
-      "Glee",
-      "Journey",
-      "Katy Perry"
-    ],
-    "published": "2026-11-27T16:00:00+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "06bb80e803ebe122",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
-    "link": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
-    "summary": "The group’s co-founding guitarist says doctors gave him a “40% chance of survival”",
-    "full_text": false,
-    "categories": [
-      "News"
-    ],
-    "published": "2026-11-27T15:58:32+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "7c48862e7fe3fc77",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Feid, Snoop Dogg, D’Angelo, and All the Songs You Need to Know This Week",
-    "link": "https://www.rollingstone.com/music/music-features/feid-snoop-dogg-dangelo-songs-you-need-to-know-this-week-1235664989/",
-    "summary": "Looking for the week’s best new music? Check out our Songs You Need to Know playlist",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Features",
-      "Feid",
-      "Snoop Dogg",
-      "Song You Need to Know"
-    ],
-    "published": "2026-11-27T15:46:02+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "243b906f9a4c24ba",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Killers’ Dave Keuning speaks out after surviving a life-threatening stroke",
-    "link": "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
-    "summary": "\"By some miracle I am fine\" The post The Killers’ Dave Keuning speaks out after surviving a life-threatening stroke appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "..",
-      "Indie"
-    ],
-    "published": "2026-11-27T15:32:53+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "de93d2d64994d1ab",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Former Buzzcocks Drummer Phil Barker Dead at 65",
-    "link": "https://www.rollingstone.com/music/music-news/phil-barker-buzzcocks-drummer-obituary-1235665168/",
-    "summary": "The musician performed in the British punk rock band for 14 years and recorded on five of their albums",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Obituary",
-      "The Buzzcocks"
-    ],
-    "published": "2026-11-27T15:30:13+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "8f547b0c4ced941a",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Pz’ Recruits Don Toliver for New Song “Subliminals”",
-    "link": "https://pitchfork.com/story/pz-recruits-don-toliver-for-new-song-subliminals/",
-    "summary": "The Georgia model-turned-rapper seals a big year off the back of No Turning Back",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Video"
-    ],
-    "published": "2026-11-27T15:08:48+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "d690d5750a7dfecd",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch ‘Sesame Street’ Pay Homage to Mariah Carey’s ‘All I Want for Christmas Is You’",
-    "link": "https://www.rollingstone.com/music/music-news/sesame-street-mariah-carey-christmas-song-homage-1235665152/",
-    "summary": "This year the characters need the letter \"U\" to help the holidays stay festive and bright",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Mariah Carey",
-      "Sesame Street"
-    ],
-    "published": "2026-11-27T14:57:04+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "f70563e16e66d0ad",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ginuwine Releases Ridiculous Videogame About Stealing His Masters Back",
-    "link": "https://stereogum.com/2522078/ginuwine-releases-ridiculous-videogame-about-stealing-his-masters-back/news/",
-    "summary": "The post Ginuwine Releases Ridiculous Videogame About Stealing His Masters Back appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Aaliyah",
-      "Ginuwine",
-      "Missy Elliott",
-      "Tank",
-      "Timabaland",
-      "Tweet"
-    ],
-    "published": "2026-11-27T14:50:04+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "0e22c6fce5c0eb9a",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Cage The Elephant’s stripped-back cover of Fontaines D.C. and Rosalía’s ‘Where Is Gone?’",
-    "link": "https://www.nme.com/news/music/watch-cage-the-elephants-stripped-back-cover-of-fontaines-d-c-and-rosalias-where-is-gone-3977128",
-    "summary": "The US band's next album, 'Dying In Reverse', arrives early next year The post Watch Cage The Elephant’s stripped-back cover of Fontaines D.C. and Rosalía’s ‘Where Is Gone?’ appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Indie",
-      "Pop"
-    ],
-    "published": "2026-11-27T14:49:09+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "b9c3355942b8ca72",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Killers’ Dave Keuning Reveals He Survived a Life-Threatening Stroke",
-    "link": "https://consequence.net/2026/11/the-killers-dave-keuning-survived-life-threatening-stroke/",
-    "summary": "The band's longtime guitarist suffered the stroke two weeks ago and was given only a 40% chance to live. The Killers’ Dave Keuning Reveals He Survived a Life-Threatening Stroke Alex Young",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Alternative Rock"
-    ],
-    "published": "2026-11-27T14:45:50+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "fd088a3844dc599a",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Watch Justin Timberlake Reluctantly Sing Backstreet Boys on ‘Fallon’: ‘This is Sacrilegious’",
-    "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-upcoming-doc-series-interview-fallon-1235665140/",
-    "summary": "The pop star took over The Tonight Show on Thanksgiving with an interview, performances, and sketches",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Jimmy Fallon",
-      "Justin Timberlake",
-      "Late-Night TV",
-      "The Tonight Show"
-    ],
-    "published": "2026-11-27T14:33:39+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "f5fa29540784cce4",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mad Cool Festival Reveals 2027 Lineup with The Strokes, Tame Impala & Faith No More",
-    "link": "https://consequence.net/2026/11/mad-cool-festival-2027-lineup-the-strokes-tame-impala-faith-no-more/",
-    "summary": "The xx, RAYE, IDLES, Primus, Kneecap, The Mars Volta, and Placebo will also play the Madrid festival. Mad Cool Festival Reveals 2027 Lineup with The Strokes, Tame Impala & Faith No More Alex Young",
-    "full_text": false,
-    "categories": [
-      "News Bites",
-      "Festival News and Rumors",
-      "Music",
-      "Music News",
-      "News",
-      "Alternative Rock",
-      "Mad Cool Festival"
-    ],
-    "published": "2026-11-27T14:15:26+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "b40a467c3df2ffac",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ed Maverick on Making Music, Making Money, and Making it Matter With New Album Sin Agua Es Ruta Yerma",
-    "link": "https://consequence.net/2026/11/ed-maverick-sin-agua-es-ruta-yerma-interview/",
-    "summary": "The Chihuahua native is thinking as much about what he can accomplish beyond music as what he can accomplish through it. Ed Maverick on Making Music, Making Money, and Making it Matter With New Album Sin Agua Es Ruta Yerma Pedro Camacho",
-    "full_text": false,
-    "categories": [
-      "Music Interviews",
-      "Consequence Latino",
-      "Interviews",
-      "Music",
-      "Folk",
-      "Latin folk",
-      "Latin music"
-    ],
-    "published": "2026-11-27T14:14:41+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "deed65583b9e794e",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Best Black Friday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
-    "link": "https://consequence.net/2026/11/best-black-friday-bluetooth-speaker-deals-2026/",
-    "summary": "Check out all-time low discounts on portable Bose and JBL models. Best Black Friday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Tech News",
-      "News",
-      "Pop Culture",
-      "Bose"
-    ],
-    "published": "2026-11-27T13:44:57+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "4718500ee24941ad",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Best Black Friday Kindle Deals",
-    "link": "https://consequence.net/2026/11/best-black-friday-kindle-deals-2026/",
-    "summary": "Save up to 41%, with the Kindle Colorsoft and Kindle Colorsoft Kids discounted to record low prices. Best Black Friday Kindle Deals Eddie Fu",
-    "full_text": false,
-    "categories": [
-      "Tech News",
-      "News",
-      "Pop Culture",
-      "Amazon"
-    ],
-    "published": "2026-11-27T13:20:04+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "ff124cc9aae51496",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "‘Grand Theft Auto 6’s liquid-filled vinyl is going viral: “A work of art”",
-    "link": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-liquid-filled-vinyl-viral-limited-edition-3977125",
-    "summary": "The limited-edition LP is one of multiple variants available The post ‘Grand Theft Auto 6’s liquid-filled vinyl is going viral: “A work of art” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Gaming News",
-      "News",
-      "Video game music"
-    ],
-    "published": "2026-11-27T13:07:10+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
-  },
-  {
-    "id": "60b92dfe2b9dda42",
-    "source": "musicOMH",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "Peter Gabriel – o\\i",
-    "link": "https://www.musicomh.com/reviews/albums/peter-gabriel-oi",
-    "summary": "Always ahead of his time, and with inspiration running freely, a mirror image of 2023's i/o provides some of this national treasure's finest songs yet The post Peter Gabriel – o\\i appeared first on musicOMH .",
-    "full_text": false,
-    "categories": [
-      "Album Reviews",
-      "Peter Gabriel"
-    ],
-    "published": "2026-11-27T08:01:59+00:00",
-    "collected": "2026-11-28T04:53:35.131609+00:00"
   }
 ]
