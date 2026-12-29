@@ -1,5 +1,983 @@
 [
   {
+    "id": "f69ca33f1aad07fb",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+    "link": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/",
+    "summary": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Billboard",
+      "Billboard Charts",
+      "Olivia Rodrigo"
+    ],
+    "published": "2026-12-29T08:14:17+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "099230f9bf7a9f7e",
+    "source": "Pitchfork (album reviews)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Human Assholes",
+    "link": "https://pitchfork.com/reviews/personal-trainer-human-assholes/",
+    "summary": "The Amsterdam indie rockers’ third album packs jittery energy and extra musical flair into Willem Smit’s stories of everyman uncertainty and triumph.",
+    "full_text": false,
+    "categories": [
+      "Reviews / Albums"
+    ],
+    "published": "2026-12-29T05:00:00+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "69141f2f20da248f",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
+    "link": "https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569/",
+    "summary": "Duncan Jones posted a 2002 of Bowie having a lively discussion about the Yorkshire accent, parenthood, and more",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "David Bowie"
+    ],
+    "published": "2026-12-29T04:26:04+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "24446a56e38681a4",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Top 10 Worst Songs of 2026",
+    "link": "https://theneedledrop.com/opinion/top-10-worst-songs-of-2026/",
+    "summary": "They're so ass....",
+    "full_text": false,
+    "categories": [
+      "Opinion",
+      "List Week",
+      "Edited by Dylan",
+      "worst songs of 2026",
+      "Stella Lefty",
+      "Yeat",
+      "Drake",
+      "Lizzo",
+      "KATSEYE",
+      "Avenged Sevenfold",
+      "Dax",
+      "Falling in Reverse",
+      "Serj Tankian",
+      "Corey Taylor",
+      "YG",
+      "Kid Rock",
+      "Eminem"
+    ],
+    "published": "2026-12-29T03:00:00+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "7c21413aa12eca07",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
+    "link": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/",
+    "summary": "Ewers contributed to all four of the dream-pop band's studio albums. Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died Alex Young",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "Music",
+      "News",
+      "Alternative Rock",
+      "Obituary"
+    ],
+    "published": "2026-12-29T02:15:41+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "21c41acf7c041efb",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
+    "link": "https://www.billboard.com/culture/product-recommendations/how-to-make-a-vision-board-1235575874/",
+    "summary": "Whether you need ideas, inspiration or a list of supplies, consider this your guide to creating a vision board worthy of displaying.",
+    "full_text": false,
+    "categories": [
+      "Culture",
+      "Product Recommendations",
+      "new year",
+      "NOADS"
+    ],
+    "published": "2026-12-29T01:59:33+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "8b53ffb36037b270",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Dating – “kindofwhitetiger”",
+    "link": "https://stereogum.com/2659346/dating-kindofwhitetiger/music/",
+    "summary": "The post Dating – “kindofwhitetiger” appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "Dating"
+    ],
+    "published": "2026-12-29T00:40:36+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "d7e6deaf162c6570",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ye Shares Wedding Short Film With Unseen After-Party Footage",
+    "link": "https://www.xxlmag.com/ye-bianca-censori-wedding-film-unseen-after-party-footage/",
+    "summary": "Matt Winkelmeyer/Presley Ann/Getty Images (2)",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Bianca Censori",
+      "Kanye West",
+      "Ye"
+    ],
+    "published": "2026-12-29T00:21:06+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "be85f240a0da1bac",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Most Disappointing Albums of 2026",
+    "link": "https://theneedledrop.com/opinion/most-disappointing-albums-of-2026/",
+    "summary": "Going over some of the most personally disappointing music releases of 2026.",
+    "full_text": false,
+    "categories": [
+      "Opinion",
+      "Best Albums",
+      "Edited by Alan",
+      "List Week"
+    ],
+    "published": "2026-12-29T00:00:00+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "260800ca93879352",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
+    "link": "https://www.billboard.com/music/pop/miley-cyrus-christmas-billy-ray-cyrus-elizabeth-hurley-1236414223/",
+    "summary": "Hurley shared pictures from the family's holiday celebrations on Instagram.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Pop",
+      "genre pop",
+      "Music News"
+    ],
+    "published": "2026-12-28T23:11:44+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "2db34e0fd0dd08b8",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
+    "link": "https://www.rollingstone.com/music/music-news/frankie-valli-brother-bobby-final-conversation-1235684284/",
+    "summary": "Bobby Valli reflected on the Four Seasons singer’s declining health and their emotional goodbye in his first interview since his brother’s death",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Frankie Valli",
+      "The Four Seasons"
+    ],
+    "published": "2026-12-28T23:08:12+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "75f0011f14db1f4f",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
+    "link": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
+    "summary": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "genre rock",
+      "Music News",
+      "News"
+    ],
+    "published": "2026-12-28T22:56:47+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "152c07d2177ea8b8",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Riley Green Looks Back on an ‘Epic’ 2026 Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance",
+    "link": "https://www.billboard.com/music/country/riley-green-new-years-eve-1236414227/",
+    "summary": "The country singer had a year to remember with lots of firsts.",
+    "full_text": false,
+    "categories": [
+      "Country",
+      "Music",
+      "genre country"
+    ],
+    "published": "2026-12-28T22:49:33+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "d86676d8fbb682c9",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Ethel Cain responds to Lana Del Rey diss track",
+    "link": "https://theneedledrop.com/news/ethel-cain-responds-to-lana-del-rey-diss-track/",
+    "summary": "“All About Ethel” is rumored to be on Del Rey’s upcoming album.",
+    "full_text": false,
+    "categories": [
+      "News",
+      "ethel cain",
+      "lana del rey"
+    ],
+    "published": "2026-12-28T22:38:35+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "704e8f385f762656",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Noah Kahan Pens Heartfelt Letter to Fans and 2026: ‘I Feel Like the Luckiest Man Alive’",
+    "link": "https://www.rollingstone.com/music/music-news/noah-kahan-thanks-fans-letter-2026-1235684326/",
+    "summary": "Kahan showed gratitude for his fans and tremendous year, which included his \"ugly ass\" appearing on the cover of Rolling Stone this June",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Noah Kahan"
+    ],
+    "published": "2026-12-28T22:35:44+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "acf57e693339404e",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Soulja Boy Arrested on Drug Charges, Faces 10 Years in Prison",
+    "link": "https://www.xxlmag.com/soulja-boy-arrested-felony-drug-charges/",
+    "summary": "Gwinnett County Sheriff’s Office",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Soulja Boy"
+    ],
+    "published": "2026-12-28T22:29:54+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "bec47f3a03004ea8",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
+    "link": "https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/",
+    "summary": "The country singer and jewelry designer exchanged vows in Greece in May.",
+    "full_text": false,
+    "categories": [
+      "Country",
+      "Music",
+      "genre country",
+      "Music News"
+    ],
+    "published": "2026-12-28T22:01:21+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "91ca0c9379a60f6d",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
+    "link": "https://consequence.net/2026/12/roger-waters-tom-morello-shirley-manson-condemn-us-strikes-cuba/",
+    "summary": "The musicians spoke out after President Trump ordered the overnight strikes on Cuba. Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba Heavy Consequence Staff",
+    "full_text": false,
+    "categories": [
+      "Heavy Music News",
+      "Heavy Consequence",
+      "Music",
+      "Music News",
+      "News",
+      "Alternative Rock",
+      "Classic Rock",
+      "Hard Rock",
+      "Politics"
+    ],
+    "published": "2026-12-28T21:58:22+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "48cc10c55debdf35",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Frank Ocean Drops First Song in Over Six Years",
+    "link": "https://www.xxlmag.com/frank-ocean-new-song-taylor-russell/",
+    "summary": "Theo Wargo/Gareth Cattermole/Getty Images (2)",
+    "full_text": false,
+    "categories": [
+      "New Music",
+      "News",
+      "Frank Ocean"
+    ],
+    "published": "2026-12-28T21:44:26+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "59907eb51c25ce32",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
+    "link": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/",
+    "summary": "The country singer and jewelry designer got married in Greece in May",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Country",
+      "Zac Brown"
+    ],
+    "published": "2026-12-28T21:39:45+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "70000a843cda35aa",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News",
+    "link": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/",
+    "summary": "Even though Christmas has passed, Queen of Christmas Mariah Carey continues to rule the charts, along with all the holiday classics we love from Wham!, Ariana Grande, Kelly Clarkson and more. Tetris Kelly: As the holidays come to a close, how did they shape our first 2027-dated chart? This is the Billboard Hot 100 top […]",
+    "full_text": false,
+    "categories": [
+      "Media",
+      "Videos",
+      "Chart Beat",
+      "genre pop",
+      "Music News"
+    ],
+    "published": "2026-12-28T20:50:35+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "87ae118c86301cf0",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
+    "link": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/",
+    "summary": "It's a holly jolly Christmas indeed.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "genre pop",
+      "Music News"
+    ],
+    "published": "2026-12-28T20:48:08+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "5398a83e34b02538",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
+    "link": "https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/",
+    "summary": "Musicians expressed their various positions on the military operation in social media statements.",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "genre latin",
+      "genre rock",
+      "nsfs",
+      "politics"
+    ],
+    "published": "2026-12-28T20:42:44+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "af4992f514570dc2",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mastodon’s Troy Sanders Breaks Down Band’s Finances: “The Bulk of Our Livelihood Comes from Merch”",
+    "link": "https://consequence.net/2026/12/mastodons-troy-sanders-breaks-down-band-finances/",
+    "summary": "Sanders breaks down how merchandise has become king while albums and ticket sales act more as promotion, at least financially. Mastodon’s Troy Sanders Breaks Down Band’s Finances: “The Bulk of Our Livelihood Comes from Merch” Langdon Hickman",
+    "full_text": false,
+    "categories": [
+      "Heavy Music News",
+      "Heavy Consequence",
+      "Music",
+      "Music News",
+      "News",
+      "Heavy Metal",
+      "Progressive Metal"
+    ],
+    "published": "2026-12-28T20:26:12+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "dc6ee7959d3b69f9",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Future’s Ex-Girlfriend Accuses Him of Rape and Domestic Violence in Lawsuit",
+    "link": "https://www.rollingstone.com/music/music-news/future-ex-girlfriend-rape-domestic-violence-lawsuit-1235684149/",
+    "summary": "Brittni Mealy, the mother of the rapper’s son, alleges he repeatedly sexually and physically assaulted her during their relationship",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "controversy",
+      "courts and crime",
+      "Future"
+    ],
+    "published": "2026-12-28T20:13:30+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "338af5f382bc8734",
+    "source": "Billboard",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
+    "link": "https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/",
+    "summary": "“What Christmas Means to Me,” “Christmas Eve (Sarajevo 12/24)” and the original “Step Into Christmas” all debut.",
+    "full_text": false,
+    "categories": [
+      "Chart Beat",
+      "Music",
+      "genre pop",
+      "Music News"
+    ],
+    "published": "2026-12-28T20:05:13+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "67c81193d5c12d81",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Blueface’s Alleged Fifth Child Born But He Wasn’t There For It",
+    "link": "https://www.xxlmag.com/blueface-fifth-child-birth-absent-rela-coleman/",
+    "summary": "JC Olivera/Getty Images/rela-baybee/Kick",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Blueface"
+    ],
+    "published": "2026-12-28T19:50:39+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "d18cc0044175c38f",
+    "source": "The Needle Drop (website)",
+    "source_type": "reviews",
+    "weight": 1.0,
+    "title": "Sleeper Hit Support Group: \"Dance With Me\" by Bruno Mars",
+    "link": "https://theneedledrop.com/sleeper-hit-support-group-dance-with-me-by-bruno-mars/",
+    "summary": "\"I myself have been struggling to think of things to say about this song.\"",
+    "full_text": false,
+    "categories": [
+      "Editorial",
+      "sleeper hit support group",
+      "bruno mars"
+    ],
+    "published": "2026-12-28T19:42:28+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "53d2e0698cb714d8",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "SANTOS BRAVOS Are the New Kings of Latin Pop",
+    "link": "https://www.rollingstone.com/music/music-latin/santos-bravos-new-ep-interview-1235682188/",
+    "summary": "From reality show breakouts to new music heights, the ensemble discusses their new EP ACRUX , ambitious 2027 fan concerts, and collabs with Asia’s biggest stars",
+    "full_text": false,
+    "categories": [
+      "Latin Music",
+      "Music",
+      "HYBE",
+      "K-Pop",
+      "noads",
+      "SANTOS BRAVOS"
+    ],
+    "published": "2026-12-28T19:39:40+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "946e99fa24c970c8",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The 50 Best Latin Songs of 2026",
+    "link": "https://www.rollingstone.com/music/music-latin-lists/best-latin-songs-of-2026-1235677767/",
+    "summary": "In a year defined by viral hits from Karol G and Shakira, as well as the continuation of roots explorations outlined by Bad Bunny and Milo J, megawatt singles offered a granular perspective into Latin music’s unbridled creativity. The introspective Mexican singer-songwriter Ed Maverick showcased a more playful side through songs leading up to a […]",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music Latin Lists",
+      "alvaro diaz"
+    ],
+    "published": "2026-12-28T19:15:11+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "29625db6155d608d",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
+    "link": "https://consequence.net/2026/12/shakira-brazilian-tour-moves-forward/",
+    "summary": "Preparations for the singer’s January concerts are underway following weeks of contractual and logistical uncertainty. Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations Pedro Camacho",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "Consequence Latino",
+      "News",
+      "Latin Pop",
+      "Pop"
+    ],
+    "published": "2026-12-28T17:46:54+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "ed484e2a8516097c",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’",
+    "link": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
+    "summary": "The alt-pop singer had some choice words about an alleged Del Rey song making the rounds on the internet",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "Ethel Cain",
+      "Lana Del Rey"
+    ],
+    "published": "2026-12-28T17:44:33+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "4e17663761b1cd00",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "50 Cent Announces New Floyd Mayweather Documentary",
+    "link": "https://www.xxlmag.com/50-cent-floyd-mayweather-documentary/",
+    "summary": "Greg Doherty/Getty Images for 50 Cent HEADCRACK/Ethan Miller/Getty Images",
+    "full_text": false,
+    "categories": [
+      "News",
+      "50 Cent",
+      "Floyd Mayweather"
+    ],
+    "published": "2026-12-28T17:43:30+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "022d413e796ac27c",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch",
+    "link": "https://consequence.net/2026/12/ozuna-smashes-porsche-puerto-rico-concert/",
+    "summary": "The Puerto Rican singer pulled off the unusual stunt during his career-spanning “Sempiterno” concert in San Juan. Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch Pedro Camacho",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "Consequence Latino",
+      "News",
+      "Reggaeton"
+    ],
+    "published": "2026-12-28T17:22:11+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "6acf13423895bfda",
+    "source": "Rolling Stone (music)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
+    "link": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/",
+    "summary": "Guitarist’s wife revealed the news while reflecting on a harrowing year that involved a violent home invasion",
+    "full_text": false,
+    "categories": [
+      "Music",
+      "Music News",
+      "The Killers"
+    ],
+    "published": "2026-12-28T17:18:21+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "5c39aebe4eb450a7",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "A Modder Made Godzilla a Playable Character in GTA 6",
+    "link": "https://consequence.net/2026/12/a-modder-made-godzilla-a-playable-characer-in-gta-6/",
+    "summary": "Jason ain't got nothin' on me. A Modder Made Godzilla a Playable Character in GTA 6 Ben Kaye",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "News",
+      "Pop Culture News",
+      "TV & Movie News",
+      "Godzilla",
+      "Grand Theft Auto",
+      "Video Games"
+    ],
+    "published": "2026-12-28T17:17:16+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "320c002d5c5a9f84",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+    "link": "https://consequence.net/2026/12/anika-nilles-rush-drum-kit-neil-pearts-sticks/",
+    "summary": "She gives a full rundown to Modern Drummer going over her multi-piece kit required to play RUSH's complex musical arrangements. Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show Langdon Hickman",
+    "full_text": false,
+    "categories": [
+      "Heavy Music News",
+      "Heavy Consequence",
+      "Music",
+      "Music Instruments and Gear",
+      "Music News",
+      "News",
+      "Classic Rock",
+      "Drums",
+      "Hard Rock",
+      "Modern Drummer",
+      "Progressive rock"
+    ],
+    "published": "2026-12-28T17:17:06+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "3358b9a9744b6bf7",
+    "source": "Pitchfork (news)",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+    "link": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+    "summary": "Brittni Mealy, Future’s former longtime partner and the mother of his son, filed the lawsuit on Christmas Eve",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Legal"
+    ],
+    "published": "2026-12-28T16:47:56+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "471085b418cd91cb",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon",
+    "link": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
+    "summary": "The French-Congolese rapper has cancelled the remainder of his African tour, while the concert’s organisers have been detained The post At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "..",
+      "Rap"
+    ],
+    "published": "2026-12-28T16:35:32+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "f1679fcb2e640bac",
+    "source": "XXL",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Blueface’s Mom and Jaidyn Alexis Get Into Fistfight on Christmas",
+    "link": "https://www.xxlmag.com/blueface-mom-karlissa-jaidyn-alexis-fistfight-christmas/",
+    "summary": "Clip_King/X",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Blueface"
+    ],
+    "published": "2026-12-28T16:32:49+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "f4f15cc6475303a8",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Ethel Cain Responds To Lana Del Rey’s Alleged Full Diss Track",
+    "link": "https://stereogum.com/2655744/ethel-cain-responds-to-lana-del-reys-alleged-full-diss-track/news/",
+    "summary": "The post Ethel Cain Responds To Lana Del Rey’s Alleged Full Diss Track appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Ethel Cain",
+      "Jack Antonoff",
+      "Jack Donoghue",
+      "Lana Del Rey"
+    ],
+    "published": "2026-12-28T16:26:47+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "43fede9a29750c18",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
+    "link": "https://consequence.net/2026/12/nine-days-story-of-a-girl-matt-hansen-podcast/",
+    "summary": "Backstage at Bourbon & Beyond, the artists talk day jobs, deluxe albums, and the perils of writing songs you'll have to sing forever. Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid Kyle Meredith",
+    "full_text": false,
+    "categories": [
+      "Kyle Meredith With... Podcast",
+      "Consequence Podcast Network",
+      "Music",
+      "Bourbon and Beyond Festival",
+      "Pop-Rock",
+      "Rock",
+      "Singer-Songwriter"
+    ],
+    "published": "2026-12-28T16:12:43+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "c145eff6cfa8ce11",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Bing Crosby Has the No. 1 Album in America",
+    "link": "https://consequence.net/2026/12/bing-crosby-ultimate-christmas-no-1-album/",
+    "summary": "Crosby's Ultimate Christmas compilation hit No. 1 on the Billboard 200, marking his first chart-topper in nearly six decades. Bing Crosby Has the No. 1 Album in America Alex Young",
+    "full_text": false,
+    "categories": [
+      "News Bites",
+      "Music",
+      "Music News",
+      "News",
+      "Christmas Music"
+    ],
+    "published": "2026-12-28T15:47:54+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "ff3a67dad30a8e66",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Mitch Murray, “The Night Chicago Died” & “Billy, Don’t Be A Hero” Songwriter, Dead At 86",
+    "link": "https://stereogum.com/2655696/mitch-murray-the-night-chicago-died-billy-dont-be-a-hero-songwriter-dead-at-86/news/",
+    "summary": "The post Mitch Murray, “The Night Chicago Died” & “Billy, Don’t Be A Hero” Songwriter, Dead At 86 appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Bo Donaldson And The Heywoods",
+      "Freddie And The Dreamers",
+      "Gerry And The Pacemakers",
+      "Mitch Murray",
+      "Paper Lace",
+      "Peter Callander"
+    ],
+    "published": "2026-12-28T15:45:01+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "8e667cbb3e3ef444",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Netflix announce ‘Bridgerton’ season five release date and share first teaser",
+    "link": "https://www.nme.com/news/tv/netflix-announce-bridgerton-season-five-release-date-share-first-teaser-3979975",
+    "summary": "The new season will feature the period drama’s first same-sex central romance The post Netflix announce ‘Bridgerton’ season five release date and share first teaser appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "TV News",
+      "Netflix"
+    ],
+    "published": "2026-12-28T15:27:07+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "95c783e9096ba554",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Bing Crosby Breaks Billboard Record With 69-Year Gap Between #1 Albums",
+    "link": "https://stereogum.com/2655312/bing-crosby-breaks-billboard-record-with-69-year-gap-between-1-albums/news/",
+    "summary": "The post Bing Crosby Breaks <em>Billboard</em> Record With 69-Year Gap Between #1 Albums appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Billboard",
+      "Bing Crosby",
+      "Nat King Cole",
+      "Paul McCartney",
+      "Ray Charles"
+    ],
+    "published": "2026-12-28T15:02:15+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "e95caa85d099f6f4",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Future Accused Of Rape And Domestic Violence In Ex-Girlfriend’s Lawsuit",
+    "link": "https://stereogum.com/2655046/future-accused-of-rape-and-domestic-violence-in-ex-girlfriends-lawsuit/news/",
+    "summary": "The post Future Accused Of Rape And Domestic Violence In Ex-Girlfriend’s Lawsuit appeared first on Stereogum .",
+    "full_text": false,
+    "categories": [
+      "News",
+      "Future"
+    ],
+    "published": "2026-12-28T14:30:02+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "964e24d62da65d46",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Elvis Presley and Muscle Shoals bassist Norbert Putnam dies aged 84",
+    "link": "https://www.nme.com/news/music/elvis-presley-and-muscle-shoals-bassist-norbert-putnam-dies-aged-84-3979971",
+    "summary": "The musician, who also produced hits for Joan Baez and Jimmy Buffett, has been remembered as a “master musician of soulful versatility” The post Elvis Presley and Muscle Shoals bassist Norbert Putnam dies aged 84 appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      ".."
+    ],
+    "published": "2026-12-28T14:25:21+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "809afbfdecf9ae59",
+    "source": "Consequence",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
+    "link": "https://consequence.net/2026/12/lana-del-rey-leaked-ethel-cain-diss-track-reignites-feud/",
+    "summary": "Cain issued a fiery response to the leaked \"All About Ethel,\" disputing Del Rey's allegations and telling her to \"leave me and my etsy dress alone!!!!\" Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud Alex Young",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "Music",
+      "News",
+      "Pop"
+    ],
+    "published": "2026-12-28T14:23:07+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "86461c2be441aa24",
+    "source": "Stereogum",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Alternative Number Ones: Eve 6’s “Inside Out”",
+    "link": "https://stereogum.com/2550330/the-alternative-number-ones-eve-6s-inside-out/columns/the-alternative-number-ones/",
+    "summary": "In The Alternative Number Ones, I’m reviewing every #1 single in the history of the Billboard Modern Rock Tracks/Alternative Songs, starting with the moment that the chart launched in 1988. This column is a companion piece to The Number Ones . The column is now biweekly, alternating with The Number Ones on Mondays. Eve 6 frontman Max Collins was literally a virgin when he wrote the heart in a blender song. We know this because he told us. In late December 2020, Collins logged onto Eve 6's official Twitter dot com account and posted, \"i was literally a virgin when i wrote the heart in a blender song.\" That tweet is a small masterpiece of self-deprecation and information overload. Perhaps you'd forgotten all about Eve 6 before Collins resurfaced online with that charming little anecdote. Perhaps you encountered that tweet and felt some fascinating combination of \"oh yeah, the heart in a blender song, I remember that\" and \"wait, what?\" For a glorious little span of pandemic time, that was",
+    "full_text": false,
+    "categories": [
+      "Columns",
+      "The Alternative Number Ones",
+      "Don Gilmore",
+      "Eve 6",
+      "Fountains Of Wayne",
+      "Jawbreaker",
+      "Max Collins"
+    ],
+    "published": "2026-12-28T13:54:35+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "f14e82ff5a913662",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "UK vinyl sales set to rise by up to 10 per cent in 2026 – and could overtake CDs next year",
+    "link": "https://www.nme.com/news/music/uk-vinyl-sales-rise-10-per-cent-2026-could-overtake-cds-next-year-3979966",
+    "summary": "The format is on course to record its 19th consecutive year of growth, with an estimated 8.3million records sold The post UK vinyl sales set to rise by up to 10 per cent in 2026 – and could overtake CDs next year appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Vinyl"
+    ],
+    "published": "2026-12-28T12:50:42+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "735f2662996122e4",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "BLACKPINK’s Jisoo announces debut solo album ‘Blur’",
+    "link": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
+    "summary": "The record will arrive a week before the K-pop star makes her solo debut at Coachella The post BLACKPINK’s Jisoo announces debut solo album ‘Blur’ appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "K-pop"
+    ],
+    "published": "2026-12-28T12:11:32+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
+    "id": "30eb722516b4cee8",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "The Killers’ Dave Keuning to undergo heart surgery after surviving life-threatening stroke",
+    "link": "https://www.nme.com/news/music/the-killers-dave-keuning-undergo-heart-surgery-surviving-life-threatening-stroke-3979956",
+    "summary": "His wife Emilie has reflected on “the hardest year of my life” following a series of traumatic events for the family The post The Killers’ Dave Keuning to undergo heart surgery after surviving life-threatening stroke appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Indie"
+    ],
+    "published": "2026-12-28T11:17:36+00:00",
+    "collected": "2026-12-29T08:59:03.389074+00:00"
+  },
+  {
     "id": "2417b5ff3e446cb4",
     "source": "Pitchfork (album reviews)",
     "source_type": "reviews",
@@ -32139,710 +33117,5 @@
     ],
     "published": "2026-11-29T09:33:36+00:00",
     "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "0a6c0761789aebea",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow”",
-    "link": "https://www.nme.com/news/music/the-beach-boys-co-founder-mike-love-dies-aged-85-3977204",
-    "summary": "The singer co-wrote some of the band's biggest hits, including ‘Good Vibrations’, ‘California Girls’ and ‘Kokomo’ The post The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "..",
-      "Pop"
-    ],
-    "published": "2026-11-29T08:34:33+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "5131c36b74d1ecfb",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
-    "link": "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/",
-    "summary": "The last time they each took the stage, when they were unable to stand and could barely sing, both men ended the night with 1964's \"Fun, Fun, Fun\"",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Beach Boys",
-      "Mike Love"
-    ],
-    "published": "2026-11-29T06:29:27+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "b164b5cfdb9a91b0",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
-    "link": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
-    "summary": "John Stamos, Carnie Wilson and more are remembering the Beach Boys co-founder, who died Saturday (Nov. 28) at 85.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Brian Wilson",
-      "obituary",
-      "The Beach Boys",
-      "tribute"
-    ],
-    "published": "2026-11-29T05:44:57+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "cb24c942c1b019a5",
-    "source": "The Needle Drop (website)",
-    "source_type": "reviews",
-    "weight": 1.0,
-    "title": "The Beach Boys' Co-Founder Mike Love has died at 85",
-    "link": "https://theneedledrop.com/the-beach-boys-co-founder-mike-love-has-died-at-85/",
-    "summary": "He passed away on Saturday evening in Malibu.",
-    "full_text": false,
-    "categories": [],
-    "published": "2026-11-29T05:30:07+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "c800ab8f837df6a4",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
-    "link": "https://www.rollingstone.com/music/music-news/john-stamos-mike-love-tribute-1235665663/",
-    "summary": "\"It’s been a privilege to have loved someone enough to hurt this much,\" Longtime Beach Boys special guest writes",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Beach Boys",
-      "John Stamos",
-      "Mike Love"
-    ],
-    "published": "2026-11-29T05:24:06+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "e5261253d281ca5f",
-    "source": "Pitchfork (news)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Beach Boys’ Mike Love Dies at 85",
-    "link": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
-    "summary": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Obituary"
-    ],
-    "published": "2026-11-29T04:48:23+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "d0c92ba7a738f71a",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85",
-    "link": "https://consequence.net/2026/11/mike-love-the-beach-boys-dead/",
-    "summary": "Despite controversy with bandmates, the singer and songwriter was an undeniable element in the group's success. Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85 Travis Bland",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Classic Rock",
-      "Obituary",
-      "Pop"
-    ],
-    "published": "2026-11-29T04:44:50+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "4f6e599efd4dbb96",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
-    "link": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
-    "summary": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Pop",
-      "genre pop",
-      "Music News",
-      "obituary"
-    ],
-    "published": "2026-11-29T04:36:26+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "195ceb222c7b7ebf",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-    "link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
-    "summary": "Musician helped define the group’s sublime vocal mix and co-wrote many of its most enduring songs",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Beach Boys",
-      "Mike Love",
-      "obit",
-      "Obituary",
-      "The Beach Boys"
-    ],
-    "published": "2026-11-29T04:20:04+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "5cf1f9218b6bb682",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Beach Boys’ Mike Love Dead At 85",
-    "link": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
-    "summary": "The post The Beach Boys’ Mike Love Dead At 85 appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Brian Wilson",
-      "John Stamos",
-      "Mike Love",
-      "The Beach Boys"
-    ],
-    "published": "2026-11-29T04:04:00+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "146adefd6e4574a7",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
-    "link": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
-    "summary": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre pop",
-      "News",
-      "Touring"
-    ],
-    "published": "2026-11-29T02:51:18+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "5e18b7e187b808d2",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Riding Along With Devo at Macy’s 100th Thanksgiving Day Parade",
-    "link": "https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
-    "summary": "Mark Mothersbaugh and Gerald Casale look back on the band's early New York days, the enduring appeal of “Whip It,” and a holiday appearance they never expected",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Devo",
-      "John Popper",
-      "Mark Mothersbaugh"
-    ],
-    "published": "2026-11-28T23:36:14+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "73b032203bb43aaf",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
-    "link": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
-    "summary": "\"If you’re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon.",
-    "full_text": false,
-    "categories": [
-      "Awards",
-      "Music",
-      "genre country",
-      "genre rb",
-      "Music News",
-      "News",
-      "Soul Train Awards"
-    ],
-    "published": "2026-11-28T23:14:52+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "d38c84f320bece32",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
-    "link": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
-    "summary": "Here's how to score a rare $50 discount on the newest Switch console.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "Billboard Family",
-      "Billboard Gaming",
-      "gaming",
-      "NOADS"
-    ],
-    "published": "2026-11-28T22:51:54+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "4878b1045f799c06",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
-    "link": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
-    "summary": "The former couple, who share a young son, called off their engagement earlier this year.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre rock"
-    ],
-    "published": "2026-11-28T20:26:01+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "0ad4cdeb1a3993dc",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Here’s Where to Watch WWE Survivor Series: WarGames 2026 Live Online Free",
-    "link": "https://www.billboard.com/culture/product-recommendations/wwe-survivor-series-wargames-2026-watch-live-online-free-1236388475/",
-    "summary": "Don't miss The Bloodline vs. The 946, as well as Dwayne \"The Rock\" Johnson's 30th anniversary of his WWE debut.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "espn",
-      "how to watch",
-      "NOADS",
-      "streaming",
-      "wwe"
-    ],
-    "published": "2026-11-28T20:00:00+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "a39c569d542ad5f1",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ye Releases New Song ‘Out of My Mind’: Stream It Here",
-    "link": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
-    "summary": "The track marks the superstar rapper’s second solo release since his March 2026 album, Bully .",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre hiphop",
-      "Music News"
-    ],
-    "published": "2026-11-28T18:28:19+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "83d1a2c3d7cc5e4d",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Devo Bring ‘Whip It’ to Thanksgiving Day Parade",
-    "link": "https://www.rollingstone.com/music/music-news/devo-whip-it-thanksgiving-day-parade-1235664212/",
-    "summary": "New-wave legends hop aboard the GEICO float to bring their 1980 classic to the postponed parade",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Devo",
-      "thanksgiving day parade"
-    ],
-    "published": "2026-11-28T17:44:50+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "9b915424d95d77d3",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "How to Watch U2 Live at the Tate Modern Streaming Online Free",
-    "link": "https://www.rollingstone.com/music/music-news/watch-u2-bbc-tate-modern-concert-us-streaming-online-free-1235665592/",
-    "summary": "Tonight's hour-long special features the band performing songs from across their extensive catalogue, alongside tracks from new album, Carnaval De Luz",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "noads",
-      "RS Recommends",
-      "U2"
-    ],
-    "published": "2026-11-28T17:29:59+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "b38cdb1cdf11664b",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “Free Palestine Tour”",
-    "link": "https://consequence.net/2026/11/letter-supporting-macklemore/",
-    "summary": "Jane Fonda, Mark Ruffalo, and Allison Russell also signed the letter calling out Madison Square Garden, Crypto.com Arena, Chase Center, and more. Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “Free Palestine Tour” Travis Bland",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "Music",
-      "News",
-      "Hip-Hop",
-      "Palestine"
-    ],
-    "published": "2026-11-28T17:28:35+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "b293ca8805ab838b",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Mike Love And The Creation Of The Californian Dream",
-    "link": "https://www.udiscovermusic.com/stories/californian-dream/",
-    "summary": "The Beach Boys music is the soundtrack to Southern California, but Mike Love's lyrics did a good deal to create the Californian Dream.",
-    "full_text": false,
-    "categories": [
-      "Features",
-      "Google News Stories",
-      "Brian Wilson",
-      "California",
-      "Classic Pop",
-      "Mike Love",
-      "On This Day",
-      "The Beach Boys"
-    ],
-    "published": "2026-11-28T17:25:44+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "f8f42717da24753b",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "RAYE Sets the Mood at 2026 Macy’s Thanksgiving Day Parade With ‘Joy’",
-    "link": "https://www.billboard.com/music/music-news/raye-2026-macys-thanksgiving-day-parade-joy-1236390509/",
-    "summary": "The British singer-songwriter performed alongside her sisters, Amma and Absolutely, in New York City on Nov. 28.",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "genre pop",
-      "genre rb",
-      "holiday",
-      "Macy's Thanksgiving Day Parade",
-      "TV & Film"
-    ],
-    "published": "2026-11-28T17:08:24+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "bfa67866ae105d5f",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "See Mickey Guyton and Brittney Spencer Pay Tribute to Dolly Parton at Soul Train Awards",
-    "link": "https://www.rollingstone.com/music/music-country/dolly-parton-tribute-soul-train-awards-mickey-guyton-1235665570/",
-    "summary": "The duo performed a stunning version of \"Jolene\" alongside Robert Randolph on steel guitar at the Nov. 27 awards",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Country",
-      "Brittney Spencer",
-      "Dolly Parton",
-      "Mickey Guyton"
-    ],
-    "published": "2026-11-28T16:32:25+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "b4203bd1fa7590b9",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Queen Latifah Performs ‘U.N.I.T.Y.’ at Thanksgiving Day Parade",
-    "link": "https://www.rollingstone.com/music/music-news/queen-latifah-thanksgiving-day-parade-1235664206/",
-    "summary": "Fresh off Rock Hall induction, rap legend delivers her 1993 single from the Peacock float at postponed parade",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Queen Latifah",
-      "thanksgiving day parade"
-    ],
-    "published": "2026-11-28T16:20:21+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "6d5e8b0a9c76cf75",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards",
-    "link": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/",
-    "summary": "During its celebration of \"love, peace and soul,\" BET also revealed establishment of the Chaka Khan Humanitarian Award.",
-    "full_text": false,
-    "categories": [
-      "Awards",
-      "Music",
-      "genre pop",
-      "genre rb",
-      "Music News",
-      "Soul Train Awards"
-    ],
-    "published": "2026-11-28T16:01:24+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "4c7801160ac76175",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lamont Landers Releases Stevie Wonder Holiday Cover",
-    "link": "https://www.udiscovermusic.com/news/lamont-landers-what-christmas-means-to-me/",
-    "summary": "The mixtape marks blackbear's first release under his new partnership with Mercury Records.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Fame Studios",
-      "Homepage Featured",
-      "Lamont Landers",
-      "Soul",
-      "Stevie Wonder",
-      "What Christmas Means To Me"
-    ],
-    "published": "2026-11-28T15:41:03+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "02509974d886d972",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Eleven Tracks Mark blackbear’s ‘analogue_OFF’ Return",
-    "link": "https://www.udiscovermusic.com/news/blackbear-analogue-off-mixtape/",
-    "summary": "The mixtape marks blackbear's first release under his new partnership with Mercury Records.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "Alternative",
-      "analogue_OFF",
-      "blackbear",
-      "Hip-Hop",
-      "Homepage Featured",
-      "Lefty Gunplay",
-      "Mercury Records",
-      "Pop",
-      "Troubadour"
-    ],
-    "published": "2026-11-28T15:39:56+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "4f48101dbd5a5a55",
-    "source": "Consequence",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
-    "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
-    "summary": "The R&B singer goes face-to-face with an evil Sony Music executive in the outlandish web game. Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game Travis Bland",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Video Games"
-    ],
-    "published": "2026-11-28T15:37:47+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "1e93b843402eab46",
-    "source": "uDiscover Music",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "6LACK Releases ‘Vault 6’ and Closes Atlanta Anniversary Shows",
-    "link": "https://www.udiscovermusic.com/news/6lack-vault-6/",
-    "summary": "The five-song release brings together solo tracks and collaborations.",
-    "full_text": false,
-    "categories": [
-      "News",
-      "6LACK",
-      "FREE 6LACK",
-      "Homepage Featured",
-      "Jhené Aiko",
-      "Live Music",
-      "R&B",
-      "Trouble",
-      "Vault 6"
-    ],
-    "published": "2026-11-28T15:37:40+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "18671439899304e7",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Duane Betts Finally Learns to Roll With Life’s Punches",
-    "link": "https://www.rollingstone.com/music/music-features/duane-allman-interview-isle-of-hope-album-1235664631/",
-    "summary": "On his new album Isle of Hope , the guitarist and son of the late Dickey Betts recognizes his reflection in nature, and likes what he sees",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music Features",
-      "Duane Betts",
-      "Southern Rock"
-    ],
-    "published": "2026-11-28T15:00:00+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "dbb3f25202441acf",
-    "source": "Rolling Stone (music)",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Raye Opens Macy’s Thanksgiving Day Parade With ‘Joy’",
-    "link": "https://www.rollingstone.com/music/music-news/raye-macys-thanksgiving-day-parade-amma-absolutely-1235664291/",
-    "summary": "The South London singer was joined by her sisters Amma and Absolutely in a Central Park tunnel",
-    "full_text": false,
-    "categories": [
-      "Music",
-      "Music News",
-      "Raye",
-      "thanksgiving day parade"
-    ],
-    "published": "2026-11-28T14:39:44+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "e6f15a8a959a62c4",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Oathbreaker Share Previously Unreleased Cocteau Twins Cover",
-    "link": "https://stereogum.com/2522279/oathbreaker-share-previously-unreleased-cocteau-twins-cover/music/",
-    "summary": "The post Oathbreaker Share Previously Unreleased Cocteau Twins Cover appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "New Music",
-      "Club Kid",
-      "Cocteau Twins",
-      "Oathbreaker"
-    ],
-    "published": "2026-11-28T14:14:18+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "6eeb33c879d99fbc",
-    "source": "Stereogum",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "John Carpenter Will Give “Piece Of Shit” William Shatner Another Chance To Greet Him",
-    "link": "https://stereogum.com/2522275/john-carpenter-will-give-piece-of-shit-william-shatner-another-chance-to-greet-him/news/",
-    "summary": "The post John Carpenter Will Give “Piece Of Shit” William Shatner Another Chance To Greet Him appeared first on Stereogum .",
-    "full_text": false,
-    "categories": [
-      "News",
-      "John Carpenter",
-      "William Shatner"
-    ],
-    "published": "2026-11-28T14:02:23+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "de19dd228d6259d7",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Morrissey writes to Queen Mary University to end “grotesque” sepsis experiments on mice",
-    "link": "https://www.nme.com/news/music/morrissey-queen-mary-university-end-grotesque-sepsis-experiments-mice-3977196",
-    "summary": "The singer has offered to meet with the university’s president alongside PETA scientists during his upcoming UK tour The post Morrissey writes to Queen Mary University to end “grotesque” sepsis experiments on mice appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Indie"
-    ],
-    "published": "2026-11-28T11:41:31+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "a796e6358dae2ad3",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Lost Daft Punk mix from 1997 discovered, restored and released: “It’s nice to make people happy”",
-    "link": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
-    "summary": "The hour-long vinyl mix was rescued from a damaged, mould-covered tape by a team of specialists in Bristol The post Lost Daft Punk mix from 1997 discovered, restored and released: “It’s nice to make people happy” appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "Dance",
-      "Electronic"
-    ],
-    "published": "2026-11-28T10:38:50+00:00",
-    "collected": "2026-11-29T09:42:54.240164+00:00"
-  },
-  {
-    "id": "ac9c7d27b056be84",
-    "source": "NME",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Former Buzzcocks drummer Phil Barker dies aged 61",
-    "link": "https://www.nme.com/news/music/former-buzzcocks-drummer-phil-barker-dies-aged-61-3977188",
-    "summary": "The musician, who played with the Manchester punk band from 1992 to 2006, had been diagnosed with prostate cancer five years ago The post Former Buzzcocks drummer Phil Barker dies aged 61 appeared first on NME .",
-    "full_text": false,
-    "categories": [
-      "Music News",
-      "News",
-      "..",
-      "Punk"
-    ],
-    "published": "2026-11-28T09:32:06+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
-  },
-  {
-    "id": "cb62ba34a5524146",
-    "source": "Billboard",
-    "source_type": "news",
-    "weight": 1.0,
-    "title": "Where to Watch the 100th Macy’s Thanksgiving Day Parade for Free to See Queen Latifah, LL Cool J & Dolly Parton Tribute",
-    "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-100th-macys-day-parade-thanksgiving-free-1236389567/",
-    "summary": "The centennial event will take place Saturday, Nov. 28, at 8:30 a.m. ET on NBC and Telemundo, but you can watch across several streaming platforms with a free trial.",
-    "full_text": false,
-    "categories": [
-      "Culture",
-      "Product Recommendations",
-      "Billboard Family",
-      "how to watch",
-      "Macy's Thanksgiving Day Parade",
-      "Music News",
-      "NOADS",
-      "streaming"
-    ],
-    "published": "2026-11-28T09:30:00+00:00",
-    "collected": "2026-11-28T09:40:46.229821+00:00"
   }
 ]
