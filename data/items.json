@@ -1,5 +1,39 @@
 [
   {
+    "id": "d8b68eda760be3db",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Jonny Greenwood reveals The Smile are working on a new album: “There’s something pure about playing as a trio”",
+    "link": "https://www.nme.com/news/music/jonny-greenwood-the-smile-working-on-new-album-something-pure-playing-trio-3980138",
+    "summary": "The news comes ahead of Radiohead's run of residency shows in Australia and Japan this year The post Jonny Greenwood reveals The Smile are working on a new album: “There’s something pure about playing as a trio” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Alternative"
+    ],
+    "published": "2027-01-02T10:22:38+00:00",
+    "collected": "2027-01-02T11:07:27.197028+00:00"
+  },
+  {
+    "id": "b4fb5b3dc39097c9",
+    "source": "NME",
+    "source_type": "news",
+    "weight": 1.0,
+    "title": "Chappell Roan says second album is “80 per cent written”: “I’m happy again”",
+    "link": "https://www.nme.com/news/music/chappell-roan-says-second-album-is-80-per-cent-written-im-happy-again-3980134",
+    "summary": "The singer reflected on what she described as \"maybe the worst year of my life\" in a New Year's Eve letter to fans The post Chappell Roan says second album is “80 per cent written”: “I’m happy again” appeared first on NME .",
+    "full_text": false,
+    "categories": [
+      "Music News",
+      "News",
+      "Pop"
+    ],
+    "published": "2027-01-02T09:23:40+00:00",
+    "collected": "2027-01-02T11:07:27.197028+00:00"
+  },
+  {
     "id": "f057ef12810ae94f",
     "source": "NME",
     "source_type": "news",
